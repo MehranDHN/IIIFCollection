@@ -142,6 +142,8 @@
 
 ## [John Baptista Tavernier](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/JohnTavernierCollection.json)
 
+## [John Macdonald](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/JohnMacdonaldCollection.json)
+
 ## [John Malcolm](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/JohnMalcolmCollection.json)
 
 ## [Laurence Lockhart Photographs](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/LaurenceLockhartPhotographsCollection.json) 
