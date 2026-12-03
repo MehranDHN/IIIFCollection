@@ -245,7 +245,8 @@
      - [Garth Fowden Photograph Collection](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/GarthFowdenCollection.json) 
      - [Harvard Masjid-i-Shah Collection](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/HarvardMasjidShahPhotoCollection.json)      
      - Henry Viollet Collection
-       - [Viollet Original Photographs](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/ViolletOriginalPhotographsCollection.json)      
+       - [Viollet Original Photographs](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/ViolletOriginalPhotographsCollection.json)     
+     - [Inge Morath](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IngeMorathCollection.json)         
      - [K.A.C. Creswell Photographs of Islamic Architecture](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/CreswellPhotographsCollection.json) 
      - [Konstantin von Kaufman Photographs](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/KonstantinVonKaufmanCollection.json) 
      - [NADAR Studio Photographs](https://iiif.biblissima.fr/mirador3/?iiif-content=https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/NadarStudioPhotographsCollection.json) 
