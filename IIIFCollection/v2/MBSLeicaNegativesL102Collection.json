@@ -1,0 +1,4834 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/MBSLeicaNegativesL102Collection.json",
+    "@type": "sc:Collection",
+    "label": "MBS Leica Negatives # L102",
+    "viewingHint": "multi-part",
+    "navDate": "1930-09-15T12:00:00.0000000Z",
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/BementSmithNegativeCollection.json",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 90 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Folio and Content Decomposition",
+            "value": "A core innovation in IIIFDexir is the granular decomposition of manuscript folios leveraging the IIIF Canvas concept (IIIF Presentation API). Each folio is modeled as a Canvas, which serves as a spatial container for its visual and textual content. This is further broken down into multiple content elements—discrete, semantically rich units that enable precise annotation, querying, and interoperability"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "thumbnail": [
+        {
+            "@id": "https://ids.si.edu/ids/iiif/FS-FSA-2026-015603/full/700,/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 1047,
+            "width": 700
+        }
+    ],
+    "manifests": [
+        {
+            "label": {
+                "@value": "L102.1",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015603",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015603",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.2",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.2",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015604",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015604",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.3",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.3",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015605",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015605",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.4",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.4",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015606",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015606",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.5",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.5",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015607",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015607",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.6",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.6",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015608",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015608",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.7",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.7",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015609",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015609",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.8",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.8",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015610",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015610",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.9",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.9",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015611",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015611",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.10",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.10",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015612",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015612",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.11",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.11",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015613",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015613",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.12",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.12",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015614",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015614",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.13",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.13",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015615",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.14",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.14",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015616",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015616",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.15",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.15",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015617",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015617",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.16",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.16",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015618",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015618",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.17",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.17",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015619",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015619",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.18",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.18",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015620",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015620",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.19",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.19",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015621",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015621",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.20",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.20",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015622",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015622",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.21",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.21",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015623",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015623",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.22",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.22",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015624",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015624",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.23",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.23",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015625",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015625",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.24",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.24",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015626",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015626",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.25",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.25",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015627",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015627",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.26",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.26",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015628",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015628",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.27",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.27",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015629",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015629",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.28",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.28",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015630",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015630",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.29",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.29",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015631",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015631",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.30",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.30",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015632",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015632",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.31",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.31",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015633",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015633",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "L102.32",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "L102.32",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300046300",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Photograph",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000615",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300127173",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "SOVA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-015634",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1930\"], \"gregorian_82b\": [\"1939\"], \"hijri_82a\": [\"1348\"], \"hijri_82b\": [\"1358\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1930s AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-015634",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": {
+        "@value": "Myron Bement Smith Leica 35 mm negative roll L102. FSA.A.04 FSA.A.04_ref10715, 32 frame(s). Smithsonian National Museum of Asian Art Archives. Gift of Katherine Dennis Smith.",
+        "@language": "en"
+    }
+}

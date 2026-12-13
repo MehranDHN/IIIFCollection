@@ -1,0 +1,2266 @@
+{
+    "@context": [
+        "http://iiif.io/api/presentation/2/context.json",
+        {
+            "aat": "http://vocab.getty.edu/aat/",
+            "schema": "https://schema.org/",
+            "wd": "https://www.wikidata.org/wiki/",
+            "tgm": "http://id.loc.gov/vovabulary/graphicMaterials/"
+        }
+    ],
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ZakariyaAlQazwiniCollection.json",
+    "@type": "sc:Collection",
+    "label": "Zakariya al-Qazwini Collection",
+    "viewingHint": "multi-part",
+    "navDate": "1859-09-15T12:00:00.0000000Z",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 90 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Folio and Content Decomposition",
+            "value": "A core innovation in IIIFDexir is the granular decomposition of manuscript folios leveraging the IIIF Canvas concept (IIIF Presentation API). Each folio is modeled as a Canvas, which serves as a spatial container for its visual and textual content. This is further broken down into multiple content elements—discrete, semantically rich units that enable precise annotation, querying, and interoperability"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/PersianManuscriptCollection.json",
+    "thumbnail": [
+        {
+            "@id": "https://images.lib.cam.ac.uk/iiif/MS-RAS-00258-000-00012.jp2/767,685,3042,6276/900,/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 1857,
+            "width": 900
+        }
+    ],
+    "manifests": [
+        {
+            "label": {
+                "@value": "Adjâyeb al-makhlouqât va gharâyeb al-mawdjoudât. Qazvini Supplément persan 1781",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Adjâyeb al-makhlouqât va gharâyeb al-mawdjoudât. Qazvini Supplément persan 1781",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "481",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "https://data.biblissima.fr/entity/Q78214",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "https://data.biblissima.fr/w/Special:EntityData/Q78214.ttl",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Supplément persan 1781",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Gallica",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "btv1b8427203q",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1520\"], \"gregorian_82b\": [\"1520\"], \"hijri_82a\": [\"925\"], \"hijri_82b\": [\"925\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "1520 AD",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "925 AH",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8427203q/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Ağā'ib al-maḫlūqāt wa-ġarā'ib al-maqğūdāt Supplément persan 2051",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Ağā'ib al-maḫlūqāt wa-ġarā'ib al-maqğūdāt Supplément persan 2051",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "533",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "https://data.biblissima.fr/entity/Q78248",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "https://data.biblissima.fr/w/Special:EntityData/Q78248.ttl",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Supplément persan 2051",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Gallica",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "btv1b8432229p",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1495\"], \"gregorian_82b\": [\"1495\"], \"hijri_82a\": [\"900\"], \"hijri_82b\": [\"900\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1495 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8432229p/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Ajāʼib al-makhlūqāt wa-gharāʼib al-mawjūdāt",
+                    "@language": "en"
+                },
+                {
+                    "@value": "عجايب المخلوقات وغرايب الموجودات",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ajāʼib al-makhlūqāt wa-gharāʼib al-mawjūdāt",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "عجايب المخلوقات وغرايب الموجودات",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "502",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Garrett no. 82G",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Princeton University Library",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "da45a495-2286-4fa6-99f0-b7c2a4ab6f6f",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1489\"], \"gregorian_82b\": [\"1489\"], \"hijri_82a\": [\"894\"], \"hijri_82b\": [\"894\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "1489 AD",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "895 AH",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://figgy.princeton.edu/concern/scanned_resources/da45a495-2286-4fa6-99f0-b7c2a4ab6f6f/manifest",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Tarjumah-ʼi ʻAjā’ib al-makhlūqāt",
+                    "@language": "en"
+                },
+                {
+                    "@value": "ترجمه عجايب المخلوقات",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Tarjumah-ʼi ʻAjā’ib al-makhlūqāt",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "ترجمه عجايب المخلوقات",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "958",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300195195",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q000000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "IO Islamic 3243",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "QDL",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vdc_100035587342.0x000001",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1547\"], \"gregorian_82b\": [\"1547\"], \"hijri_82a\": [\"953\"], \"hijri_82b\": [\"953\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "1547 AD",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "954 AH",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://www.qdl.qa/en/iiif/81055/vdc_100035587342.0x000001/manifest",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Ajāʼib al-makhlūqāt",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Ajāʼib al-makhlūqāt",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "593",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q000000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "University of Pennsylvania Libraries",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "lewis_o_041",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1827\"], \"gregorian_82b\": [\"1827\"], \"hijri_82a\": [\"1242\"], \"hijri_82b\": [\"1242\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1827 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/lewis_o_041/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Ajāyib al-Makhlūqāt Persian MS 4",
+                    "@language": "en"
+                },
+                {
+                    "@value": "عجايب المخلوقات",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ajāyib al-Makhlūqāt Persian MS 4",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "عجايب المخلوقات",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "602",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian MS 4",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Manchester University Library",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MS-PERSIAN-00004",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1804\"], \"gregorian_82b\": [\"1804\"], \"hijri_82a\": [\"1218\"], \"hijri_82b\": [\"1218\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1804 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "FihristRecord",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "https://www.fihrist.org.uk/catalog/manuscript_6896",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "manuscript_6896",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://www.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00004",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Ajāyib al-Makhlūqāt Persian MS 3",
+                    "@language": "en"
+                },
+                {
+                    "@value": "عجايب المخلوقات",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ajāyib al-Makhlūqāt Persian MS 3",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "عجايب المخلوقات",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "States",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "{\"basse64\": \"ewogICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvY2FudmFzL2YyIiwKICAgICJ0eXBlIjogIkNhbnZhcyIsCiAgICAicGFydE9mIjogWwogICAgICAgIHsKICAgICAgICAgICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvbWFuaWZlc3QuanNvbiIsCiAgICAgICAgICAgICJ0eXBlIjogIk1hbmlmZXN0IgogICAgICAgIH0KICAgIF0KfQ==\", \"canvas\": \"https://www.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003/canvas/368\", \"canvasType\": [\"aat:300189604\", \"aat:500181050\", \"aat:300079783\", \"aat:300266660\"], \"cid\": \"0368\", \"croppedFigures\": [{\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00368.jp2/1208,2329,1021,1191/full/0/default.jpg\", \"elementLOUD\": [\"mdhn:Wudu\"], \"elementLabel\": \"A man preparing for Wudu cropped figure from f182b\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00368.jp2/498,2399,528,1385/full/0/default.jpg\", \"elementLabel\": \"Standing man cropped figure from f182b\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00368.jp2/747,2101,589,1378/full/0/default.jpg\", \"elementLabel\": \"Standing man2 cropped figure from f182b\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00368.jp2/2098,2147,625,1494/full/0/default.jpg\", \"elementLabel\": \"Two man standing cropped figure from f182b\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}], \"depicts\": [\"mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat\", \"mdhn:Robe\", \"mdhn:Wudu\", \"mdhn:Plants\", \"mdhn:LongNeckedJar\", \"mdhn:Headgear\", \"mdhn:GoldVessel\"], \"folio\": \"f182b\", \"folioContains\": [\"HasPainting\", \"HasText\"], \"index\": 367, \"label\": \"Strange Ritual\", \"linguisticElements\": [{\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00368.jp2/474,601,2309,1420/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"و با ايشان صندوقی بود و در آنجا شياب ملک بود که در آن نماز گزارد و شيخی آيد و با وی ظشتی و ابريقی زرين مرصع و ملک جامه زرين پوشيده بود\", \"elementLabel\": \"Textblock1 in f182b\", \"elementStyle\": [\"aat:300265532\"], \"elementTextBlocks\": [\"و با ايشان صندوقی بود و در آنجا شياب ملک بود که در آن نماز گزارد و شيخی آيد و با وی ظشتی و ابريقی زرين مرصع و ملک جامه زرين پوشيده بود\"], \"elementType\": \"mdhn:Text_or_Verses\"}, {\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00368.jp2/451,3915,2345,1680/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"حوضها بود اما بيست صورت آنجا ترکيب کرده باشند از ده\", \"elementLabel\": \"Textblock2 in f182b\", \"elementStyle\": [\"aat:300265532\"], \"elementTextBlocks\": [\"حوضها بود اما بيست صورت آنجا ترکيب کرده باشند از ده\"], \"elementType\": \"mdhn:Text_or_Verses\"}], \"mid\": \"MS-PERSIAN-00003\", \"scriptStyle\": [\"aat:300265532\"]}",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "{\"basse64\": \"ewogICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvY2FudmFzL2YyIiwKICAgICJ0eXBlIjogIkNhbnZhcyIsCiAgICAicGFydE9mIjogWwogICAgICAgIHsKICAgICAgICAgICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvbWFuaWZlc3QuanNvbiIsCiAgICAgICAgICAgICJ0eXBlIjogIk1hbmlmZXN0IgogICAgICAgIH0KICAgIF0KfQ==\", \"canvas\": \"https://www.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003/canvas/441\", \"canvasType\": [\"aat:300189604\", \"aat:500181050\", \"aat:300079783\", \"aat:300266660\"], \"cid\": \"0441\", \"croppedFigures\": [{\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00441.jp2/847,879,1206,1195/full/0/default.jpg\", \"elementLOUD\": [\"mdhn:Jin\", \"mdhn:Divs\"], \"elementLabel\": \"Jin cropped figure from f219a\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00441.jp2/846,2493,2278,784/full/0/default.jpg\", \"elementLOUD\": [\"mdhn:Jin\", \"mdhn:Divs\"], \"elementLabel\": \"Div1 cropped figure from f219a\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00441.jp2/1717,3967,1363,1405/full/0/default.jpg\", \"elementLOUD\": [\"mdhn:Jin\", \"mdhn:Divs\"], \"elementLabel\": \"Div2 cropped figure from f219a\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}], \"depicts\": [\"mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat\", \"mdhn:jin\", \"mdhn:Divs\"], \"folio\": \"f219a\", \"folioContains\": [\"HasPainting\", \"HasText\"], \"index\": 440, \"label\": \"Jin and Divs\", \"linguisticElements\": [{\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00441.jp2/846,641,2305,241/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"فايدوم علی حال تکون بها کان فی اقواتها الغول و چنين گويند کسانی که غول ديده اند و چنين\", \"elementLabel\": \"Textblock1 in f219a\", \"elementStyle\": [\"aat:300265532\"], \"elementTextBlocks\": [\"فايدوم علی حال تکون بها کان فی اقواتها الغول و چنين گويند کسانی که غول ديده اند و چنين\"], \"elementType\": \"mdhn:Text_or_Verses\"}, {\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00441.jp2/2057,838,1077,1246/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"گفته اند که از سر ناف بر شکل انسان و از ناف تا آخر بر شکل اسب و بعضی از صحابه رسول صلی الله عليه و آله و سلم چنين گفتند که غول را ديديم در سفر به جانب شام\", \"elementLabel\": \"Textblock2 in f219a\", \"elementStyle\": [\"aat:300265532\"], \"elementTextBlocks\": [\"گفته اند که از سر ناف بر شکل انسان و از ناف تا آخر بر شکل اسب و بعضی از صحابه رسول صلی الله عليه و آله و سلم چنين گفتند که غول را ديديم در سفر به جانب شام\"], \"elementType\": \"mdhn:Text_or_Verses\"}, {\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00441.jp2/848,2074,2270,423/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"مشهور است السعلات او ديويست بر شکل زنان در بيشه ا از آن بسيار باشد اگر بر کسی ظفر يابد با او بازی کند\", \"elementLabel\": \"Textblock3 in f219a\", \"elementStyle\": [\"aat:300265532\"], \"elementTextBlocks\": [\"مشهور است السعلات او ديويست بر شکل زنان در بيشه ا از آن بسيار باشد اگر بر کسی ظفر يابد با او بازی کند\"], \"elementType\": \"mdhn:Text_or_Verses\"}, {\"croppedImage\": \"https://image.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003-000-00441.jp2/836,3275,2274,686/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"و او را زحمت بسيار دهد و چنين گويند که عمروبن يرفوع روح السعلات و او لدها زمانی دراز با السعلات با هم بودند\", \"elementLabel\": \"Textblock4 in f219a\", \"elementStyle\": [\"aat:300265532\"], \"elementTextBlocks\": [\"و او را زحمت بسيار دهد و چنين گويند که عمروبن يرفوع روح السعلات و او لدها زمانی دراز با السعلات با هم بودند\"], \"elementType\": \"mdhn:Text_or_Verses\"}], \"mid\": \"MS-PERSIAN-00003\", \"scriptStyle\": [\"aat:300265532\"]}",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "534",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian MS 3",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Manchester University Library",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MS-PERSIAN-00003",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1632\"], \"gregorian_82b\": [\"1632\"], \"hijri_82a\": [\"1041\"], \"hijri_82b\": [\"1041\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "1632 AD",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "1041 AH",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "FihristRecord",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "https://www.fihrist.org.uk/catalog/manuscript_6790",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "manuscript_6790",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://www.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00003",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Ajāyib al-Makhlūqāt Persian MS 37",
+                    "@language": "en"
+                },
+                {
+                    "@value": "عجايب المخلوقات",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ajāyib al-Makhlūqāt Persian MS 37",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "عجايب المخلوقات",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "606",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian MS 37",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Manchester University Library",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MS-PERSIAN-00037",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1440\"], \"gregorian_82b\": [\"1440\"], \"hijri_82a\": [\"843\"], \"hijri_82b\": [\"843\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1440 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "FihristRecord",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "https://www.fihrist.org.uk/catalog/manuscript_6868",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "manuscript_6868",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://www.digitalcollections.manchester.ac.uk/iiif/MS-PERSIAN-00037",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Ajāʼib al-makhlūqāt wa-gharāʼib al-mawjūdāt.",
+                    "@language": "en"
+                },
+                {
+                    "@value": "عجايب المخلوقات وغرايب الموجودات",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ajāʼib al-makhlūqāt wa-gharāʼib al-mawjūdāt.",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "عجايب المخلوقات وغرايب الموجودات",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "502",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "da45a495-2286-4fa6-99f0-b7c2a4ab6f6f",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Princeton University Library",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "da45a495-2286-4fa6-99f0-b7c2a4ab6f6f",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1700\"], \"gregorian_82b\": [\"1799\"], \"hijri_82a\": [\"1111\"], \"hijri_82b\": [\"1214\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "~1700 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://figgy.princeton.edu/concern/scanned_resources/da45a495-2286-4fa6-99f0-b7c2a4ab6f6f/manifest",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Ajāʼib al-makhlūqāt",
+                    "@language": "en"
+                },
+                {
+                    "@value": "عجايب المخلوقات وغرايب الموجودات",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ajāʼib al-makhlūqāt",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "عجايب المخلوقات وغرايب الموجودات",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "States",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "{\"basse64\": \"ewogICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvY2FudmFzL2YyIiwKICAgICJ0eXBlIjogIkNhbnZhcyIsCiAgICAicGFydE9mIjogWwogICAgICAgIHsKICAgICAgICAgICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvbWFuaWZlc3QuanNvbiIsCiAgICAgICAgICAgICJ0eXBlIjogIk1hbmlmZXN0IgogICAgICAgIH0KICAgIF0KfQ==\", \"canvas\": \"http://cudl.lib.cam.ac.uk/iiif/MS-NN-00003-00074/canvas/133\", \"canvasType\": [\"aat:300189604\", \"aat:500181050\", \"aat:300079783\", \"aat:300266660\"], \"cid\": \"0133\", \"croppedFigures\": [{\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00133.jp2/4518,2979,1139,2211/full/0/default.jpg\", \"elementLOUD\": [\"mdhn:Divs\"], \"elementLabel\": \"Sagsar creatures cropped figure from f66r\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00133.jp2/2541,4121,682,1176/full/0/default.jpg\", \"elementLOUD\": [\"mdhn:Divs\"], \"elementLabel\": \"Sagsar cropped figure from f66r\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00133.jp2/3351,3186,1243,1908/full/0/default.jpg\", \"elementLabel\": \"People captured cropped figure from f66r\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00133.jp2/2576,6148,870,1336/full/0/default.jpg\", \"elementLabel\": \"A Child sitted cropped figure from f66r\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00133.jp2/3436,6137,955,1371/full/0/default.jpg\", \"elementLabel\": \"Children sitted cropped figure from f66r\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00133.jp2/4361,5556,1143,1959/full/0/default.jpg\", \"elementLabel\": \"Two standing figures cropped figure from f66r\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}], \"depicts\": [\"mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat\", \"mdhn:Sagsar_Island\", \"mdhn:Building_Ornament\", \"mdhn:Persian_Architecture\", \"mdhn:Door\", \"mdhn:Dome\", \"mdhn:Flower\", \"mdhn:Blossom\", \"mdhn:Headgear\", \"mdhn:Rocks\", \"mdhn:Divs\", \"mdhn:Sagsar\"], \"folio\": \"f66r\", \"folioContains\": [\"HasPainting\", \"HasText\"], \"index\": 132, \"label\": \"Sagsar Island\", \"linguisticElements\": [{\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00133.jp2/2442,2250,3211,778/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"شاد می بودم تا يکی از ايشان دست بر گردن من نهاد که مرا  خبر بود که بر گردن من نشست\", \"elementLabel\": \"Textblock1 in 66r\", \"elementStyle\": [\"aat:300265532\"], \"elementTextBlocks\": [\"شاد می بودم تا يکی از ايشان دست بر گردن من نهاد که مرا  خبر بود که بر گردن من نشست\"], \"elementType\": \"mdhn:Text_or_Verses\"}, {\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00133.jp2/2543,7500,3103,334/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"ميگردانيدم و ثمره آن درختها ميچيد و ميخورد و به اصحاب خود ميداد و ايشان می خنديدند\", \"elementLabel\": \"Textblock2 in 66r\", \"elementStyle\": [\"aat:300265532\"], \"elementTextBlocks\": [\"ميگردانيدم و ثمره آن درختها ميچيد و ميخورد و به اصحاب خود ميداد و ايشان می خنديدند\"], \"elementType\": \"mdhn:Text_or_Verses\"}], \"mid\": \"MS-NN-00003-00074\", \"scriptStyle\": [\"aat:300265532\"]}",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "{\"basse64\": \"ewogICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvY2FudmFzL2YyIiwKICAgICJ0eXBlIjogIkNhbnZhcyIsCiAgICAicGFydE9mIjogWwogICAgICAgIHsKICAgICAgICAgICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvbWFuaWZlc3QuanNvbiIsCiAgICAgICAgICAgICJ0eXBlIjogIk1hbmlmZXN0IgogICAgICAgIH0KICAgIF0KfQ==\", \"canvas\": \"http://cudl.lib.cam.ac.uk/iiif/MS-NN-00003-00074/canvas/190\", \"canvasType\": [\"aat:300189604\", \"aat:500181051\", \"aat:500011065\", \"aat:300266660\"], \"cid\": \"0190\", \"depicts\": [\"mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat\", \"mdhn:Bab1_Chapter1_Madaniat\"], \"folio\": \"f94v\", \"folioContains\": [\"HasIlluminating\", \"HasOnvan\"], \"index\": 189, \"label\": \"Opening Illuminated Unwan Page  \", \"linguisticElements\": [{\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00190.jp2/918,848,3163,2601/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"النطر الاول فی المعدنيات\", \"elementLabel\": \"Headpiece1 in f94v\", \"elementStyle\": [\"aat:300265540\"], \"elementType\": \"mdhn:Illuminated_Headpiece\"}], \"mid\": \"MS-NN-00003-00074\", \"scriptStyle\": [\"aat:300265540\"]}",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "{\"basse64\": \"ewogICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvY2FudmFzL2YyIiwKICAgICJ0eXBlIjogIkNhbnZhcyIsCiAgICAicGFydE9mIjogWwogICAgICAgIHsKICAgICAgICAgICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvbWFuaWZlc3QuanNvbiIsCiAgICAgICAgICAgICJ0eXBlIjogIk1hbmlmZXN0IgogICAgICAgIH0KICAgIF0KfQ==\", \"canvas\": \"http://cudl.lib.cam.ac.uk/iiif/MS-NN-00003-00074/canvas/216\", \"canvasType\": [\"aat:300189604\", \"aat:500181051\", \"aat:500011065\", \"aat:300266660\"], \"cid\": \"0216\", \"depicts\": [\"mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat\", \"mdhn:Bab1_Chapter2_Nabatat\"], \"folio\": \"f107v\", \"folioContains\": [\"HasIlluminating\", \"HasOnvan\"], \"index\": 215, \"label\": \"Opening Illuminated Unwan Page\", \"linguisticElements\": [{\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00216.jp2/1006,1257,3083,2474/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"النطر الثالث فی النبتات(از نظر ترتيبی ظاهرا بايد الثانی باشد)\", \"elementLabel\": \"Headpiece1 in f216v\", \"elementStyle\": [\"aat:300265540\"], \"elementType\": \"mdhn:Illuminated_Headpiece\"}], \"mid\": \"MS-NN-00003-00074\", \"scriptStyle\": [\"aat:300265540\"]}",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "{\"basse64\": \"ewogICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvY2FudmFzL2YyIiwKICAgICJ0eXBlIjogIkNhbnZhcyIsCiAgICAicGFydE9mIjogWwogICAgICAgIHsKICAgICAgICAgICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvbWFuaWZlc3QuanNvbiIsCiAgICAgICAgICAgICJ0eXBlIjogIk1hbmlmZXN0IgogICAgICAgIH0KICAgIF0KfQ==\", \"canvas\": \"http://cudl.lib.cam.ac.uk/iiif/MS-NN-00003-00074/canvas/266\", \"canvasType\": [\"aat:300189604\", \"aat:500181051\", \"aat:500011065\", \"aat:300266660\"], \"cid\": \"0266\", \"depicts\": [\"mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat\", \"mdhn:Bab1_Chapter3_Hayavan\"], \"folio\": \"f133r\", \"folioContains\": [\"HasIlluminating\", \"HasOnvan\"], \"index\": 265, \"label\": \"Opening Illuminated Unwan Page\", \"linguisticElements\": [{\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00267.jp2/2326,2257,3054,1320/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"النطر الثالث فی الحيوان\", \"elementLabel\": \"Headpiece1 in f133r\", \"elementStyle\": [\"aat:300265540\"], \"elementType\": \"mdhn:Illuminated_Headpiece\"}], \"mid\": \"MS-NN-00003-00074\", \"scriptStyle\": [\"aat:300265540\"]}",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "{\"basse64\": \"ewogICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvY2FudmFzL2YyIiwKICAgICJ0eXBlIjogIkNhbnZhcyIsCiAgICAicGFydE9mIjogWwogICAgICAgIHsKICAgICAgICAgICAgImlkIjogImh0dHBzOi8vZ2FsbGljYS5ibmYuZnIvaWlpZi9hcms6LzEyMTQ4L2J0djFiODQyMjk5NXQvbWFuaWZlc3QuanNvbiIsCiAgICAgICAgICAgICJ0eXBlIjogIk1hbmlmZXN0IgogICAgICAgIH0KICAgIF0KfQ==\", \"canvas\": \"http://cudl.lib.cam.ac.uk/iiif/MS-NN-00003-00074/canvas/283\", \"canvasType\": [\"aat:300189604\", \"aat:500181051\", \"aat:500011065\", \"aat:300266660\"], \"cid\": \"0283\", \"depicts\": [\"mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat\", \"mdhn:Bab1_Chapter4_Tashrih_Fi_Aza_al_Ensan\"], \"folio\": \"f141r\", \"folioContains\": [\"HasIlluminating\", \"HasOnvan\"], \"index\": 282, \"label\": \"Opening Illuminated Unwan Page\", \"linguisticElements\": [{\"croppedImage\": \"https://images.lib.cam.ac.uk/iiif/MS-NN-00003-00074-000-00283.jp2/2293,4824,3073,676/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"فصل فی تشريح اعضاء الانسان\", \"elementLabel\": \"Headpiece1 in f141r\", \"elementStyle\": [\"aat:300265540\"], \"elementType\": \"mdhn:Illuminated_Headpiece\"}], \"mid\": \"MS-NN-00003-00074\", \"scriptStyle\": [\"aat:300265540\"]}",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "496",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MS Nn.3.74",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cosmography",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Ajayeb_al_Makhluqat_Gharayeb_al_Mawhudat",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Cambridge University Library",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MS-NN-00003-00074",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1566\"], \"gregorian_82b\": [\"1566\"], \"hijri_82a\": [\"973\"], \"hijri_82b\": [\"973\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "1566 AD",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "974 AH",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "FihristRecord",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "https://www.fihrist.org.uk/catalog/manuscript_1879",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "manuscript_1879",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://cudl.lib.cam.ac.uk//iiif/MS-NN-00003-00074",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Ajāʼib al-makhlūqāt wa-gharāʼib al-mawjūdāt.",
+                    "@language": "en"
+                },
+                {
+                    "@value": "عجايب المخلوقات وغرايب الموجودات",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ajāʼib al-makhlūqāt wa-gharāʼib al-mawjūdāt.",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "عجايب المخلوقات وغرايب الموجودات",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "207",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "da45a495-2286-4fa6-99f0-b7c2a4ab6f6f",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300404208",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "LOC",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "amed.00437031265",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1866\"], \"gregorian_82b\": [\"1866\"], \"hijri_82a\": [\"1282\"], \"hijri_82b\": [\"1282\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "1866 AD",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "1283 AH",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://www.loc.gov/resource/amed.00437031265/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Ajāʼib al-makhlūqāt wa-gharāʼib al-mawjūdāt.",
+                    "@language": "en"
+                },
+                {
+                    "@value": "عجايب المخلوقات وغرايب الموجودات",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ajāʼib al-makhlūqāt wa-gharāʼib al-mawjūdāt.",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "عجايب المخلوقات وغرايب الموجودات",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Zakariya al-Qazwini",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q144639",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Zakariya_al_Qazwini\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "287",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Styles",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300265532",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "507575310",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300265483",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300404208",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417791",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300054287",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300185684",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "LOC",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2016397281",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1892\"], \"gregorian_82b\": [\"1892\"], \"hijri_82a\": [\"1309\"], \"hijri_82b\": [\"1309\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "1892 AD",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "1310 AH",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://www.loc.gov/item/2016397281/manifest.json",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": {
+        "@value": "A collection of Zakariya al-Qazwini manuscripts including single volume of his works.",
+        "@language": "en"
+    }
+}

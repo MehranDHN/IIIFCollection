@@ -1,0 +1,914 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ThomasJBryanCollection.json",
+    "@type": "sc:Collection",
+    "label": "Thomas J Bryan Collection",
+    "viewingHint": "multi-part",
+    "navDate": "1859-09-15T12:00:00.0000000Z",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 90 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Folio and Content Decomposition",
+            "value": "A core innovation in IIIFDexir is the granular decomposition of manuscript folios leveraging the IIIF Canvas concept (IIIF Presentation API). Each folio is modeled as a Canvas, which serves as a spatial container for its visual and textual content. This is further broken down into multiple content elements—discrete, semantically rich units that enable precise annotation, querying, and interoperability"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/IIIF2Collection.json",
+    "thumbnail": [
+        {
+            "@id": "https://iiif.archive.org/image/iiif/3/safavid-iran%2FSafavid_Iran_jp2.zip%2FSafavid_Iran_jp2%2FSafavid_Iran_0000.jp2/full/700,/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 1023,
+            "width": 700
+        }
+    ],
+    "manifests": [
+        {
+            "label": {
+                "@value": "Safavid Iran",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Safavid Iran",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Thomas J Bryan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE220188717",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "152",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "safavid-iran",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"2026\"], \"gregorian_82b\": [\"2026\"], \"hijri_82a\": [\"1444\"], \"hijri_82b\": [\"1444\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2026 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/safavid-iran/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Qajar Iran",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Qajar Iran",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Thomas J Bryan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE220188717",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "166",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "qajar-iran",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"2026\"], \"gregorian_82b\": [\"2026\"], \"hijri_82a\": [\"1444\"], \"hijri_82b\": [\"1444\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2026 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/qajar-iran/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Afsharid Iran",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Afsharid Iran",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Thomas J Bryan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE220188717",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "166",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "afsharid-iran",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"2026\"], \"gregorian_82b\": [\"2026\"], \"hijri_82a\": [\"1444\"], \"hijri_82b\": [\"1444\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2026 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/afsharid-iran/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "The Parthian Empire",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "The Parthian Empire",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Thomas J Bryan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE220188717",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "134",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "the-parthian-empire",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"2026\"], \"gregorian_82b\": [\"2026\"], \"hijri_82a\": [\"1444\"], \"hijri_82b\": [\"1444\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2026 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/the-parthian-empire/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "The Parthian Empire",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "The Parthian Empire",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Thomas J Bryan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE220188717",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "134",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "the-parthian-empire",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"2026\"], \"gregorian_82b\": [\"2026\"], \"hijri_82a\": [\"1444\"], \"hijri_82b\": [\"1444\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2026 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/the-parthian-empire/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "The Seleucid Empire",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "The Seleucid Empire",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Thomas J Bryan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE220188717",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "126",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "the-seleucid-empire",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"2026\"], \"gregorian_82b\": [\"2026\"], \"hijri_82a\": [\"1444\"], \"hijri_82b\": [\"1444\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2026 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/the-seleucid-empire/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Achaemenid Persia",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Achaemenid Persia",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Thomas J Bryan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE220188717",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "126",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "achaemenid-persia",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"2026\"], \"gregorian_82b\": [\"2026\"], \"hijri_82a\": [\"1444\"], \"hijri_82b\": [\"1444\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2026 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/achaemenid-persia/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "The Sasanian Empire",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "The Sasanian Empire",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Thomas J Bryan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE220188717",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "161",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "the-sasanian-empire",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"2026\"], \"gregorian_82b\": [\"2026\"], \"hijri_82a\": [\"1444\"], \"hijri_82b\": [\"1444\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2026 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/the-sasanian-empire/manifest.json",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": {
+        "@value": "Machine generated Articles about the Thomas J Bryan Collection, a digital cultural heritage collection of Persian/Iranian materials, structured as a IIIF Collection with semantic enrichment and folio decomposition.",
+        "@language": "en"
+    }
+}

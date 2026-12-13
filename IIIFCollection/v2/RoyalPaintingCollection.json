@@ -1,0 +1,4388 @@
+{
+    "@context": [
+        "http://iiif.io/api/presentation/2/context.json",
+        {
+            "aat": "http://vocab.getty.edu/aat/",
+            "schema": "https://schema.org/",
+            "tgm": "http://id.loc.gov/vovabulary/graphicMaterials/"
+        }
+    ],
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/RoyalPaintingCollection.json",
+    "@type": "sc:Collection",
+    "label": "Royal Painting Collection",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 90 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Folio and Content Decomposition",
+            "value": "A core innovation in IIIFDexir is the granular decomposition of manuscript folios leveraging the IIIF Canvas concept (IIIF Presentation API). Each folio is modeled as a Canvas, which serves as a spatial container for its visual and textual content. This is further broken down into multiple content elements—discrete, semantically rich units that enable precise annotation, querying, and interoperability"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "logo": "https://pbs.twimg.com/profile_images/1618734410865459200/NyWpyMqQ_400x400.jpg",
+    "thumbnail": [
+        {
+            "@id": "https://iiif.archive.org/image/iiif/3/Brooklyn_169329%2FBrooklyn_169329.jpg/48,74,994,1421/700,/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 1001,
+            "width": 700
+        }
+    ],
+    "viewingHint": "multi-part",
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/DepartedFolioCollection.json",
+    "manifests": [
+        {
+            "label": {
+                "@value": "Folio 57 from an Album of Drawings and Paintings: Muhammad Shah Qajar, seated on a chair (recto); Crown imperial (fritillaria imperialis) (verso)",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Folio 57 from an Album of Drawings and Paintings: Muhammad Shah Qajar, seated on a chair (recto); Crown imperial (fritillaria imperialis) (verso)",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Unknown",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q000000",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Mohammad_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1960.161.57",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Mohammad_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Harvard Art Museums",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "98446",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1800\"], \"gregorian_82b\": [\"1800\"], \"hijri_82a\": [\"1214\"], \"hijri_82b\": [\"1214\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1800 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.harvardartmuseums.org/manifests/object/98446",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Prince Nasir al-Din Mirza",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Prince Nasir al-Din Mirza",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Aqa Buzurg Shirazi",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q98939432",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Aqa_Buzurg_Shirazi\"], \"ReferredTo\": [\"mdhn:Naser_al_Din_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1960.161.57",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Naser_al_Din_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Metropolitan Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Metropoilitan_2017_692_5",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1840\"], \"gregorian_82b\": [\"1840\"], \"hijri_82a\": [\"1255\"], \"hijri_82b\": [\"1255\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1840 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Metropoilitan_2017_692_5/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of a young Prince, Possibly NASIR AL-DIN MIRZA",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of a young Prince, Possibly NASIR AL-DIN MIRZA",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Bahram Kirmanshahi",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q42560982",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Bahram_Kirmanshahi\"], \"ReferredTo\": [\"mdhn:Naser_al_Din_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MAO_776",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Naser_al_Din_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MAO_776",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1840\"], \"gregorian_82b\": [\"1840\"], \"hijri_82a\": [\"1255\"], \"hijri_82b\": [\"1255\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1840 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MAO_776/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Mirza Taqi Khan Amir Nizam (Amir Kabir) discutant avec Aziz Khan Sardar",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Mirza Taqi Khan Amir Nizam (Amir Kabir) discutant avec Aziz Khan Sardar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mirza Abolhassan Khan Ghaffari",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4055189",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormaerOwner\": [\"mdhn:Yedda_Godard\"], \"Painter\": [\"mdhn:Mirza_Abolhassan_Khan_Ghaffari\"], \"ReferredTo\": [\"mdhn:Amir_Kabir\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MAO_595",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Amir_Kabir",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MAO_595",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MAO_595/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait du prince Murad Mirza Hussam al-Saltana, gouverneur du Khurasan",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait du prince Murad Mirza Hussam al-Saltana, gouverneur du Khurasan",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mirza Abolhassan Khan Ghaffari",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4055189",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mirza_Abolhassan_Khan_Ghaffari\"], \"ReferredTo\": [\"mdhn:Morad_Mirza_Hesam_o_Saltaneh\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MAO_782",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Morad_Mirza_Hesam_o_Saltaneh",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MAO_782",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MAO_782/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Fath Ali Shah Qajar",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Fath Ali Shah Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mihr_Ali",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4298226",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mihr_Ali\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "169329",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Brooklyn Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Brooklyn_169329",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1815\"], \"gregorian_82b\": [\"1815\"], \"hijri_82a\": [\"1230\"], \"hijri_82b\": [\"1230\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1815 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Brooklyn_169329/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait de Nasir al-Din Shah",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait de Nasir al-Din Shah",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mirza Abolhassan Khan Ghaffari",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4055189",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mirza_Abolhassan_Khan_Ghaffari\"], \"ReferredTo\": [\"mdhn:Naser_al_Din_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MAO_777",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Naser_al_Din_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MAO_777",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MAO_777/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Fath Ali Shah Qajar",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Fath Ali Shah Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mihr_Ali",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4298226",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mihr_Ali\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "169329",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MV_6358",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1815\"], \"gregorian_82b\": [\"1815\"], \"hijri_82a\": [\"1230\"], \"hijri_82b\": [\"1230\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1815 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MV_6358/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Aqa Muhammad Hasan Sardar",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Aqa Muhammad Hasan Sardar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mirza Abolhassan Khan Ghaffari",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4055189",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mirza_Abolhassan_Khan_Ghaffari\"], \"ReferredTo\": [\"mdhn:Mohammad_Hassan_Khan_Sardar_Irvani\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MAO_789",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Mohammad_Hassan_Khan_Sardar_Irvani",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MAO_789",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1815\"], \"gregorian_82b\": [\"1815\"], \"hijri_82a\": [\"1230\"], \"hijri_82b\": [\"1230\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1815 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MAO_789/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Aqa Yaghma Jandaqi",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Aqa Yaghma Jandaqi",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Aqa Buzurg Shirazi",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q98939432",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Aqa_Buzurg_Shirazi\"], \"ReferredTo\": [\"mdhn:Yaghma_Jandaghi\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MAO_779",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Yaghma_Jandaghi",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MAO_779",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MAO_779/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Dust Ali Khan Mu'ayyir al-Mamalik Nizam al-Dawla",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Dust Ali Khan Mu'ayyir al-Mamalik Nizam al-Dawla",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mirza Abolhassan Khan Ghaffari",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4055189",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mirza_Abolhassan_Khan_Ghaffari\"], \"ReferredTo\": [\"mdhn:Dust_Ali_Khan_Moayyer_al_Mamalek_Nizam_al_Dawla\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MAO_781",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Dust_Ali_Khan_Moayyer_al_Mamalek_Nizam_al_Dawla",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MAO_781",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MAO_781/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Mirza aqa Khan Nuri Sadr Azam",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Mirza aqa Khan Nuri Sadr Azam",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mirza Abolhassan Khan Ghaffari",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4055189",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mirza_Abolhassan_Khan_Ghaffari\"], \"ReferredTo\": [\"mdhn:Mirza_Aqa_Khan_Nuri\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MAO_787",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Mirza_Aqa_Khan_Nuri",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MAO_787",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MAO_787/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Ardashir Mirza, gouverneur de Teheran",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Ardashir Mirza, gouverneur de Teheran",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mirza Abolhassan Khan Ghaffari",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4055189",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mirza_Abolhassan_Khan_Ghaffari\"], \"ReferredTo\": [\"mdhn:Ardashir_Mirza_Rukn_al_Dawla\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "MAO_788",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Ardashir_Mirza_Rukn_al_Dawla",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Louvre_MAO_788",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Louvre_MAO_788/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834(Original)",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834(Original)",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mihr_Ali",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4298226",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mihr_Ali\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "3",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "ME.9-2022",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "O1549069",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1810\"], \"gregorian_82b\": [\"1810\"], \"hijri_82a\": [\"1224\"], \"hijri_82b\": [\"1224\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1810 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.vam.ac.uk/collections/O1549069/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mihr_Ali",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4298226",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mihr_Ali\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "ME.9-2022",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "VAM_ME_9_2022",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1810\"], \"gregorian_82b\": [\"1810\"], \"hijri_82a\": [\"1224\"], \"hijri_82b\": [\"1224\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1810 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/VAM_ME_9_2022/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834 (Details 1)",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834 (Details 1)",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mihr_Ali",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4298226",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mihr_Ali\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "ME.9-2022",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "VAM_ME_9_2022_Details1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1810\"], \"gregorian_82b\": [\"1810\"], \"hijri_82a\": [\"1224\"], \"hijri_82b\": [\"1224\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1810 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/VAM_ME_9_2022_Details1/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834 (Details 2)",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834 (Details 2)",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mihr_Ali",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4298226",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mihr_Ali\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "ME.9-2022",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "VAM_ME_9_2022_Details2",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1810\"], \"gregorian_82b\": [\"1810\"], \"hijri_82a\": [\"1224\"], \"hijri_82b\": [\"1224\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1810 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/VAM_ME_9_2022_Details2/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834 (Details 3)",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait in oils of Fath Ali Shah Qajar, ruler of Iran from 1797 to 1834 (Details 3)",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mihr_Ali",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4298226",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mihr_Ali\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "ME.9-2022",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "VAM_ME_9_2022_Details3",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1810\"], \"gregorian_82b\": [\"1810\"], \"hijri_82a\": [\"1224\"], \"hijri_82b\": [\"1224\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1810 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/VAM_ME_9_2022_Details3/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Fath Ali Shah(Original)",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Fath Ali Shah(Original)",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Abdallah Khan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4664663",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Abdallah_Khan\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "3",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "707-1876",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "O97147",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1810\"], \"gregorian_82b\": [\"1810\"], \"hijri_82a\": [\"1224\"], \"hijri_82b\": [\"1224\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1810 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.vam.ac.uk/collections/O97147/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Fath Ali Shah 1",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Fath Ali Shah 1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Abdallah Khan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4664663",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Abdallah_Khan\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "707-1876",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "VAM_707_1876",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1810\"], \"gregorian_82b\": [\"1810\"], \"hijri_82a\": [\"1224\"], \"hijri_82b\": [\"1224\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1810 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/VAM_707_1876/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Fath Ali Shah 2",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Fath Ali Shah 2",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Abdallah Khan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4664663",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Abdallah_Khan\"], \"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "707-1876",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "VAM_707_1876_2",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1810\"], \"gregorian_82b\": [\"1810\"], \"hijri_82a\": [\"1224\"], \"hijri_82b\": [\"1224\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1810 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/VAM_707_1876_2/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Fath Ali Shah Qajar(Original)",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Fath Ali Shah Qajar(Original)",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Unknown",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE2776110001",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "IM.289-1914",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "O405531",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.vam.ac.uk/collections/O405531/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Fath Ali Shah Qajar",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Fath Ali Shah Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Unknown",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE2776110001",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Fath_Ali_Shah_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "IM.289-1914",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Fath_Ali_Shah_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "VAM_707_1876",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/VAM_707_1876/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Nadir Shah",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Nadir Shah",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Unknown",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE2776110001",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Nader_Shah\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "3",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "IM.289-1914",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Nader_Shah",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "O120816",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1742\"], \"gregorian_82b\": [\"1742\"], \"hijri_82a\": [\"1154\"], \"hijri_82b\": [\"1154\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1742 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.vam.ac.uk/collections/O120816/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Nadir Shah",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Nadir Shah",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Unknown",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE2776110001",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Nader_Shah\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "IM.289-1914",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Nader_Shah",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "O81782",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.vam.ac.uk/collections/O81782/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Nadir Shah",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Nadir Shah",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Unknown",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE2776110001",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Nader_Shah\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "IS.136-1953",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Nader_Shah",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "O432930",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1840\"], \"gregorian_82b\": [\"1840\"], \"hijri_82a\": [\"1255\"], \"hijri_82b\": [\"1255\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1840 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.vam.ac.uk/collections/O432930/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Aga Muhammad Khan Qajar",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Aga Muhammad Khan Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Unknown",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE2776110001",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"ReferredTo\": [\"mdhn:Agha_Mohammad_Khan_Qajar\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "IS.137-1953",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Agha_Mohammad_Khan_Qajar",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Victoria and Albert Museum",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "O432929",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1840\"], \"gregorian_82b\": [\"1840\"], \"hijri_82a\": [\"1255\"], \"hijri_82b\": [\"1255\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1840 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.vam.ac.uk/collections/O432929/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Portrait of Hossein-Ali Khan Moayyer al-Mamalek",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Portrait of Hossein-Ali Khan Moayyer al-Mamalek",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Mirza Abolhassan Khan Ghaffari",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4055189",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Painter\": [\"mdhn:Mirza_Abolhassan_Khan_Ghaffari\"], \"ReferredTo\": [\"mdhn:Hossein_Ali_Khan_Moayyer_al_Mamalek\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "lot-4892521",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Agent",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "fhkb:Hossein_Ali_Khan_Moayyer_al_Mamalek",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Christies_Lot_4892521",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Christies_Lot_4892521/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "A MAGNIFICENT QAJAR GROUP PORTRAIT",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "A MAGNIFICENT QAJAR GROUP PORTRAIT",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Abdallah Khan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q4055189",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Abdallah_Khan",
+                        "@language": "Painter"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "biblissima",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://data.biblissima.fr/entity/Q00000",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Shelfmark",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "lot-4892521",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011056",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Christies_Lot_6308183",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1820\"], \"gregorian_82b\": [\"1820\"], \"hijri_82a\": [\"1235\"], \"hijri_82b\": [\"1235\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1820 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/Christies_Lot_6308183/manifest.json",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": {
+        "@value": "Royal Painting Collection",
+        "@language": "en"
+    }
+}

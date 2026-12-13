@@ -1,0 +1,867 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/MayronBementSmithCollection.json",
+    "@type": "sc:Collection",
+    "label": "Mayron Bement Smith Collection",
+    "viewingHint": "multi-part",
+    "navDate": "1900-09-15T12:00:00.0000000Z",
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/IIIF2Collection.json",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 90 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Folio and Content Decomposition",
+            "value": "A core innovation in IIIFDexir is the granular decomposition of manuscript folios leveraging the IIIF Canvas concept (IIIF Presentation API). Each folio is modeled as a Canvas, which serves as a spatial container for its visual and textual content. This is further broken down into multiple content elements—discrete, semantically rich units that enable precise annotation, querying, and interoperability"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "thumbnail": [
+        {
+            "@id": "https://ids.si.edu/ids/iiif/FS-FSA-2026-004339/74,70,2332,2839/700,/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 852,
+            "width": 700
+        }
+    ],
+    "collections": [
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/BSMasjidJomehCollection.json",
+            "@type": "sc:Collection",
+            "label": "Masjid-i Jomeh",
+            "viewingHint": "multi-part",
+            "navDate": "1930-09-15T12:00:00.0000000Z",
+            "within": ""
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/VaraminPhotographs195Collection.json",
+            "@type": "sc:Collection",
+            "label": "Varamin Photographs 195 G",
+            "viewingHint": "multi-part",
+            "navDate": "1930-09-15T12:00:00.0000000Z",
+            "within": ""
+        }
+    ],
+    "manifests": [
+        {
+            "label": {
+                "@value": "Khamseh, tomb tower",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Khamseh, tomb tower",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "tgm:tgm008779_Religious_facilities",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "tgm:tgm009579_Shrines",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011068",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300046300",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Sova",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-004339",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1965\"], \"gregorian_82b\": [\"1965\"], \"hijri_82a\": [\"1384\"], \"hijri_82b\": [\"1384\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1965 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-004339",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Khamseh, tomb tower (Back)",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Khamseh, tomb tower (Back)",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Myron_Bement_Smith\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "tgm:tgm008779_Religious_facilities",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "tgm:tgm009579_Shrines",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011068",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300046300",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Sova",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA-2026-004340",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1965\"], \"gregorian_82b\": [\"1965\"], \"hijri_82a\": [\"1384\"], \"hijri_82b\": [\"1384\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1965 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA-2026-004340",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Vicinity of Shiraz (Iran): Tomb of the Poet Sa'adie (Saadi)",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Vicinity of Shiraz (Iran): Tomb of the Poet Sa'adie (Saadi)",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Antoin_Sevruguin\"], \"ReferredTo\": [\"mdhn:Saadi_Shirazi\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "tgm:tgm008779_Religious_facilities",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "tgm:tgm009579_Shrines",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011068",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Cypress",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgn:tgn7002148",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "tgn:tgn0000515",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Description",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "On recto of the print, handwritten number (inked, probably by Antoin Sevruguin) reads, \"411.\" On recto of the print, scratched handwritten number (inked, probably by Antoin Sevruguin) reads, \"1640.\" On verso of the print (lower left corner), original stamp, in French and Persian, reads, \"Photographie Sevruguin.\" On verso of the print, Myron Bement Smith caption in English reads, \"Persia; Shiraz(?) area, Caravanserai (near Shiraz?).\" ",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300046300",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Sova",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA_A.4_2.12.Sm.72",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1901\"], \"gregorian_82b\": [\"1901\"], \"hijri_82a\": [\"1318\"], \"hijri_82b\": [\"1318\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1901 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA_A.4_2.12.Sm.72",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Men and Horses in a Caravansarai",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Men and Horses in a Caravansarai",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Antoin_Sevruguin\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:tgm002198_Clothing__dress",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Horse_Spur",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Horse_Tack",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Horse_Saddle",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:HorseStirrup",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Horse",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Headgear",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011068",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300007148",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Description",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "On recto of the print, handwritten number (inked, probably by Antoin Sevruguin) reads, \"808.\" On recto of the print, scratched handwritten number (inked, probably by Antoin Sevruguin) reads, \"1689.\" ",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300046300",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Sova",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA_A.4_2.12.Up.39",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1901\"], \"gregorian_82b\": [\"1901\"], \"hijri_82a\": [\"1318\"], \"hijri_82b\": [\"1318\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1901 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA_A.4_2.12.Up.39",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "People and Animals outside a Caravansarai",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "People and Animals outside a Caravansarai",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Myron Bement Smith",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q98396885",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Myron_Bement_Smith\"], \"GiftFrom\": [\"mdhn:Katherine_Dennis_Smith\"], \"Photographer\": [\"mdhn:Antoin_Sevruguin\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:tgm002198_Clothing__dress",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Horse_Spur",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Horse_Tack",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Horse_Saddle",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:HorseStirrup",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Horse",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "mdhn:Headgear",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011068",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300007148",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Description",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "On recto of the print, handwritten number (inked, probably by Antoin Sevruguin) reads, \"30.\" On recto of the print, scratched handwritten number (inked, probably by Antoin Sevruguin) reads, \"1693.\"",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300046300",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Sova",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "FS-FSA_A.4_2.12.Up.40",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1901\"], \"gregorian_82b\": [\"1901\"], \"hijri_82a\": [\"1318\"], \"hijri_82b\": [\"1318\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1901 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://ids.si.edu/ids/manifest/FS-FSA_A.4_2.12.Up.40",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": {
+        "@value": "The Myron Bement Smith collection consists of two parts, the papers of Myron Bement Smith and his wife Katharine and the Islamic Archives. It contains substantial material about his field research in Italy in the 1920s and his years working on Islamic architecture in Iran in the 1930s. Letters describe the milieu in which he operated in Rochester NY and New York City in the 1920s and early 1930s; the Smiths' life in Iran from 1933 to 1937; and the extensive network of academic and social contacts that Myron and Katharine developed and maintained over his lifetime. The Islamic Archives was a project to which Smith devoted most of his professional life. It includes both original materials, such as his photographs and notes, and items acquired by him from other scholars or experts on Islamic art and architecture. Smith intended the Archives to serve as a resource for scholars interested in the architecture and art of the entire Islamic world although he also included some materials about non-Islamic architecture.",
+        "@language": "en"
+    }
+}

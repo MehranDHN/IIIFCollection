@@ -1,0 +1,4802 @@
+{
+    "@context": [
+        "http://iiif.io/api/presentation/2/context.json",
+        {
+            "aat": "http://vocab.getty.edu/aat/",
+            "schema": "https://schema.org/",
+            "wd": "https://www.wikidata.org/wiki/",
+            "tgm": "http://id.loc.gov/vovabulary/graphicMaterials/"
+        }
+    ],
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/IIIF2Collection.json",
+    "@type": "sc:Collection",
+    "label": "MDHN's IIIFDexir Collection",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 90 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Folio and Content Decomposition",
+            "value": "A core innovation in IIIFDexir is the granular decomposition of manuscript folios leveraging the IIIF Canvas concept (IIIF Presentation API). Each folio is modeled as a Canvas, which serves as a spatial container for its visual and textual content. This is further broken down into multiple content elements—discrete, semantically rich units that enable precise annotation, querying, and interoperability"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "attribution": "Experimental. By:MehranDHN\n Twitter: https://x.com/Mehrandhn",
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "logo": "https://pbs.twimg.com/profile_images/1618734410865459200/NyWpyMqQ_400x400.jpg",
+    "thumbnail": [
+        {
+            "@id": "https://iiif.archive.org/image/iiif/3/20220516_20220516_1336%2F%D8%AC%D8%B2%D8%A1%20%D9%84%D9%84%D8%B3%D9%87%D8%B1%D9%88%D8%B1%D8%AF%D9%8A%20%D8%AF%D9%82%D8%A9%20%D8%B9%D8%A7%D9%84%D9%8A%D8%A9_jp2.zip%2F%D8%AC%D8%B2%D8%A1%20%D9%84%D9%84%D8%B3%D9%87%D8%B1%D9%88%D8%B1%D8%AF%D9%8A%20%D8%AF%D9%82%D8%A9%20%D8%B9%D8%A7%D9%84%D9%8A%D8%A9_jp2%2F%D8%AC%D8%B2%D8%A1%20%D9%84%D9%84%D8%B3%D9%87%D8%B1%D9%88%D8%B1%D8%AF%D9%8A%20%D8%AF%D9%82%D8%A9%20%D8%B9%D8%A7%D9%84%D9%8A%D8%A9_0068.jp2/full/708,/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 1017,
+            "width": 708
+        }
+    ],
+    "viewingHint": "multi-part",
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/IIIF2Collection.json",
+    "collections": [
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/WilliamsJacksonCollection.json",
+            "@type": "sc:Collection",
+            "label": "Abraham Valentine Williams Jackson",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AdamOleariusCollection.json",
+            "@type": "sc:Collection",
+            "label": "Adam Olearius",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AlbertGabrielCollection.json",
+            "@type": "sc:Collection",
+            "label": "Albert Gabriel",
+            "viewingHint": "multi-part",
+            "navDate": "1934-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AlbertGayetCollection.json",
+            "@type": "sc:Collection",
+            "label": "Albert Gayet",
+            "viewingHint": "multi-part",
+            "navDate": "1895-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AlbertHotzCollection.json",
+            "@type": "sc:Collection",
+            "label": "Albert Hotz",
+            "viewingHint": "multi-part",
+            "navDate": "1890-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/SoltykovCollection.json",
+            "@type": "sc:Collection",
+            "label": "Aleksej Soltykov",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AmbrosioBemboCollection.json",
+            "@type": "sc:Collection",
+            "label": "Ambrosio Bembo",
+            "viewingHint": "multi-part",
+            "navDate": "1670-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AndreDaulierCollection.json",
+            "@type": "sc:Collection",
+            "label": "Andre Daulier Deslandes",
+            "viewingHint": "multi-part",
+            "navDate": "1673-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AndreGodardCollection.json",
+            "@type": "sc:Collection",
+            "label": "Andre Godard",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ArnoldHeimCollection.json",
+            "@type": "sc:Collection",
+            "label": "Arnold Heim",
+            "viewingHint": "multi-part",
+            "navDate": "1846-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ArsislamicaCollection.json",
+            "@type": "sc:Collection",
+            "label": "Arsis islamica Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1880-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ArthurChristensenCollection.json",
+            "@type": "sc:Collection",
+            "label": "Arthur Christensen Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1880-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ArthurUphamPopeCollection.json",
+            "@type": "sc:Collection",
+            "label": "Arthur Upham Pope Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AudioMusicOralHistoryCollection.json",
+            "@type": "sc:Collection",
+            "label": "Audio, Music and Oral History",
+            "viewingHint": "multi-part",
+            "navDate": "1900-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AugusteRacinetCollection.json",
+            "@type": "sc:Collection",
+            "label": "Auguste Racinet Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1877-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AurelSteinCollection.json",
+            "@type": "sc:Collection",
+            "label": "Aurel Stein",
+            "viewingHint": "multi-part",
+            "navDate": "1930-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/BenjaminBurgesMooreCollection.json",
+            "@type": "sc:Collection",
+            "label": "Benjamin Burges Moore",
+            "viewingHint": "multi-part",
+            "navDate": "1915-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/CalligraphyCollection.json",
+            "@type": "sc:Collection",
+            "label": "Calligraphy Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1870-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/CarlaSerenaCollection.json",
+            "@type": "sc:Collection",
+            "label": "Carla Serena",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/CharlesJamesWillsCollection.json",
+            "@type": "sc:Collection",
+            "label": "Charles James Wills",
+            "viewingHint": "multi-part",
+            "navDate": "1891-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ClaudeAnetCollection.json",
+            "@type": "sc:Collection",
+            "label": "Claude Anet Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1900-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ClementdeBodeCollection.json",
+            "@type": "sc:Collection",
+            "label": "Clement de Bode Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/CornelisDeBruynCollection.json",
+            "@type": "sc:Collection",
+            "label": "Cornelis de Bruyn",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/DieulafoyCollection.json",
+            "@type": "sc:Collection",
+            "label": "Dieulafoy",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/VideoCollection.json",
+            "@type": "sc:Collection",
+            "label": "Documentary Videos",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EdwardAlexanderPowellCollection.json",
+            "@type": "sc:Collection",
+            "label": "Edward Alexander Powell",
+            "viewingHint": "multi-part",
+            "navDate": "1930-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EdwardBrowneCollection.json",
+            "@type": "sc:Collection",
+            "label": "Edward Granville Browne",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EdwinLordWeeksCollection.json",
+            "@type": "sc:Collection",
+            "label": "Edwin Lord Weeks",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EdwardStackCollection.json",
+            "@type": "sc:Collection",
+            "label": "Edward M. Stack",
+            "viewingHint": "multi-part",
+            "navDate": "1882-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EdwardScottWaringCollection.json",
+            "@type": "sc:Collection",
+            "label": "Edward Scott Waring",
+            "viewingHint": "multi-part",
+            "navDate": "1807-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EllaRebeDurandCollection.json",
+            "@type": "sc:Collection",
+            "label": "Ella Rebe Durand",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EllaSykesCollection.json",
+            "@type": "sc:Collection",
+            "label": "Ella Sykes",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EngelbertKaempferCollection.json",
+            "@type": "sc:Collection",
+            "label": "Engelbert Kaempfer",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ErichSchmidtCollection.json",
+            "@type": "sc:Collection",
+            "label": "Erich F. Schmidt",
+            "viewingHint": "multi-part",
+            "navDate": "1906-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ErnstHerzfeldCollection.json",
+            "@type": "sc:Collection",
+            "label": "Ernst Herzfeld Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ErnstHoeltzerCollection.json",
+            "@type": "sc:Collection",
+            "label": "Ernst Hoeltzer",
+            "viewingHint": "multi-part",
+            "navDate": "1890-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ErnstKuehnelCollection.json",
+            "@type": "sc:Collection",
+            "label": "Ernst Kühnel",
+            "viewingHint": "multi-part",
+            "navDate": "1966-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/FlandinCosteCollection.json",
+            "@type": "sc:Collection",
+            "label": "Eugene Flandin and Pascal Coste Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EugenioGaldieriCollection.json",
+            "@type": "sc:Collection",
+            "label": "Eugenio Galdieri",
+            "viewingHint": "multi-part",
+            "navDate": "1977-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EustachedeLoreyCollection.json",
+            "@type": "sc:Collection",
+            "label": "Eustache de LoreyCollection",
+            "viewingHint": "multi-part",
+            "navDate": "1900-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/FatherKrusinskiCollection.json",
+            "@type": "sc:Collection",
+            "label": "Father Krusinski",
+            "viewingHint": "multi-part",
+            "navDate": "1733-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/FrancisBradleyCollection.json",
+            "@type": "sc:Collection",
+            "label": "Francis Bradley",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/FredericDrewCollection.json",
+            "@type": "sc:Collection",
+            "label": "Frederic Drew",
+            "viewingHint": "multi-part",
+            "navDate": "1877-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/FriedrichSarreCollection.json",
+            "@type": "sc:Collection",
+            "label": "Friedrich Sarre",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/GabrielBonvalotCollection.json",
+            "@type": "sc:Collection",
+            "label": "Gabriel Bonvalot",
+            "viewingHint": "multi-part",
+            "navDate": "1889-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/GaspardDrouvilleCollection.json",
+            "@type": "sc:Collection",
+            "label": "Gaspard Drouville",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/CurzonCollection.json",
+            "@type": "sc:Collection",
+            "label": "George Nathaniel Curzon Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/GertrudeBellCollection.json",
+            "@type": "sc:Collection",
+            "label": "Gertrude Bell Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1914-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/HarfordJonesCollection.json",
+            "@type": "sc:Collection",
+            "label": "Harford Jones",
+            "viewingHint": "multi-part",
+            "navDate": "1808-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/HeinrichGlueckCollection.json",
+            "@type": "sc:Collection",
+            "label": "Heinrich Glück",
+            "viewingHint": "multi-part",
+            "navDate": "1926-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/HarrydeWindtCollection.json",
+            "@type": "sc:Collection",
+            "label": "Harry de Windt",
+            "viewingHint": "multi-part",
+            "navDate": "1891-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/HenrydAllemagneCollection.json",
+            "@type": "sc:Collection",
+            "label": "Henry d'Allemagne Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/HenryFieldCollection.json",
+            "@type": "sc:Collection",
+            "label": "Henry Field Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1939-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/HenryJamesWhighamCollection.json",
+            "@type": "sc:Collection",
+            "label": "Henry James Whigham",
+            "viewingHint": "multi-part",
+            "navDate": "1891-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/HistoryOfTheIranCollection.json",
+            "@type": "sc:Collection",
+            "label": "History Of The Iran",
+            "viewingHint": "multi-part",
+            "navDate": "2020-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/IsaacAdamsCollection.json",
+            "@type": "sc:Collection",
+            "label": "Isaac Adams",
+            "viewingHint": "multi-part",
+            "navDate": "1900-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/IsaacMalekYonanCollection.json",
+            "@type": "sc:Collection",
+            "label": "Isaac Malek Yonan",
+            "viewingHint": "multi-part",
+            "navDate": "1906-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/IsabellaLucyBirdCollection.json",
+            "@type": "sc:Collection",
+            "label": "Isabella Lucy Bird",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/JamesBaillieFraserCollection.json",
+            "@type": "sc:Collection",
+            "label": "James Baillie Fraser",
+            "viewingHint": "multi-part",
+            "navDate": "1846-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/JamesMorierCollection.json",
+            "@type": "sc:Collection",
+            "label": "James Morier",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/JeanBaptisteFeuvrierCollection.json",
+            "@type": "sc:Collection",
+            "label": "Jean Baptiste Feuvrier",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ShardinCollection.json",
+            "@type": "sc:Collection",
+            "label": "Jean Chardin",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/JeanDeThevenotCollection.json",
+            "@type": "sc:Collection",
+            "label": "Jean de Thevenot",
+            "viewingHint": "multi-part",
+            "navDate": "1777-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/JMHoneCollection.json",
+            "@type": "sc:Collection",
+            "label": "J.M Hone",
+            "viewingHint": "multi-part",
+            "navDate": "1910-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/JohnTavernierCollection.json",
+            "@type": "sc:Collection",
+            "label": "John Baptista Tavernier",
+            "viewingHint": "multi-part",
+            "navDate": "1678-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/JohnMacdonaldCollection.json",
+            "@type": "sc:Collection",
+            "label": "John Macdonald",
+            "viewingHint": "multi-part",
+            "navDate": "1819-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/JohnMalcolmCollection.json",
+            "@type": "sc:Collection",
+            "label": "John Malcolm",
+            "viewingHint": "multi-part",
+            "navDate": "1819-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/LaurenceLockhartPhotographsCollection.json",
+            "@type": "sc:Collection",
+            "label": "Laurence Lockhart Photographs",
+            "viewingHint": "multi-part",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/MalcolmNapierCollection.json",
+            "@type": "sc:Collection",
+            "label": "Malcolm Napier",
+            "viewingHint": "multi-part",
+            "navDate": "1906-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ManuscriptCollection.json",
+            "@type": "sc:Collection",
+            "label": "Manuscript",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/MapCollection.json",
+            "@type": "sc:Collection",
+            "label": "Maps",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/MaryLeonoraWoulfeSheilCollection.json",
+            "@type": "sc:Collection",
+            "label": "Mary Leonora Woulfe Sheil Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1856-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/MayronBementSmithCollection.json",
+            "@type": "sc:Collection",
+            "label": "Mayron Bement Smith Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1930-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/BementSmithNegativeCollection.json",
+            "@type": "sc:Collection",
+            "label": "Mayron Bement Smith Negative Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1930-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/MaximeSirouxCollection.json",
+            "@type": "sc:Collection",
+            "label": "Maxime Siroux Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1950-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/MiscellaneousCollection.json",
+            "@type": "sc:Collection",
+            "label": "Miscellaneous",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/EtemadOlSaltaneCollection.json",
+            "@type": "sc:Collection",
+            "label": "Muhammad Hasan Khan, Iʻtimad al-Saltanah Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1885-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/NewsMagazineCollection.json",
+            "@type": "sc:Collection",
+            "label": "News Magazines",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/OlegGrabarCollection.json",
+            "@type": "sc:Collection",
+            "label": "Oleg Grabar",
+            "viewingHint": "multi-part",
+            "navDate": "1950-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/PercySykesCollection.json",
+            "@type": "sc:Collection",
+            "label": "Percy Molesworth Sykes",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/RobertBlairMunroBinningCollection.json",
+            "@type": "sc:Collection",
+            "label": "Robert Blair Munro Binning Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1857-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/RobertByronCollection.json",
+            "@type": "sc:Collection",
+            "label": "Robert Byron Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1933-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/RobertElliottCollection.json",
+            "@type": "sc:Collection",
+            "label": "Robert Elliott",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/RobertKerPorterCollection.json",
+            "@type": "sc:Collection",
+            "label": "Robert Ker Porter",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/RichardNelsonFryeCollection.json",
+            "@type": "sc:Collection",
+            "label": "Richard Nelson Frye Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1950-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/SamuelGrahamWilsonCollection.json",
+            "@type": "sc:Collection",
+            "label": "Samuel Graham Wilson",
+            "viewingHint": "multi-part",
+            "navDate": "1889-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/SingleSheetEngravingsCollection.json",
+            "@type": "sc:Collection",
+            "label": "Single Sheet Engravings",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/SvenHedinCollection.json",
+            "@type": "sc:Collection",
+            "label": "Sven Hedin Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1859-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ThomasJBryanCollection.json",
+            "@type": "sc:Collection",
+            "label": "Thomas J Bryan Collection",
+            "viewingHint": "multi-part",
+            "navDate": "2026-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/ThomasHerbertCollection.json",
+            "@type": "sc:Collection",
+            "label": "Thomas Herbert Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1629-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/VincentSheeanCollection.json",
+            "@type": "sc:Collection",
+            "label": "Vincent Sheean Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1927-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        },
+        {
+            "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/MorganShusterCollection.json",
+            "@type": "sc:Collection",
+            "label": "William Morgan Shuster Collection",
+            "viewingHint": "multi-part",
+            "navDate": "1912-09-15T12:00:00.0000000Z",
+            "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/refs/heads/master/IIIFCollection/IIIF2Collection.json"
+        }
+    ],
+    "manifests": [
+        {
+            "label": {
+                "@value": "Chinese porcelains from the Ardebil shrine",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Chinese porcelains from the Ardebil shrine",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Pope, John Alexander",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q103962389",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "514",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Book",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "chineseporcelain00pope",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1956\"], \"gregorian_82b\": [\"1956\"], \"hijri_82a\": [\"1375\"], \"hijri_82b\": [\"1375\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1956 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Genre",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300266481",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/chineseporcelain00pope/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Sevruguin And The Persian Image",
+                    "@language": "en"
+                },
+                {
+                    "@value": "سوريوگين و عکسهای ايران",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Sevruguin And The Persian Image",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "سوريوگين و عکسهای ايران",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Antoin Sevruguin",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q382319",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"Photographer\": [\"mdhn:Antoin_Sevruguin\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "132",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Book",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "sevruguin-and-the-persian-image",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1984\"], \"gregorian_82b\": [\"1984\"], \"hijri_82a\": [\"1404\"], \"hijri_82b\": [\"1404\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1984 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Genre",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300266481",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/sevruguin-and-the-persian-image/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "sketches of travel in Egypt and the Holy Land",
+                    "@language": "en"
+                },
+                {
+                    "@value": "اسکچ های سفر در مصر و سرزمین مقدس",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "sketches of travel in Egypt and the Holy Land",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "اسکچ های سفر در مصر و سرزمین مقدس",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Jesse Ames",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q107339637",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "552",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Book",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "eastsketchesoftr0000spen",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1850\"], \"gregorian_82b\": [\"1850\"], \"hijri_82a\": [\"1266\"], \"hijri_82b\": [\"1266\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1850 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Genre",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "300266481",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/eastsketchesoftr0000spen/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Across Persia",
+                    "@language": "en"
+                },
+                {
+                    "@value": "سراسر ايران",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Across Persia",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "سراسر ايران",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Eliot Crawshay-Williams",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q5361224",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Eliot_Crawshay_Williams",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "402",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "acrosspersia00crawrich",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1907\"], \"gregorian_82b\": [\"1907\"], \"hijri_82a\": [\"1324\"], \"hijri_82b\": [\"1324\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1907 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Genre",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300266481",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/acrosspersia00crawrich/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Through Persia by caravan",
+                    "@language": "en"
+                },
+                {
+                    "@value": "با کاروان از ميان سرزمين ايران",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Through Persia by caravan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "با کاروان از ميان سرزمين ايران",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Arnold, Arthur, Sir",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q4797842",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Arthur_Arnold",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "512",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "throughpersiabyc00arno_0",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1877\"], \"gregorian_82b\": [\"1877\"], \"hijri_82a\": [\"1293\"], \"hijri_82b\": [\"1293\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1877 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Genre",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "300266481",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/throughpersiabyc00arno_0/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Persia, the awakening East",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persia, the awakening East",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "William Penn Cresson",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q59588397",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:William_Penn_Cresson",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "352",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "persiaawakeninge00cresrich",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1908\"], \"gregorian_82b\": [\"1908\"], \"hijri_82a\": [\"1325\"], \"hijri_82b\": [\"1325\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1908 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/persiaawakeninge00cresrich/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Travels in Assyria, Media and Persia",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Travels in Assyria, Media and Persia",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "James Silk Buckingham",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q356620",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "508",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "travelsinassyria02buckuoft",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1830\"], \"gregorian_82b\": [\"1830\"], \"hijri_82a\": [\"1245\"], \"hijri_82b\": [\"1245\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1830 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/travelsinassyria02buckuoft/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Present-day Persia—Iran, Mesopotamia",
+                    "@language": "en"
+                },
+                {
+                    "@value": "La Perse d'aujourd'hui- Iran, Mésopotamie",
+                    "@language": "fr"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Present-day Persia—Iran, Mesopotamia",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "La Perse d'aujourd'hui- Iran, Mésopotamie",
+                            "@language": "fr"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Eugene Aubin",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q1754664",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "465",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "French",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "lapersedaujourdh00aubiuoft",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1908\"], \"gregorian_82b\": [\"1908\"], \"hijri_82a\": [\"1322\"], \"hijri_82b\": [\"1322\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1908 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/lapersedaujourdh00aubiuoft/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Architecture of Ottomans",
+                    "@language": "en"
+                },
+                {
+                    "@value": "L'architecture ottomane",
+                    "@language": "fr"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Architecture of Ottomans",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "L'architecture ottomane",
+                            "@language": "fr"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Marie de Launay",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE661098188",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "549",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300056445",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "French",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "gri_33125001083183",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1873\"], \"gregorian_82b\": [\"1873\"], \"hijri_82a\": [\"1298\"], \"hijri_82b\": [\"1298\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1908 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/gri_33125001083183/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Memoirs",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Memoirs",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "James Felix Jones",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q100261452",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "594",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "b29353439",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1810\"], \"gregorian_82b\": [\"1810\"], \"hijri_82a\": [\"1224\"], \"hijri_82b\": [\"1224\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1810 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/b29353439/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Erotic art of the East",
+                    "@language": "en"
+                },
+                {
+                    "@value": "هنر اروتيک در مشرق زمين",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Erotic art of the East",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "هنر اروتيک در مشرق زمين",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Philip Rawson",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q21464686",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "384",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "in.gov.ignca.56970",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1968\"], \"gregorian_82b\": [\"1968\"], \"hijri_82a\": [\"1386\"], \"hijri_82b\": [\"1386\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1968 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/in.gov.ignca.56970/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Peeps into Persia",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Peeps into Persia",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Dorothy de Warzée, Baroness d'Hermalle",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q116648705",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "326",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "peepsintopersia00hermrich",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1913\"], \"gregorian_82b\": [\"1913\"], \"hijri_82a\": [\"1331\"], \"hijri_82b\": [\"1331\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1913 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/peepsintopersia00hermrich/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Persia",
+                    "@language": "en"
+                },
+                {
+                    "@value": "La Perse",
+                    "@language": "fr"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Persia",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "La Perse",
+                            "@language": "fr"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Louis Dubeux",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q3261763",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "677",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "39020025220487-laperse",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1841\"], \"gregorian_82b\": [\"1841\"], \"hijri_82a\": [\"1256\"], \"hijri_82b\": [\"1256\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1841 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/39020025220487-laperse/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Far-flung Excursions: Manners and Customs of Persia",
+                    "@language": "en"
+                },
+                {
+                    "@value": "Excursions lointaines , moeurs et coutumes de la Perse",
+                    "@language": "fr"
+                },
+                {
+                    "@value": "گشت و گذارهای دوردست، آداب و رسوم ايرانيان",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Far-flung Excursions: Manners and Customs of Persia",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "Excursions lointaines , moeurs et coutumes de la Perse",
+                            "@language": "fr"
+                        },
+                        {
+                            "@value": "گشت و گذارهای دوردست، آداب و رسوم ايرانيان",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Laure Bernard",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q121597594",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "232",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Gallica",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "French",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "bpt6k6207698n",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1863\"], \"gregorian_82b\": [\"1863\"], \"hijri_82a\": [\"1279\"], \"hijri_82b\": [\"1279\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1863 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k6207698n/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Literary Persia",
+                    "@language": "en"
+                },
+                {
+                    "@value": "La Perse littéraire",
+                    "@language": "fr"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Literary Persia",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "La Perse littéraire",
+                            "@language": "fr"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Georges Frilley",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q18114980",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "240",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "French",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Book",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "laperselittrai00friluoft",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1873\"], \"gregorian_82b\": [\"1873\"], \"hijri_82a\": [\"1289\"], \"hijri_82b\": [\"1289\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1873 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/laperselittrai00friluoft/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "The Persian",
+                    "@language": "en"
+                },
+                {
+                    "@value": "Le persan",
+                    "@language": "fr"
+                },
+                {
+                    "@value": "ايرانی",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "The Persian",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "ايرانی",
+                            "@language": "fa"
+                        },
+                        {
+                            "@value": "Le persan",
+                            "@language": "fr"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Rembrandt",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q5598",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300041340",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Gallica",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "French",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "btv1b10522175v",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1632\"], \"gregorian_82b\": [\"1632\"], \"hijri_82a\": [\"1041\"], \"hijri_82b\": [\"1041\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1632 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10522175v/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Nadir Shah",
+                    "@language": "en"
+                },
+                {
+                    "@value": "نادر شاه",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Nadir Shah",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "نادر شاه",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Durand, Henry Mortimer",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q108062695",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "408",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300028051",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "nadirshah00durauoft",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1908\"], \"gregorian_82b\": [\"1908\"], \"hijri_82a\": [\"1325\"], \"hijri_82b\": [\"1325\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1908 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/nadirshah00durauoft/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Journey to Persia, following the Russian embassy",
+                    "@language": "en"
+                },
+                {
+                    "@value": "Voyage en Perse, à la suite de l'ambassade russe",
+                    "@language": "fr"
+                },
+                {
+                    "@value": "مسافرت به ايران",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Journey to Persia, following the Russian embassy",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "Voyage en Perse, à la suite de l'ambassade russe",
+                            "@language": "fr"
+                        },
+                        {
+                            "@value": "مسافرت به ايران",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Moritz von Kotzebue",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q4236582",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "300",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "French",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Gallica",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "bpt6k1511616w",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1819\"], \"gregorian_82b\": [\"1819\"], \"hijri_82a\": [\"1234\"], \"hijri_82b\": [\"1234\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1819 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1511616w/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "The Art of Islam",
+                    "@language": "en"
+                },
+                {
+                    "@value": "Die Kunst des Islam",
+                    "@language": "de"
+                },
+                {
+                    "@value": "هنر اسلام",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "The Art of Islam",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "Die Kunst des Islam",
+                            "@language": "de"
+                        },
+                        {
+                            "@value": "هنر اسلام",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Heinrich Glück",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q55842803",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "688",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Book",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "German",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "diekunstdesislam0000gluc",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1925\"], \"gregorian_82b\": [\"1925\"], \"hijri_82a\": [\"1343\"], \"hijri_82b\": [\"1343\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1925 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/diekunstdesislam0000gluc/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "My wanderings in Persia",
+                    "@language": "en"
+                },
+                {
+                    "@value": "سرگردانی های من در ايران",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "My wanderings in Persia",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "سرگردانی های من در ايران",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Thomas Seton Anderson",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:QNE66765666",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "381",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "LOC",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "42048516",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1880\"], \"gregorian_82b\": [\"1880\"], \"hijri_82a\": [\"1297\"], \"hijri_82b\": [\"1297\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1880 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://www.loc.gov/item/42048516/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "A residence of eight years in Persia, among the Nestorian Christians",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "A residence of eight years in Persia, among the Nestorian Christians",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Justin Perkins",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q1563216",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "596",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "residenceofeight00perk",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1843\"], \"gregorian_82b\": [\"1843\"], \"hijri_82a\": [\"1258\"], \"hijri_82b\": [\"1258\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1843 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/residenceofeight00perk/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Persia",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persia",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Naval Intelligence Division",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q598332",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "864",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Book",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "b32168172",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1945\"], \"gregorian_82b\": [\"1945\"], \"hijri_82a\": [\"1364\"], \"hijri_82b\": [\"1364\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1945 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/b32168172/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Second travels and adventures of the Shah of Persia in Europe",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Second travels and adventures of the Shah of Persia in Europe",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "َUnknown",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q000000",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "190",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300053271",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Austrian National Library",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "131D318D",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1881\"], \"gregorian_82b\": [\"1881\"], \"hijri_82a\": [\"1298\"], \"hijri_82b\": [\"1298\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "1881 AD",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "1298 AH",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131D318D",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "The travels of Jean Struys in Muscovy, Tartary, and Persia",
+                    "@language": "en"
+                },
+                {
+                    "@value": "Les voyages de Jean Struys en Moscovie, en Tartarie, en Perse",
+                    "@language": "fr"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "The travels of Jean Struys in Muscovy, Tartary, and Persiae",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "Les voyages de Jean Struys en Moscovie, en Tartarie, en Perse",
+                            "@language": "fr"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Jan Janszoon Struys",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q4443573",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "318",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "French",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "b33014814_0003",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1718\"], \"gregorian_82b\": [\"1718\"], \"hijri_82a\": [\"1130\"], \"hijri_82b\": [\"1130\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1718 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/b33014814_0003/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Persien in Wort und Bild",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persien in Wort und Bild",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Friedrich Rosen",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q213968",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "257",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "German",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "dlibra.bibliotekaelblaska.pl.KD.221_300.203127113",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1926\"], \"gregorian_82b\": [\"1926\"], \"hijri_82a\": [\"1344\"], \"hijri_82b\": [\"1344\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1926 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/dlibra.bibliotekaelblaska.pl.KD.221_300.203127113/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Recent happenings in Persia",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Recent happenings in Persia",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "James Moncreiff Balfour",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:QNE16700000",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "356",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "German",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "recenthappenings00balfrich",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1922\"], \"gregorian_82b\": [\"1922\"], \"hijri_82a\": [\"1340\"], \"hijri_82b\": [\"1340\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1922 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/recenthappenings00balfrich/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Persia, or the State of the Persian Kingdom",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persia, or the State of the Persian Kingdom",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Joannes de Laet",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q3083977",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "389",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Latin",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "bub_gb_kAbyecoMR_EC",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1633\"], \"gregorian_82b\": [\"1633\"], \"hijri_82a\": [\"1042\"], \"hijri_82b\": [\"1042\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1633 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/bub_gb_kAbyecoMR_EC/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Glimpses of Persia",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Glimpses of Persia",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "M. M Wood",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:QNE15000000",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "96",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "glimpsesofpersia0000wood",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1922\"], \"gregorian_82b\": [\"1922\"], \"hijri_82a\": [\"1340\"], \"hijri_82b\": [\"1340\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1922 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/glimpsesofpersia0000wood/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "The holy carpet of the mosque at Ardebil",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "The holy carpet of the mosque at Ardebil",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Robson and Sons",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:Q66615784",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "62",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Book",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "holycarpetmosqu00steb",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1893\"], \"gregorian_82b\": [\"1893\"], \"hijri_82a\": [\"1310\"], \"hijri_82b\": [\"1310\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1893 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/holycarpetmosqu00steb/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "The Garden of paradise rug and the holy carpet of the mosque at Ardebil",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "The Garden of paradise rug and the holy carpet of the mosque at Ardebil",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Donchian",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:QNE13000000",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "59",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Book",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "gri_33125012572620",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1924\"], \"gregorian_82b\": [\"1924\"], \"hijri_82a\": [\"1342\"], \"hijri_82b\": [\"1342\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1924 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/gri_33125012572620/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "The Persian Epic: Shah-Nameh",
+                    "@language": "en"
+                },
+                {
+                    "@value": "حماسه ايرانی: شاهنامه",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "The Persian Epic: Shah-Nameh",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "حماسه ايرانی: شاهنامه",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Shah-Keh Agajanian",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:QNE16600000",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300266747",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Audiobook",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "lp_the-persian-epic-shah-nameh-the-book-of_abol-mansur-ferdovci-shah-keh-agajanian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1956\"], \"gregorian_82b\": [\"1956\"], \"hijri_82a\": [\"1375\"], \"hijri_82b\": [\"1375\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1956 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/lp_the-persian-epic-shah-nameh-the-book-of_abol-mansur-ferdovci-shah-keh-agajanian/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Travels with a Peykan",
+                    "@language": "en"
+                },
+                {
+                    "@value": "سفرهای با پیکان",
+                    "@language": "fa"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Travels with a Peykan",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "سفرهای با پیکان",
+                            "@language": "fa"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Roger Tagg",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "wd:QNE998000110",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "126",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "English",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "travelswithpeyka00tagg",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1975\"], \"gregorian_82b\": [\"1975\"], \"hijri_82a\": [\"1394\"], \"hijri_82b\": [\"1394\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1975 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/travelswithpeyka00tagg/manifest.json",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": [
+        {
+            "@value": "Welcome to IIIFDexir, a dynamic and semantically enriched hierarchical index of digital cultural heritage resources related to Persia (Iran). This project aggregates and organizes thousands of IIIF Manifests and Collections from nearly 70 Galleries, Libraries, Archives, and Museums (GLAMs) across the world, focusing on art, architecture, manuscripts, photographs, books, and other materials of Persian significance.",
+            "@language": "en"
+        },
+        {
+            "@value": "Through nested IIIF Collections, IIIFDexir reunites dispersed \"departed collections\", culturally unified items scattered across global institutions — into thematic and subject-based structures for seamless discovery and exploration. Fully compatible with IIIF viewers like Mirador, Universal Viewer, or Theseus, it supports deep zooming, annotation, and machine-readable access via JSON-LD and RDF ontologies.",
+            "@language": "en"
+        },
+        {
+            "@value": "Explore this evolving catalog to uncover rich Persian heritage in high-resolution detail, enriched with controlled vocabularies (e.g., AAT, TGN, Wikidata) for advanced querying and interoperability.",
+            "@language": "en"
+        }
+    ]
+}

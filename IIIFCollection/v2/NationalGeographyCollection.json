@@ -1,0 +1,421 @@
+{
+    "@context": [
+        "http://iiif.io/api/presentation/2/context.json",
+        {
+            "aat": "http://vocab.getty.edu/aat/",
+            "schema": "https://schema.org/",
+            "wd": "https://www.wikidata.org/wiki/",
+            "tgm": "http://id.loc.gov/vovabulary/graphicMaterials/"
+        }
+    ],
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/NationalGeographyCollection.json",
+    "@type": "sc:Collection",
+    "label": "National Geographic",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 62 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Interoperability",
+            "value": "Supports seeAlso for external data sources; designed for knowledge graph extraction, SPARQL queries, and automated processing"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "logo": "https://pbs.twimg.com/profile_images/1618734410865459200/NyWpyMqQ_400x400.jpg",
+    "thumbnail": [
+        {
+            "@id": "https://iiif.archive.org/image/iiif/3/nationalgeograp211910nati%2Fnationalgeograp211910nati_jp2.zip%2Fnationalgeograp211910nati_jp2%2Fnationalgeograp211910nati_0009.jp2/full/700,/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 1119,
+            "width": 701
+        }
+    ],
+    "viewingHint": "multi-part",
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/NewsMagazineCollection.json",
+    "manifests": [
+        {
+            "label": {
+                "@value": "1 July 1910",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1 July 1910",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "National Geographic",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q5973845",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "554",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300215389",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Periodical",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "nationalgeograp211910nati",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1910\"], \"gregorian_82b\": [\"1910\"], \"hijri_82a\": [\"1327\"], \"hijri_82b\": [\"1327\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1910 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/nationalgeograp211910nati/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "1 April 1921",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1 April 1921",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "National Geographic",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q5973845",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "164",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300215389",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Periodical",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "nationalgeographic19210401",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1921\"], \"gregorian_82b\": [\"1921\"], \"hijri_82a\": [\"1339\"], \"hijri_82b\": [\"1339\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1921 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Place",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "tgn:tgn7002004",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/nationalgeographic19210401/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "1 April 2001",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1 April 2001",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "National Geographic",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q5973845",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300215389",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "schema:Periodical",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "where-worlds-and-ideas-connect-caravanserai",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"2001\"], \"gregorian_82b\": [\"2001\"], \"hijri_82a\": [\"1420\"], \"hijri_82b\": [\"1420\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "2001 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Subject Header",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "tgm:tgm000469_Architecture",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "tgm:tgm001669_Caravansaries",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300007148",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/where-worlds-and-ideas-connect-caravanserai/manifest.json",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": {
+        "@value": "Intended to catalogue all the National Geography magazines related to the IRAN.",
+        "@language": "en"
+    }
+}

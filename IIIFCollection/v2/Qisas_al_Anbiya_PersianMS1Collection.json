@@ -1,0 +1,265 @@
+{
+    "@context": [
+        "http://iiif.io/api/presentation/2/context.json",
+        {
+            "aat": "http://vocab.getty.edu/aat/",
+            "schema": "https://schema.org/",
+            "tgm": "http://id.loc.gov/vovabulary/graphicMaterials/"
+        }
+    ],
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/Qisas_al_Anbiya_PersianMS1Collection.json",
+    "@type": "sc:Collection",
+    "label": "Qisas al-Anbiya Persian MS. 1",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 90 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Folio and Content Decomposition",
+            "value": "A core innovation in IIIFDexir is the granular decomposition of manuscript folios leveraging the IIIF Canvas concept (IIIF Presentation API). Each folio is modeled as a Canvas, which serves as a spatial container for its visual and textual content. This is further broken down into multiple content elements—discrete, semantically rich units that enable precise annotation, querying, and interoperability"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "logo": "https://pbs.twimg.com/profile_images/1618734410865459200/NyWpyMqQ_400x400.jpg",
+    "thumbnail": [
+        {
+            "@id": "https://iiif.nypl.org/iiif/3/psnypl_spn_617/full/!760,760/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 761,
+            "width": 491
+        }
+    ],
+    "viewingHint": "multi-part",
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/QisasalAnbiyaCollection.json",
+    "manifests": [
+        {
+            "label": {
+                "@value": "The expulsion of Âdam and Hawwâ from Paradise",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "The expulsion of Âdam and Hawwâ from Paradise",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Folio",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "f.8v",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ahmad ibn Ibrahim al-Nisaburi",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q5948230",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": "{\"FormerOwner\": [\"mdhn:Spencer\"], \"ReferredTo\": [\"mdhn:Azrael\", \"mdhn:Jibril\", \"mdhn:Mikhail\", \"mdhn:Israfil\"], \"Writer\": [\"mdhn:Ahmad_ibn_Ibrahim_al_Nisaburi\"]}"
+                },
+                {
+                    "label": {
+                        "@value": "AsCanvas",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"basse64\": \"ewogICAgImlkIjogImh0dHBzOi8vaWlpZi5ueXBsLm9yZy9paWlmLzMvMTY1ODAyNS9mdWxsLyE3NjAsNzYwLzAvZGVmYXVsdC5qcGciLAogICAgInR5cGUiOiAiQ2FudmFzIiwKICAgICJwYXJ0T2YiOiBbCiAgICAgICAgewogICAgICAgICAgICAiaWQiOiAiaHR0cHM6Ly9hcGktY29sbGVjdGlvbnMubnlwbC5vcmcvbWFuaWZlc3RzL2ViYTJkOGMwLWM2YjctMDEyZi05YmQyLTU4ZDM4NWE3YmMzNCIsCiAgICAgICAgICAgICJ0eXBlIjogIk1hbmlmZXN0IgogICAgICAgIH0KICAgIF0KfQ==\", \"canvas\": \"https://iiif.nypl.org/iiif/3/1658025/full/!760,760/0/default.jpg\", \"canvasType\": [\"aat:300189604\", \"aat:500181050\", \"aat:300079783\", \"aat:500011012\"], \"cid\": \"0001\", \"croppedFigures\": [{\"croppedImage\": \"https://iiif.nypl.org/iiif/3/1658025/1569,3981,1045,1939/max/0/default.jpg\", \"elementLOUD\": [\"mdhn:Adam\"], \"elementLabel\": \"Adam cropped figure from 8v\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://iiif.nypl.org/iiif/3/1658025/2376,4288,727,1626/max/0/default.jpg\", \"elementLOUD\": [\"mdhn:Eve\"], \"elementLabel\": \"Eve cropped figure from 8v\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://iiif.nypl.org/iiif/3/1658025/2930,2680,552,651/max/0/default.jpg\", \"elementLOUD\": [\"mdhn:Iblis\"], \"elementLabel\": \"Iblis cropped figure from 8v\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://iiif.nypl.org/iiif/3/1658025/1191,2950,918,1031/max/0/default.jpg\", \"elementLOUD\": [\"mdhn:Angles_From_Heaven\"], \"elementLabel\": \"Angles cropped figure from 8v\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://iiif.nypl.org/iiif/3/1658025/2043,3365,1763,1035/max/0/default.jpg\", \"elementLOUD\": [\"mdhn:Peacock\"], \"elementLabel\": \"Cow cropped from 8v\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://iiif.nypl.org/iiif/3/1658025/2212,5535,1651,568/max/0/default.jpg\", \"elementLOUD\": [\"mdhn:Snake\"], \"elementLabel\": \"Snake cropped from 8v\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}, {\"croppedImage\": \"https://iiif.nypl.org/iiif/3/1658025/2890,3763,1316,2035/max/0/default.jpg\", \"elementLabel\": \"Unknown cropped from 8v\", \"elementStyle\": [\"aat:500011001\"], \"elementType\": \"mdhn:Fragment_Cropped_Image\"}], \"depicts\": [\"mdhn:iconclass71A5\", \"mdhn:iconclass71A6\", \"mdhn:iconclass71A61\", \"mdhn:Expulsion_of_Adam_and_Eve\", \"mdhn:Iblis\", \"mdhn:Angles_From_Heaven\", \"mdhn:Peacock\", \"mdhn:Snake\", \"mdhn:Adam\", \"mdhn:Eve\", \"mdhn:Sea_River_Pool\", \"mdhn:Flower\", \"mdhn:Garden_of_Eden\", \"mdhn:God\", \"mdhn:Flaming_Nimbus\", \"mdhn:Cloud\", \"mdhn:Robe\", \"mdhn:Headgear\", \"mdhn:Balcony\", \"mdhn:Sword\"], \"folio\": \"8v\", \"folioContains\": [\"HasText\", \"HasPainting\"], \"index\": 0, \"label\": \"The expulsion of Âdam and Hawwâ from Paradise\", \"linguisticElements\": [{\"croppedImage\": \"https://iiif.nypl.org/iiif/3/1658025/638,2001,3005,736/full/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \"رويد از بهشت که عاصی اندر بهشت نباشد که آدم و حوا و ابليس و طاووس و مار هميشه دشمن يکديگريد چنانکه خدای تبارک و تعالی در قرآن مجيد و فرقان حميد صبر ميدهد\", \"elementLOUD\": [\"mdhn:Adam\", \"mdhn:Eve\"], \"elementLabel\": \"Textblock1 in 8r\", \"elementStyle\": [\"aat:300265532\"], \"elementType\": \"mdhn:Text_or_Verses\"}, {\"croppedImage\": \"https://iiif.nypl.org/iiif/3/1658025/701,6482,3005,736/max/0/default.jpg\", \"elementENText\": \"\", \"elementFAText\": \" قوله تعالی اهبطوا من السماء إلى الأرض، وسيكون بعضكم لبعض عدوًا، در بيرون آمدن آدم از بهشت و توبه کردن و گريستن\", \"elementLOUD\": [\"mdhn:Adam\", \"mdhn:Eve\"], \"elementLabel\": \"Textblock2 in 8r\", \"elementStyle\": [\"aat:300265532\"], \"elementType\": \"mdhn:Text_or_Verses\"}], \"mid\": \"eba2d8c0-c6b7-012f-9bd2-58d385a7bc34\", \"refers\": [\"mdhn:Adam\", \"mdhn:Eve\", \"mdhn:Iblis\"], \"scriptStyle\": [\"aat:300265532\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300079783",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300033936",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300189604",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500181050",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:500011000",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Persian",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "NYPL",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "eccbcfb0-c6b7-012f-f56c-58d385a7bc34",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "PartOf",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "vcol:1000247",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1877\"], \"gregorian_82b\": [\"1877\"], \"hijri_82a\": [\"1293\"], \"hijri_82b\": [\"1293\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1877 AD",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": [
+                        {
+                            "@value": "HasPainting",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "HasText",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "HasHalkari",
+                            "@language": "en"
+                        }
+                    ],
+                    "value": [
+                        {
+                            "@value": "true",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "true",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "true",
+                            "@language": "en"
+                        }
+                    ]
+                }
+            ],
+            "@id": "https://api-collections.nypl.org/manifests/eba2d8c0-c6b7-012f-9bd2-58d385a7bc34",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": {
+        "@value": "Qisas al-Anbiyâ Persian MS. 1. Inscriptions at the beginning and end of the manuscript include several 18th- and 19th century dates, but they tell nothing about the provenance of the manuscript (Schmitz, p. 119)",
+        "@language": "en"
+    }
+}

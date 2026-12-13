@@ -1,0 +1,831 @@
+{
+    "@context": [
+        "http://iiif.io/api/presentation/2/context.json",
+        {
+            "aat": "http://vocab.getty.edu/aat/",
+            "schema": "https://schema.org/",
+            "wd": "https://www.wikidata.org/wiki/",
+            "tgm": "http://id.loc.gov/vovabulary/graphicMaterials/"
+        }
+    ],
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/CornelisDeBruynCollection.json",
+    "@type": "sc:Collection",
+    "label": "Cornelis de Bruyn Collection",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 90 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Folio and Content Decomposition",
+            "value": "A core innovation in IIIFDexir is the granular decomposition of manuscript folios leveraging the IIIF Canvas concept (IIIF Presentation API). Each folio is modeled as a Canvas, which serves as a spatial container for its visual and textual content. This is further broken down into multiple content elements—discrete, semantically rich units that enable precise annotation, querying, and interoperability"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "logo": "https://pbs.twimg.com/profile_images/1618734410865459200/NyWpyMqQ_400x400.jpg",
+    "thumbnail": [
+        {
+            "@id": "https://iiif.archive.org/image/iiif/3/gri_33125008232130%2Fgri_33125008232130_jp2.zip%2Fgri_33125008232130_jp2%2Fgri_33125008232130_0013.jp2/full/904,/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 1500,
+            "width": 904
+        }
+    ],
+    "viewingHint": "multi-part",
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/IIIF2Collection.json",
+    "manifests": [
+        {
+            "label": [
+                {
+                    "@value": "Travels of Corneille Le Brun through Muscovy, Persia, and the East Indies",
+                    "@language": "en"
+                },
+                {
+                    "@value": "Voyages de Corneille Le Brun par la Moscovie, en Perse, et aux Indes Orientales",
+                    "@language": "fr"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Travels of Corneille Le Brun through Muscovy, Persia, and the East Indies",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "Voyages de Corneille Le Brun par la Moscovie, en Perse, et aux Indes Orientales",
+                            "@language": "fr"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Cornelis de Bruyn",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q46998502",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Cornelis_de_Bruyn",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "871",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "gri_33125008232130",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1718\"], \"gregorian_82b\": [\"1718\"], \"hijri_82a\": [\"1130\"], \"hijri_82b\": [\"1130\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1718 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/gri_33125008232130/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Voyages de Corneille Le Brun par la Moscovie, en Perse, et aux Indes Orientales. Tome 1",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Voyages de Corneille Le Brun par la Moscovie, en Perse, et aux Indes Orientales. Tome 1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Cornelis de Bruyn",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q46998502",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Cornelis_de_Bruyn",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "434",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Gallica",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "bpt6k1519328j",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1718\"], \"gregorian_82b\": [\"1718\"], \"hijri_82a\": [\"1130\"], \"hijri_82b\": [\"1130\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1718 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1519328j/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Journey to the Levant, that is to say to the principal places of Asia Minor, to the islands of Chios, Rhodes, Cyprus",
+                    "@language": "en"
+                },
+                {
+                    "@value": "Voyage au Levant, c'est-à-dire, dans les principaux endroits de l'Asie Mineure, dans les isles de Chio, Rhodes, & Chypre",
+                    "@language": "fr"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Journey to the Levant, that is to say to the principal places of Asia Minor, to the islands of Chios, Rhodes, Cyprus",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "Voyage au Levant, c'est-à-dire dans les principaux endroits de l'Asie Mineure, dans les isles de Chio, Rhodes, Chypre",
+                            "@language": "fr"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Cornelis de Bruyn",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q46998502",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Cornelis_de_Bruyn",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "683",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Gallica",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "bpt6k1040601r",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1728\"], \"gregorian_82b\": [\"1728\"], \"hijri_82a\": [\"1140\"], \"hijri_82b\": [\"1140\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1728 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k1040601r/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": [
+                {
+                    "@value": "Travels of Cornelis de Bruyn, through the most famous parts of Asia Minor",
+                    "@language": "en"
+                },
+                {
+                    "@value": "Voyages de Cornelis de Bruyn, à travers les régions les plus célèbres de l'Asie Mineure",
+                    "@language": "fr"
+                },
+                {
+                    "@value": "Reizen van Cornelis de Bruyn, door de vermaardste deelen van Klein Asia",
+                    "@language": "nl"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Travels of Cornelis de Bruyn, through the most famous parts of Asia Minor",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "Voyages de Cornelis de Bruyn, à travers les régions les plus célèbres de l'Asie Mineure",
+                            "@language": "fr"
+                        },
+                        {
+                            "@value": "Reizen van Cornelis de Bruyn, door de vermaardste deelen van Klein Asia",
+                            "@language": "nl"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Cornelis de Bruyn",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q46998502",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Cornelis_de_Bruyn",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "734",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "gri_33125012277303",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Dutch",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1698\"], \"gregorian_82b\": [\"1698\"], \"hijri_82a\": [\"1109\"], \"hijri_82b\": [\"1109\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1698 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/gri_33125012277303/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Travels into Muscovy, Persia, and part of the East Indies vol.1",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Travels into Muscovy, Persia, and part of the East Indies vol.1",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Cornelis de Bruyn",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q46998502",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Cornelis_de_Bruyn",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "456",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Gallica",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "travelsintomusco01bruy",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1737\"], \"gregorian_82b\": [\"1737\"], \"hijri_82a\": [\"1149\"], \"hijri_82b\": [\"1149\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1737 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/travelsintomusco01bruy/manifest.json",
+            "@type": "sc:Manifest"
+        },
+        {
+            "label": {
+                "@value": "Travels into Muscovy, Persia, and part of the East Indies vol.2",
+                "@language": "en"
+            },
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Travels into Muscovy, Persia, and part of the East Indies vol.2",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Cornelis de Bruyn",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q46998502",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Cornelis_de_Bruyn",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "366",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "aat:300028051",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300254810",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "aat:300417767",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "Internet Archive",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "travelsintomusco02bruy",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1737\"], \"gregorian_82b\": [\"1737\"], \"hijri_82a\": [\"1149\"], \"hijri_82b\": [\"1149\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1737 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://iiif.archive.org/iiif/3/travelsintomusco02bruy/manifest.json",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": [
+        {
+            "@value": "Cornelis de Bruijn or Cornelius de Bruyn (pronounced [də ˈbrœyn]; 1652 – 1726/7), also formerly known in English by his French name Corneille Le Brun, was a Dutch artist and traveler. He made two large tours and published illustrated books with his observations of people, buildings, plants and animals.",
+            "@language": "en"
+        },
+        {
+            "@value": "Created by : MehranDHN",
+            "@language": "en"
+        }
+    ]
+}

@@ -1,0 +1,213 @@
+{
+    "@context": [
+        "http://iiif.io/api/presentation/2/context.json",
+        {
+            "aat": "http://vocab.getty.edu/aat/",
+            "schema": "https://schema.org/",
+            "wd": "https://www.wikidata.org/wiki/",
+            "tgm": "http://id.loc.gov/vovabulary/graphicMaterials/"
+        }
+    ],
+    "@id": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/AmbrosioBemboCollection.json",
+    "@type": "sc:Collection",
+    "label": "Ambrosio Bembo Collection",
+    "metadata": [
+        {
+            "label": "Physical description",
+            "value": "A machine readable hierarchical Digital Cultural Heritage Catalogue compatible with IIIF 2.0 Presentation API."
+        },
+        {
+            "label": "Contributors",
+            "value": "MehranDHN"
+        },
+        {
+            "label": "Notes",
+            "value": "IIIFDexir is a large-scale, nested IIIF Collection ecosystem built on the International Image Interoperability Framework (IIIF) Presentation API. It features a root collection with deeply hierarchical sub-collections, integrating IIIF resources (Manifests and Collections) from approximately 90 international GLAM institutions.<br/> Key technical aspects:"
+        },
+        {
+            "label": "Structure",
+            "value": "Tree-like nesting of Collections and Manifests in JSON-LD format, enabling recursive browsing in compliant viewers."
+        },
+        {
+            "label": "Semantic Enrichment",
+            "value": "Augmented with custom RDF ontology (Turtle format) defining classes (e.g., ResourceCollection, DigitalResource, Creator) and properties (e.g., hasCreator, hasTGNPlace), aligned with standards like Schema.org, Wikidata, AAT, and TGN."
+        },
+        {
+            "label": "Folio and Content Decomposition",
+            "value": "A core innovation in IIIFDexir is the granular decomposition of manuscript folios leveraging the IIIF Canvas concept (IIIF Presentation API). Each folio is modeled as a Canvas, which serves as a spatial container for its visual and textual content. This is further broken down into multiple content elements—discrete, semantically rich units that enable precise annotation, querying, and interoperability"
+        },
+        {
+            "label": "Focus",
+            "value": "Thematic aggregation of Persian/Iranian cultural materials, including \"Departed Collections\" that logically reunify physically dispersed assets."
+        },
+        {
+            "label": "Queryable",
+            "value": "The data is fully RDF compliant, enabling advanced queries using SPARQL across collections based on semantic annotations."
+        },
+        {
+            "label": "Data Visualization",
+            "value": "The observation of the whole collection structure and relationships is facilitated through any graph visualization can understand RDF."
+        },
+        {
+            "label": "Source",
+            "value": "Hosted at https://github.com/MehranDHN/IIIFCollection (root collection typically at paths like IIIFCollection/IIIF2Collection.json)."
+        }
+    ],
+    "license": "http://creativecommons.org/licenses/by-nc/4.0/",
+    "logo": "https://pbs.twimg.com/profile_images/1618734410865459200/NyWpyMqQ_400x400.jpg",
+    "thumbnail": [
+        {
+            "@id": "https://iiif.io/api/image/3.0/example/reference/4f92cceb12dd53b52433425ce44308c7-ucla_bib1987273_no001_rs_001/full/max/0/default.jpg",
+            "@type": "dctypes:Image",
+            "format": "image/jpeg",
+            "height": 4823,
+            "width": 3497
+        }
+    ],
+    "viewingHint": "multi-part",
+    "within": "https://raw.githubusercontent.com/MehranDHN/IIIFCollection/master/IIIFCollection/v2/IIIF2Collection.json",
+    "manifests": [
+        {
+            "label": [
+                {
+                    "@value": "Journey and journal through part of Asia for approximately four years made",
+                    "@language": "en"
+                },
+                {
+                    "@value": "Viaggio e giornale per parte dell' Asia di quattro anni incirca fatto",
+                    "@language": "it"
+                }
+            ],
+            "metadata": [
+                {
+                    "label": {
+                        "@value": "Title",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Journey and journal through part of Asia for approximately four years made",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "Viaggio e giornale per parte dell' Asia di quattro anni incirca fatto",
+                            "@language": "it"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Author",
+                        "@language": "en"
+                    },
+                    "value": [
+                        {
+                            "@value": "Ambrosio Bembo",
+                            "@language": "en"
+                        },
+                        {
+                            "@value": "WD:Q3613861",
+                            "@language": "en"
+                        }
+                    ]
+                },
+                {
+                    "label": {
+                        "@value": "Agents",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "mdhn:Ambrosio_Bembo",
+                        "@language": "Writer"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "CanvasCount",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "527",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "SourceURL",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "https://umedia.lib.umn.edu/item/p16022coll184:30408/p16022coll184:30245?afd_azwaf_tok=eyJraWQiOiJBQTFBOUFGMTM1QUU0NDI0RDgyN0I1M0MwOUYyRDA4N0JCRTQxMjRENDE4MDNFMzY5NkYwMUYwQjk2NUU4RTUzIiwiYWxnIjoiUlMyNTYifQ.eyJhdWQiOiJ1bWVkaWEubGliLnVtbi5lZHUiLCJleHAiOjE3ODgxMTczNTgsImlhdCI6MTc4ODExNzM0OCwiaXNzIjoidGllcjEtNzc1NGY3NDU4NC00NDk2aCIsInN1YiI6IjMxLjE3MS4xMDEuOTMiLCJkYXRhIjp7InR5cGUiOiJpc3N1ZWQiLCJyZWYiOiIyMDI2MDgzMFQxOTE1NDhaLTE3NzU0Zjc0NTg0NDQ5NmhoQzFGUkFoeDl3MDAwMDAwMDhlZzAwMDAwMDAwOXhnNCIsImIiOiI1SmJQcUdfeUtWejhGLVJBQ3lEUi1kX2FLVXBVaUtuX0RVVE9VYVhwM1Q0IiwiaCI6Il8zdDl4N05Fc0UydkFVSlVQRE1DZHAzWE1lalF0Z0xjVWNMLVY1OWJmTmMifX0.OHl8CkGmnzGxQXWxYPr-u7-ZvJ-7yKuIASfBsBCgtU4zm9I6pFte744DQ6suZTonUMX7xY-uLrNkmmCn6km9jVNLoFjsMDa6v7JgzxLCWZbtXw1DubA5nbcLzCoqr94hGkHZOhXfCtWavmLuS_1N0VEQI-5rK-w9okz_09Gc9GnIE5rEsIOR8j1wUpiMAsFnOMBi8oozh6PVoNezkuKOUZ5UwJ9I9Ek1zf73KBe_r7jyMz17E66RpURyqL8tMGjBww63eqil6burcBrRHKnx9RvEAcPcpUvnArGk_XfFz5ekvB6212JoJ-CU26ltZUr2RI6WBL8TUXbzag7tryaG3A.WF3obl2IDtqgvMFRqVdYkD5s&child_index=364&page=4&q=Iran&query=&sidebar_page=122",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Content Type",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "aat:300028569",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Hosted By",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "University of Minesota",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Language",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "French",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Unique ID",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "p16022coll184:30408",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "E52TimeSpan",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "{\"gregorian_82a\": [\"1867\"], \"gregorian_82b\": [\"1867\"], \"hijri_82a\": [\"1283\"], \"hijri_82b\": [\"1283\"]}",
+                        "@language": "en"
+                    }
+                },
+                {
+                    "label": {
+                        "@value": "Date",
+                        "@language": "en"
+                    },
+                    "value": {
+                        "@value": "1867 AD",
+                        "@language": "en"
+                    }
+                }
+            ],
+            "@id": "https://cdm16022.contentdm.oclc.org/iiif/2/p16022coll184:30408/manifest.json",
+            "@type": "sc:Manifest"
+        }
+    ],
+    "description": {
+        "@value": "Ambrosio Bembo",
+        "@language": "en"
+    }
+}
