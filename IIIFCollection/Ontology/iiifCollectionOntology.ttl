@@ -20,7 +20,7 @@
 @prefix fihrist: <https://www.fihrist.org.uk/catalog/> .
 @prefix biblissima: <https://data.biblissima.fr/entity/> .
 @prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
-@prefix frbr: <http://purl.org/vocab/frbr/core#> .
+
 
 mdhn:IIIFDexirOntology a owl:Ontology ;
     rdfs:label "IIIFDexir Project Ontology"@en ;
@@ -1604,7 +1604,6 @@ mdhn:SubjectSource a owl:Class ;
 
 mdhn:ManuscriptItem a owl:Class ;
     rdfs:label "Manuscript item" ;
-    rdfs:subClassOf frbr:Expression ;
     rdfs:comment "A content item (msItem), possibly nested." .
 
 mdhn:Person a owl:Class ;
@@ -1617,8 +1616,7 @@ mdhn:GLAM a owl:Class ;
     rdfs:comment "Gallery, library, archive, or museum: holding institution, repository, or digital publisher." .
 
 mdhn:Work a owl:Class ;
-    rdfs:label "Work" ;
-    rdfs:subClassOf frbr:Work .
+    rdfs:label "Work" .
 
 mdhn:Heading a owl:Class ;
     rdfs:label "Catalogue heading" ;

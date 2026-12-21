@@ -39,6 +39,22 @@ mdhn:carpentry a mdhn:JobsAndCreativity ;
    mdhn:wikiDataEntity wd:Q203605 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q203605" .
 
+mdhn:Sewing a mdhn:JobsAndCreativity ;
+   rdfs:label "Sewing"@en, "دوزندگی"@fa;
+   rdfs:comment "craft of fastening or attaching objects using stitches made with a needle and thread" ;
+   mdhn:wikiDataEntity wd:Q652122 ;
+   skos:relatedMatch mdhn:Sewing_needle;
+   skos:exactMatch mdhn:aat300053658, mdhn:sh85120542_Sewing, biblissima:Q295116, mdhn:iconclass41D441, mdhn:tgm009430_Sewing;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q652122" .   
+
+mdhn:Sewing_needle a mdhn:ObjectsAndTools ;
+   rdfs:label "Sewing needle"@en, "سوزن (ابزار))"@fa;
+   rdfs:comment "needle used for sewing" ;
+   mdhn:wikiDataEntity wd:Q142690 ;
+   skos:broader mdhn:tgm009431_Sewing_equipment__supplies;
+   skos:exactMatch mdhn:aat300024789, mdhn:iconclass41D441, mdhn:tgm007833_Pins__needles;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q142690" .   
+
 mdhn:Cooking a mdhn:JobsAndCreativity ;
    rdfs:label "Cooking"@en, "آشپزی"@fa;
    mdhn:icWikiDataURL "" .    
@@ -70,6 +86,15 @@ mdhn:Elixir_of_life a mdhn:SubjectiveConcepts ;
    rdfs:comment "mythical and magical potion that grants the drinker eternal life and/or eternal youth" ;
    mdhn:wikiDataEntity wd:Q912502 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q912502" .
+
+mdhn:Anthropomorphism a mdhn:SubjectiveConcepts ;
+   rdfs:label "anthropomorphism "@en, "استعاره پنهان"@fa;
+   rdfs:comment "attribution of human traits, emotions, or intentions to non-human entities" ;
+   mdhn:wikiDataEntity wd:Q132987 ;
+   skos:related mdhn:aat300055956;   
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q132987" .
+
+
 
 mdhn:Punishment a mdhn:SubjectiveConcepts ;
    rdfs:label "Punishment"@en, "مجازات، فلک کردن"@fa;
@@ -114,6 +139,13 @@ mdhn:Persian_Architecture a mdhn:ArchitecturalConceptOrElement ;
    mdhn:wikiDataEntity wd:Q137133192 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q137133192" .
 
+mdhn:Architecture a mdhn:ArchitecturalConceptOrElement ;
+   rdfs:label "Architecture"@en, "هنر معماری"@fa;
+   mdhn:wikiDataEntity wd:Q12271 ;
+   skos:exactMatch mdhn:aat300054156, mdhn:tgm000469_Architecture;
+   skos:closeMatch mdhn:aat300263552;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12271" .   
+
 mdhn:Bricks a mdhn:BuildingMaterials ;
    rdfs:label "Bricks"@en, "آجر"@fa;
    rdfs:comment "block or a single unit of a ceramic material used in masonry construction" ;
@@ -138,46 +170,66 @@ mdhn:Calligraphy_Inscription a mdhn:ArchitecturalConceptOrElement ;
    rdfs:label "Calligraphy Inscription"@en, "کتيبه خوشنویسی"@fa;
    rdfs:comment "a calligraphic inscription in a work of art" ;
    mdhn:wikiDataEntity wd:Q1640824 ;
+   skos:exactMatch mdhn:sh85066566_Inscriptions;
+   skos:relatedMatch mdhn:aat300208615;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1640824" .
 
-
- 
+mdhn:Pahlavi_Inscription a mdhn:ArchitecturalConceptOrElement ;
+   rdfs:label "Pahlavi Inscription"@en, "کتيبه زبان پهلوی"@fa;
+   mdhn:wikiDataEntity wd:Q25953 ;
+   skos:broader mdhn:Calligraphy_Inscription;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q25953" .   
 
 mdhn:literature a mdhn:Arts_Form ;
    rdfs:label "literature"@en, "ادبيات"@fa;
    rdfs:comment "polysemous term referring to a written art form, and the set of all literary works" ;
    mdhn:wikiDataEntity wd:Q8242 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q8242" .
+ 
+
+mdhn:Inscription a mdhn:Arts_Form ;
+   rdfs:label "Inscription"@en, "کتيبه"@fa;
+   rdfs:comment "words, texts, lettering, or symbols marked on a work, building, or object, including texts, legends, documentation notes, or commemoration" ;
+   mdhn:wikiDataEntity wd:Q1640824 ;
+   skos:exactMatch mdhn:aat300028702,mdhn:tgm005411_Inscriptions, biblissima:Q257483, mdhn:iconclass49L8, mdhn:sh85066566_Inscriptions;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1640824" .
 
 mdhn:Text_or_Verses a mdhn:Arts_Form ;
    rdfs:label "Text block in folio"@en, "متن نظم يا نثر"@fa;
-   mdhn:hasIconographyBroader mdhn:literature ;
+   skos:broadMatch mdhn:literature ;
    mdhn:icWikiDataURL "" . 
 
 mdhn:Iran_Literatures a mdhn:Arts_Form ;
    rdfs:label "Iran Literatures"@en, "ادبيات ايران"@fa;
-   mdhn:hasIconographyBroader mdhn:literature ;
+   skos:broadMatch mdhn:literature ;
    mdhn:icWikiDataURL "" . 
 
 mdhn:Persian_Literatures a mdhn:Arts_Form ;
    rdfs:label "Persian Literatures"@en, "ادبيات فارسی"@fa;
-   mdhn:hasIconographyBroader mdhn:literature ;
+   skos:broadMatch mdhn:literature ;
    mdhn:wikiDataEntity wd:Q365585 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q365585" .
 
 mdhn:Epic_Literatures a mdhn:Arts_Form ;
    rdfs:label "Epic Literatures"@en, "ادبيات حماسی"@fa;
-   mdhn:hasIconographyBroader mdhn:literature ;
+   skos:broadMatch mdhn:literature ;
    mdhn:icWikiDataURL "" .
 
 mdhn:Islamic_Literatures a mdhn:Arts_Form ;
    rdfs:label "Islamic Literatures"@en, "ادبيات اسلامی"@fa;
-   mdhn:hasIconographyBroader mdhn:literature ;
+   skos:broadMatch mdhn:literature ;
    mdhn:icWikiDataURL "" .
+
+mdhn:Islamic_Art a mdhn:Arts_Form ;
+   rdfs:label "Islamic Art"@en, "هنر اسلامی"@fa;
+   skos:broadMatch mdhn:literature ;
+   mdhn:wikiDataEntity wd:Q189594 ;
+   skos:closeMatch mdhn:aat300380013, mdhn:sh85007710_Islamic_art;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q189594" .  
 
 mdhn:Shiite_Literatures a mdhn:Arts_Form ;
    rdfs:label "Shiite Literatures"@en, "ادبيات شيعه"@fa;
-   mdhn:hasIconographyBroader mdhn:Islamic_Literatures ;
+   skos:broadMatch mdhn:Islamic_Literatures ;
    mdhn:icWikiDataURL "" .               
        
 
@@ -195,7 +247,7 @@ mdhn:Seal_or_Toghra a mdhn:Arts_Form ;
 mdhn:Prayer a mdhn:Arts_Form ;
    rdfs:label "Pray"@en, "دعا يا مناجات"@fa;
    rdfs:comment "Context of a textblock or a calligraphic artwork" ;
-   mdhn:hasIconographyBroader mdhn:literature ;
+   skos:broadMatch mdhn:literature ;
    mdhn:wikiDataEntity wd:Q879046 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q879046" .
 
@@ -209,13 +261,22 @@ mdhn:Illuminated_Headpiece a mdhn:Arts_Form  ;
 mdhn:Linguistic_Flag_or_Sign a mdhn:Arts_Form  ;
    rdfs:label "Linguistic Content on Flag or Other surface"@en, "متن روی پرچم يا ساير سطوح"@fa;
    rdfs:comment "a calligraphic text in a Fkag or other type of surfaces" ;
-   mdhn:hasIconographyBroader mdhn:Iran_Literatures ;
+   skos:broadMatch mdhn:Iran_Literatures ;
    mdhn:icWikiDataURL "" .    
 
 mdhn:Dome a mdhn:ArchitecturalConceptOrElement ;
    rdfs:label "Dome"@en, "گنبد"@fa;
    mdhn:wikiDataEntity wd:Q12493 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12493" .
+
+mdhn:Mihrab a mdhn:ArchitecturalConceptOrElement ;
+   rdfs:label "Mihrab"@en, "محراب"@fa;
+   mdhn:wikiDataEntity wd:Q173907 ;
+   skos:exactMatch mdhn:aat300076155, mdhn:sh2005003859_Mihrabs, biblissima:Q297713, mdhn:tgm006521_Mihrabs ;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q173907" .   
+
+
+
 
 mdhn:Daraygah a mdhn:ArchitecturalConceptOrElement ;
    rdfs:label "Daraygah"@en, "درآيگاه"@fa;
@@ -248,6 +309,7 @@ mdhn:Fortress a mdhn:ArchitecturalConceptOrElement ;
 mdhn:Building_Ornament a mdhn:ArchitecturalConceptOrElement ;
    rdfs:label "Building Ornament"@en, "تزئينات معماری"@fa;
    mdhn:wikiDataEntity wd:Q12043387 ;
+   skos:exactMatch mdhn:aat300378995;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12043387" .
 
 mdhn:howdah a mdhn:TravelsAndTransportation ;
@@ -289,25 +351,26 @@ mdhn:IblisOrDeamons a mdhn:MythicalAnimalsOrMonsters ;
 mdhn:Weopen a mdhn:BattleSignAndEquipment ;
    rdfs:label "Weapon"@en, "جنگ افزار"@fa;
    mdhn:wikiDataEntity wd:Q124078422 ;
+   skos:exactMatch mdhn:aat300036926, mdhn:sh85007341_Weapons;
+   skos:relatedMatch wd:Q728;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q124078422" .
 
 mdhn:SharpEdgedWeopen a mdhn:BattleSignAndEquipment ;
    rdfs:label "Sharp-edged weapon"@en, "جنگ افزار با لبه تيز"@fa;
-   mdhn:hasIconographyBroader mdhn:Weopen ;
-   mdhn:wikiDataEntity wd:Q44475 ;
-   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q44475" .
+   skos:broadMatch mdhn:Weopen ;
+   mdhn:wikiDataEntity wd:Q44475 ;   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q44475" .
 
 
 mdhn:Spear a mdhn:BattleSignAndEquipment ;
    rdfs:label "Spear"@en, "نيزه"@fa;
-   mdhn:hasIconographyBroader mdhn:SharpEdgedWeopen ;
+   skos:broadMatch mdhn:SharpEdgedWeopen ;
    mdhn:wikiDataEntity wd:Q44475 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q44475" .
 
 mdhn:Sword a mdhn:BattleSignAndEquipment ;
    rdfs:label "Sword"@en, "شمشير"@fa;
    rdfs:comment "a bladed weapon used for cutting or thrusting" ;
-   mdhn:hasIconographyBroader mdhn:SharpEdgedWeopen ;
+   skos:broadMatch mdhn:SharpEdgedWeopen ;
    mdhn:wikiDataEntity wd:Q12791 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12791" .
 
@@ -342,7 +405,7 @@ mdhn:Horse_Riding a mdhn:TravelsAndTransportation ;
 mdhn:Bow_and_Arrow a mdhn:BattleSignAndEquipment ;
    rdfs:label "Bow and Arrow"@en, "کمان و پيکان"@fa;
    rdfs:comment "a pair of a bow and an arrow" ;
-   mdhn:hasIconographyBroader mdhn:Weopen ;
+   skos:broadMatch mdhn:Weopen ;
    mdhn:wikiDataEntity wd:Q19827042 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q19827042" .
 
@@ -352,7 +415,7 @@ mdhn:Boat a mdhn:TravelsAndTransportation ;
    mdhn:wikiDataEntity wd:Q35872 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q35872" .
 
-mdhn:Animal  a mdhn:Animals ;
+mdhn:Animal a mdhn:Animals ;
    rdfs:label "Animal"@en, "حيوانات"@fa;
    rdfs:comment "kingdom of multicellular eukaryotic organisms" ;
    mdhn:wikiDataEntity wd:Q729 ;
@@ -417,19 +480,20 @@ mdhn:Soldier a mdhn:BattleSignAndEquipment;
 
 mdhn:Rifle a mdhn:BattleSignAndEquipment;
     rdfs:label "Rifle"@en , "تفنگ"@fa ;
-    mdhn:hasIconographyBroader mdhn:Firearms_Weopen, mdhn:Weopen ;
+    skos:broadMatch mdhn:Firearms_Weopen, mdhn:Weopen ;
     mdhn:wikiDataEntity wd:Q124072 ;
+    skos:exactMatch mdhn:aa300037181, mdhn:sh85114059_Rifles , biblissima:Q295489, mdhn:tgm008914_Rifles, mdhn:iconclass45C16;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q124072" .
 
 mdhn:Firearms_Weopen a mdhn:BattleSignAndEquipment ;
     rdfs:label "Firearms"@en , "اسلحه آتشين(باروتی)"@fa ;
-    mdhn:hasIconographyBroader mdhn:Weopen ;
+    skos:broadMatch mdhn:Weopen ;
     mdhn:wikiDataEntity wd:Q12796 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12796" .
 
-mdhn:Cannon  a mdhn:BattleSignAndEquipment ;
+mdhn:Cannon a mdhn:BattleSignAndEquipment ;
     rdfs:label "cannon "@en , "توپ (سلاح)"@fa ;
-    mdhn:hasIconographyBroader mdhn:Weopen ;
+    skos:broadMatch mdhn:Weopen ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12796" .    
 
 mdhn:Derafsh_Kaviani a mdhn:BattleSignAndEquipment ;
@@ -463,7 +527,7 @@ mdhn:Column a mdhn:ArchitecturalConceptOrElement ;
     mdhn:wikiDataEntity wd:Q4817 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q4817" .
 
-mdhn:Architectural_Structure  a mdhn:ArchitecturalConceptOrElement ;
+mdhn:Architectural_Structure a mdhn:ArchitecturalConceptOrElement ;
     rdfs:label "Architectural Structure"@en , "بنای معماری"@fa ;
     mdhn:wikiDataEntity wd:Q811979 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q811979" .
@@ -485,9 +549,12 @@ mdhn:Stairs a mdhn:ArchitecturalConceptOrElement  ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12511" .
 
 
-mdhn:Pavilion  a mdhn:ArchitecturalConceptOrElement  ;
+mdhn:Pavilion a mdhn:ArchitecturalConceptOrElement  ;
     rdfs:label "Pavilion"@en , "پاويون/کوشک"@fa ;
     mdhn:wikiDataEntity wd:Q57661959 ;
+    skos:closeMatch wd:Q276173;
+    skos:exactMatch mdhn:aat300006819, mdhn:tgm007537_Pavilions_Facilities;
+    rdfs:comment "light, sometimes ornamental, structure in a garden, park, or place of recreation that is used for entertainment or shelte"@fa;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q57661959" .
 
 mdhn:Pool a mdhn:ArchitecturalConceptOrElement ;
@@ -541,7 +608,7 @@ mdhn:Battle a mdhn:BattleSignAndEquipment  ;
 
 mdhn:Duel a mdhn:BattleSignAndEquipment , mdhn:CauseOfDeath ;
     rdfs:label "Duel"@en , "دوئل"@fa ;
-    mdhn:hasIconographyBroader mdhn:Battle ;
+    skos:broadMatch mdhn:Battle ;
     mdhn:wikiDataEntity wd:Q191503 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q191503" .
 
@@ -552,13 +619,13 @@ mdhn:Battle_Field a mdhn:BattleSignAndEquipment ;
 
 mdhn:Decapitation a mdhn:CauseOfDeath  ;
     rdfs:label "Decapitation"@en , "بريدن سر"@fa ;
-    mdhn:hasIconographyBroader mdhn:Murder ;
+    skos:broadMatch mdhn:Murder ;
     mdhn:wikiDataEntity wd:Q204933 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q204933" .
 
 mdhn:TearingApart a mdhn:CauseOfDeath  ;
     rdfs:label "TearingApart"@en , "دريدن"@fa ;
-    mdhn:hasIconographyBroader mdhn:Murder ;
+    skos:broadMatch mdhn:Murder ;
     mdhn:icWikiDataURL "" .       
      
 mdhn:Murder a mdhn:CauseOfDeath  ;
@@ -583,7 +650,9 @@ mdhn:Royal_Court a mdhn:MonarchOrHistoricalCeremony  ;
 
 mdhn:Tent a mdhn:TravelsAndTransportation  ;
      rdfs:label "Tent"@en , "چادر"@fa ;
+     skos:altLabel "خيمه"@fa;
      mdhn:wikiDataEntity wd:Q170544 ;
+     skos:exactMatch mdhn:aat300005694, biblissima:Q295209, mdhn:sh85133951_Tents, mdhn:iconclass41A191;
      mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q170544" .
   
 
@@ -602,37 +671,37 @@ mdhn:Chess a mdhn:GameAndHobby  ;
 mdhn:Mace a mdhn:BattleSignAndEquipment ;
    rdfs:label "Mace"@en, "گرز"@fa;
    rdfs:comment "a type of blunt weapon that is typically made of metal and has a heavy head on a solid shaft" ;
-   mdhn:hasIconographyBroader mdhn:Weopen ;
+   skos:broadMatch mdhn:Weopen ;
    mdhn:wikiDataEntity wd:Q272990 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q272990" .
 
 mdhn:OxHeadMace a mdhn:BattleSignAndEquipment ;
    rdfs:label "Ox-head Mace"@en, "گرز گاو سر"@fa;
-   mdhn:hasIconographyBroader mdhn:Mace ;
-   mdhn:hasIconographyBroader mdhn:Weopen ;
+   skos:broadMatch mdhn:Mace ;
+   skos:broadMatch mdhn:Weopen ;
    mdhn:icWikiDataURL "" . #36v  
 
 mdhn:ChainedMace a mdhn:BattleSignAndEquipment ;
    rdfs:label "Chained Mace"@en, "گرز  زنجيردار"@fa;
-   mdhn:hasIconographyBroader mdhn:Mace ;
-   mdhn:hasIconographyBroader mdhn:Weopen ;
+   skos:broadMatch mdhn:Mace ;
+   skos:broadMatch mdhn:Weopen ;
    mdhn:icWikiDataURL "" . #138r  
 
 mdhn:StoneMace a mdhn:BattleSignAndEquipment ;
    rdfs:label "Stone Mace"@en, "گرز  سنگی"@fa;
-   mdhn:hasIconographyBroader mdhn:Mace ;
-   mdhn:hasIconographyBroader mdhn:Weopen ;
+   skos:broadMatch mdhn:Mace ;
+   skos:broadMatch mdhn:Weopen ;
    mdhn:icWikiDataURL "" . #138r           
 
 mdhn:Spear a mdhn:BattleSignAndEquipment ;
       rdfs:label "Spear"@en , "نيزه"@fa ;
-      mdhn:hasIconographyBroader mdhn:SharpEdgedWeopen ;
+      skos:broadMatch mdhn:SharpEdgedWeopen ;
       mdhn:wikiDataEntity wd:Q44475 ;
       mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q44475" .
 
 mdhn:Shield a mdhn:BattleSignAndEquipment ;
     rdfs:label "Shield"@en , "سپر"@fa ;
-    mdhn:hasIconographyBroader mdhn:Weopen ;
+    skos:broadMatch mdhn:Weopen ;
     mdhn:wikiDataEntity wd:Q131559 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q131559" .
 
@@ -644,25 +713,25 @@ mdhn:Horse_Armour a mdhn:BattleSignAndEquipment  ;
 
 mdhn:Axe a mdhn:BattleSignAndEquipment  ;
     rdfs:label "Axe"@en , "تبر"@fa ;
-    mdhn:hasIconographyBroader mdhn:SharpEdgedWeopen ;
+    skos:broadMatch mdhn:SharpEdgedWeopen ;
     mdhn:wikiDataEntity wd:Q39397 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q39397" .
 
 mdhn:Club a mdhn:BattleSignAndEquipment  ;
     rdfs:label "Club"@en , "چوبدست"@fa ;
-    mdhn:hasIconographyBroader mdhn:Weopen ;
+    skos:broadMatch mdhn:Weopen ;
     mdhn:wikiDataEntity wd:Q392326 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q392326" .
 
 mdhn:Dagger a mdhn:BattleSignAndEquipment  ;
     rdfs:label "Dagger"@en , "خنجر"@fa ;
-    mdhn:hasIconographyBroader mdhn:SharpEdgedWeopen ;
+    skos:broadMatch mdhn:SharpEdgedWeopen ;
     mdhn:wikiDataEntity wd:Q182780 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q182780" .
 
 mdhn:Knives a mdhn:BattleSignAndEquipment  ;
     rdfs:label "Knives"@en , "انواع چاقو"@fa ;
-    mdhn:hasIconographyBroader mdhn:SharpEdgedWeopen ;
+    skos:broadMatch mdhn:SharpEdgedWeopen ;
     mdhn:wikiDataEntity wd:Q32489 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q32489" .
 
@@ -679,7 +748,7 @@ mdhn:HorseStirrup a mdhn:TravelsAndTransportation  ;
        
 
 mdhn:Blowing_Horn a mdhn:BattleSignAndEquipment;
-    a mdhn:MusicalInstrument  ;
+  a mdhn:MusicalInstrument  ;
     rdfs:label "Blowing Horn"@en , "شاخ بوقی"@fa ;
     mdhn:wikiDataEntity wd:Q2665724 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q2665724" .
@@ -746,7 +815,7 @@ mdhn:ShortOboe a mdhn:MusicalInstrument;
     rdfs:label "Short Oboe"@en , " سرنای کوتاه"@fa ;
     mdhn:icWikiDataURL "" .          
 
-mdhn:CurvedSorna  a mdhn:MusicalInstrument  ;
+mdhn:CurvedSorna a mdhn:MusicalInstrument  ;
     rdfs:label "Curved Sorna"@en , "سرنای خميده"@fa ;
     mdhn:wikiDataEntity wd:Q825246 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q825246" .
@@ -764,6 +833,8 @@ mdhn:LeopardSkinDress a mdhn:ClothingAndDress ;
 mdhn:Headgear a mdhn:ClothingAndDress ;
      rdfs:label "Headgear"@en , "سرپوش"@fa ;
      mdhn:wikiDataEntity wd:Q14952 ;
+     skos:exactMatch mdhn:aat300209285, mdhn:sh85059483_Headgear, mdhn:tgm004921_Headgear;
+     skos:narrowMatch mdhn:Turban;
      mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q14952" .
 
 mdhn:Clothing a mdhn:ClothingAndDress ;
@@ -783,13 +854,13 @@ mdhn:Pahlavi_hat a mdhn:ClothingAndDress ;
      mdhn:wikiDataEntity wd:Q21117214 ;
      mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q21117214" . 
 
-mdhn:Medal  a mdhn:ClothingAndDress ;
+mdhn:Medal a mdhn:ClothingAndDress ;
      rdfs:label "medal "@en , "مدال و نشان"@fa ;
      mdhn:wikiDataEntity wd:Q131647 ;
      skos:exactMatch mdhn:aat300046025, mdhn:sh85082807_Medals, biblissima:Q321022;
      mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q131647" .          
 
-mdhn:Decoration   a mdhn:ClothingAndDress ;
+mdhn:Decoration a mdhn:ClothingAndDress ;
      rdfs:label "Decoration "@en , "تزئينات افتخاری"@fa ;
      mdhn:wikiDataEntity wd:Q11796413 ;
      skos:exactMatch mdhn:aat300256050, mdhn:sh85036303_Decorations_of_honor;
@@ -818,7 +889,14 @@ mdhn:GemEncrustedBracelet a mdhn:ClothingAndDress ;
 mdhn:Turban a mdhn:ClothingAndDress ;
     rdfs:label "Turban"@en , "عمامه"@fa ;
     mdhn:wikiDataEntity wd:Q2460567 ;
+    skos:exactMatch mdhn:aat300046127, biblissima:Q294914, mdhn:iconclass41D221, mdhn:tgm011137_Turbans;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q2460567" .
+
+mdhn:Dastar a mdhn:ClothingAndDress ;
+    rdfs:label "dastar"@en , "دستار"@fa ;
+    mdhn:wikiDataEntity wd:Q192392 ;
+    skos:closeMatch mdhn:Turban;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q192392" .    
    
 mdhn:Robe a mdhn:ClothingAndDress ;
     rdfs:label "Robe"@en , "ردا/بالا پوش"@fa ;
@@ -834,6 +912,7 @@ mdhn:Rocks a mdhn:NaturalElement ;
 mdhn:Fire a mdhn:NaturalElement ;
     rdfs:label "Fire"@en , "آتش"@fa ;
     mdhn:wikiDataEntity wd:Q3196 ;
+    skos:exactMatch mdhn:aat300068986, mdhn:sh85048449_Fire, mdhn:tgm003993_Fire, biblissima:Q294901;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q3196" .
 
 mdhn:Water a mdhn:NaturalElement  ;
@@ -910,28 +989,29 @@ mdhn:Bird_Nest a mdhn:NaturalElement ;
 
 mdhn:Lion a mdhn:Animals ;
     rdfs:label "Lion"@en , "شیر"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q140 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q140" .
 
 mdhn:Fish a mdhn:Animals ;
     rdfs:label "Fish"@en , "ماهی"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     skos:exactMatch mdhn:aat300266085, mdhn:sh85048726_Fishes , mdhn:tgm004045_Fish;
     mdhn:wikiDataEntity wd:Q152 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q152" .    
 
 mdhn:Leopard a mdhn:Animals ;
     rdfs:label "Leopard"@en , "پلنگ"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q34706 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q34706" .
 
 mdhn:Cat a mdhn:Animals ;
     rdfs:label "Cat"@en , "گربه"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q146 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q146" .
+   
 
 mdhn:harpy a mdhn:MythicalAnimalsOrMonsters ;
     rdfs:label "harpy"@en , "هارپی موجود خيالی ترکيبی "@fa ;
@@ -940,86 +1020,86 @@ mdhn:harpy a mdhn:MythicalAnimalsOrMonsters ;
      
 mdhn:Wolf a mdhn:Animals ;
     rdfs:label "Wolf"@en , "گرگ"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q1698992 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1698992" .
 
 mdhn:Corvus a mdhn:Animals ;
     rdfs:label "Corvus"@en , "کلاغ"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q43365 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q43365" .
 
 mdhn:Fox a mdhn:Animals ;
     rdfs:label "Fox"@en , "روباه"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q8331 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q8331" .
 
 mdhn:Bird a mdhn:Animals  ;
     rdfs:label "Bird"@en , "پرندگان"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q5113 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q5113" .
 
 mdhn:Deer a mdhn:Animals ;
     rdfs:label "Deer"@en , "گوزن"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q29838690 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q29838690" .
 
 mdhn:Duck a mdhn:Animals ;
     rdfs:label "Duck"@en , "اردک"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q3736439 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q3736439" .
      
 
 mdhn:Donkey a mdhn:Animals, mdhn:TravelsAndTransportation ;
     rdfs:label "Donkey"@en , "الاغ"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q3537778 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q3537778" .
 
 mdhn:Gazelle a mdhn:Animals ;
     rdfs:label "Gazelle"@en , "آهو"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q29001815 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q29001815" .
 
 mdhn:Camel a mdhn:Animals, mdhn:TravelsAndTransportation ;
     rdfs:label "Camel"@en , "شتر"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q106695054 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q106695054" .
 
 mdhn:Sheep a mdhn:Animals ;
     rdfs:label "Sheep"@en , "گوسفند"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q7368 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q7368" .
 
 mdhn:Cow a mdhn:Animals ;
     rdfs:label "Cow"@en , "گاو"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q11748378 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q11748378" .
 
 mdhn:Snake a mdhn:Animals ;
     rdfs:label "Snake"@en , "مار"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q2102 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q2102" .
 
 mdhn:Dog a mdhn:Animals ;
     rdfs:label "Dog"@en , "سگ"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q144 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q144" .
 
 mdhn:Horse a mdhn:Animals, mdhn:TravelsAndTransportation ;
     rdfs:label "Horse"@en , "اسب"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q726 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q726" .
 
@@ -1032,7 +1112,7 @@ mdhn:Bridge a mdhn:ArchitecturalConceptOrElement, mdhn:TravelsAndTransportation 
 
 mdhn:Goat a mdhn:Animals ;
     rdfs:label "Goat"@en , "بز"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q2934 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q2934" .
 
@@ -1043,7 +1123,7 @@ mdhn:Simurgh a mdhn:MythicalAnimalsOrMonsters ;
 
 mdhn:Eurasian_Hoopoe a mdhn:Animals ;
     rdfs:label "Eurasian Hoopoe"@en , "هدهد"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q25247 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q25247" .
 
@@ -1060,58 +1140,60 @@ mdhn:Dragon a mdhn:MythicalAnimalsOrMonsters ;
 
 mdhn:Peacock a mdhn:Animals ;
     rdfs:label "peacock"@en , "طاووس"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q2083405 ;
+    skos:exactMatch mdhn:tgm007559_Peacocks;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q2083405" .
      
             
 
 mdhn:Tiger a mdhn:Animals ;
     rdfs:label "Tiger"@en , "ببر"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q19939 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q19939" .
 
 mdhn:Turtle a mdhn:Animals ;
     rdfs:label "Turtle"@en , "لاکپشت"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q32945370 ;
+    skos:exactMatch mdhn:tgm011152_Turtles;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q32945370" .
 
 mdhn:Mouse a mdhn:Animals ;
     rdfs:label "Mouse"@en , "موش"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q83310 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q83310" .
 
 mdhn:Scorpion a mdhn:Animals ;
     rdfs:label "Scorpion"@en , "عقرب"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q3952762 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q3952762" .
 
 mdhn:Lizard a mdhn:Animals ;
     rdfs:label "Lizard"@en , "مارمولک"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q27532 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q27532" .
 
 
 mdhn:Monkey a mdhn:Animals ;
     rdfs:label "Monkey"@en , "ميمون"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q1367 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1367" .
 
 mdhn:Rabbit a mdhn:Animals ;
     rdfs:label "Rabbit"@en , "خرگوش"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q9394 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q9394" .
 
 mdhn:Caelifera a mdhn:Animals ;
     rdfs:label "Caelifera"@en , "ملخ"@fa ;
-    mdhn:hasIconographyBroader mdhn:Animal ;
+    skos:broadMatch mdhn:Animal ;
     mdhn:wikiDataEntity wd:Q83902 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q83902" .
 
@@ -1120,14 +1202,14 @@ mdhn:Caelifera a mdhn:Animals ;
 mdhn:Boar a mdhn:Animals ;
    rdfs:label "Boar"@en, "گراز"@fa;
    rdfs:comment "Wild boars usually in hunting scenes" ;
-   mdhn:hasIconographyBroader mdhn:Animal ;
+   skos:broadMatch mdhn:Animal ;
    mdhn:wikiDataEntity wd:Q266764 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q266764" .
  
 
 mdhn:Elephant a mdhn:Animals, mdhn:TravelsAndTransportation ;
    rdfs:label "Elephant"@en, "فيل"@fa;
-   mdhn:hasIconographyBroader mdhn:Animal ;
+   skos:broadMatch mdhn:Animal ;
    mdhn:wikiDataEntity wd:Q7378 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q7378" .
 
@@ -1229,14 +1311,32 @@ mdhn:Exodus a mdhn:HistoricalEvent ;
     rdfs:label "Exodus"@en , "روايت موسی و فرعون"@fa ;
     mdhn:icWikiDataURL "" .     
       
-
-mdhn:Torchiere   a mdhn:ObjectsAndTools ;
+mdhn:Torchiere a mdhn:ObjectsAndTools ;
     rdfs:label "torchiere"@en , "چراغ با سوخت مايع يا جامع"@fa ;
     mdhn:wikiDataEntity wd:Q1164514 ;
-    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1164514" .
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1164514" .      
+
+mdhn:Coins a mdhn:ObjectsAndTools ;
+    rdfs:label "Coins"@en , "سکه ها"@fa ;
+    mdhn:wikiDataEntity wd:Q41207 ;
+    skos:exactMatch mdhn:aat300037222, mdhn:sh85027797_coins, mdhn:tgm002260_Coins;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q41207" .
+
+mdhn:Shovel a mdhn:ObjectsAndTools ;
+    rdfs:label "Shovel"@en , "بيل"@fa ;
+    mdhn:wikiDataEntity wd:Q7220961 ;
+    skos:exactMatch mdhn:aat300024300, biblissima:Q295510, mdhn:tgm009559_Shovels;
+    rdfs:comment "tool consisting of a thin blade attached to a handle for digging, lifting, and moving bulk materials (soil, sand, dust, etc.)"@fa;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q7220961" .    
+
+mdhn:Weighing_Scale a mdhn:ObjectsAndTools ;
+    rdfs:label "weighing scale"@en , "ترازو"@fa ;
+    mdhn:wikiDataEntity wd:Q134566 ;
+    skos:exactMatch mdhn:aat300196293, mdhn:sh85117914_Scales_Instrument, biblissima:Q294909, mdhn:iconclass46B3311;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q134566" .    
 
 
-mdhn:Fountain_of_Youth   a mdhn:ObjectsAndTools ;
+mdhn:Fountain_of_Youth a mdhn:ObjectsAndTools ;
     rdfs:label "Fountain of Youth"@en , "چشمه آب حيات"@fa ;
     mdhn:wikiDataEntity wd:Q775332 ;
     skos:relatedMatch mdhn:tgm003335_Drinking_fountains;
@@ -1257,7 +1357,7 @@ mdhn:Torches a mdhn:ObjectsAndTools ;
         biblissima:Q319893;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q327954" .           
 
-mdhn:Misbaha  a mdhn:ObjectsAndTools ;
+mdhn:Misbaha a mdhn:ObjectsAndTools ;
     rdfs:label "Misbaha"@en , "تسبيح"@fa ;
     mdhn:wikiDataEntity wd:Q1141821 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1141821" .
@@ -1284,7 +1384,7 @@ mdhn:Jingle a mdhn:ObjectsAndTools ;
 
 mdhn:Brass_Metal_Jingle a mdhn:ObjectsAndTools ;
     rdfs:label "jingle "@en , "زنگوله قورچه برنجی"@fa ;
-    mdhn:hasIconographyBroader mdhn:Jingle ;
+    skos:broadMatch mdhn:Jingle ;
     mdhn:icWikiDataURL "" .      
 
         
@@ -1296,7 +1396,9 @@ mdhn:Nail a mdhn:ObjectsAndTools ;
 
 mdhn:CandleHolder a mdhn:ObjectsAndTools ;
     rdfs:label "Candle Holder"@en , "شمعدان"@fa ;
+    skos:altLabel "جا شمعی"@fa;
     mdhn:wikiDataEntity wd:Q111324670 ;
+    skos:exactMatch mdhn:aat300037583, mdhn:tgm001616_Candlesticks;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q111324670" .
 
 mdhn:Stick a mdhn:ObjectsAndTools ;
@@ -1315,7 +1417,7 @@ mdhn:Scissors a mdhn:ObjectsAndTools ;
     rdfs:label "Scissors"@en , "قيچی"@fa ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q40847" .   #24V 
 
-mdhn:Bolster  a mdhn:ObjectsAndTools ;
+mdhn:Bolster a mdhn:ObjectsAndTools ;
     rdfs:label "Bolster"@en , "متکا"@fa ;
     mdhn:wikiDataEntity wd:Q3057620 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q3057620" .
@@ -1347,7 +1449,7 @@ mdhn:Inkwell a mdhn:ObjectsAndTools ;
     mdhn:wikiDataEntity wd:Q1160546 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1160546" .
 
-mdhn:Curtain  a mdhn:ObjectsAndTools ;
+mdhn:Curtain a mdhn:ObjectsAndTools ;
     rdfs:label "curtain "@en , "پرده"@fa ;
     mdhn:wikiDataEntity wd:Q49005 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q49005" .
@@ -1382,8 +1484,15 @@ mdhn:Coffin a mdhn:ObjectsAndTools ;
     mdhn:wikiDataEntity wd:Q184418 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q184418" .
 
+mdhn:Scalpel a mdhn:ObjectsAndTools ;
+    rdfs:label "scalpel "@en, "نيشتر"@fa;
+    mdhn:wikiDataEntity wd:Q207172 ;
+    rdfs:commentr "Small, thin-bladed, usually straight knives, sometimes with changeable blades, used for precise cutting or delicate removal of one material from another"@en;     
+    skos:exactMatch wd:Q207172 , mdhn:aat300262233, biblissima:Q295304;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q207172" .    
+
      
-     
+    
 
 mdhn:Puppet_Show a mdhn:Entertainment_Events ;
     rdfs:label "Puppet Show"@en , "نمايش عروسکی"@fa ;
@@ -1405,12 +1514,12 @@ mdhn:DoorKnocker a mdhn:ArchitecturalConceptOrElement ;
     mdhn:wikiDataEntity wd:Q12180 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12180" .
 
-mdhn:Muqarnas  a mdhn:ArchitecturalConceptOrElement ;
+mdhn:Muqarnas a mdhn:ArchitecturalConceptOrElement ;
     rdfs:label "muqarnas"@en , "مقرنس"@fa ;
     mdhn:wikiDataEntity wd:Q1356021 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1356021" .
 
-mdhn:Niche   a mdhn:ArchitecturalConceptOrElement ;
+mdhn:Niche a mdhn:ArchitecturalConceptOrElement ;
     rdfs:label "Niche "@en , "طاقچه"@fa ;
     mdhn:wikiDataEntity wd:Q695992 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q695992" .
@@ -1456,6 +1565,50 @@ mdhn:Paper_Burnishing a mdhn:SubjectiveConcepts ;
     rdfs:label "Paper Burnishing"@en , "پرداخت کاغذ/مهره کشی"@fa ;
     mdhn:icWikiDataURL "" .    
 
+
+mdhn:Animal_painting a mdhn:SubjectiveConcepts ;
+    rdfs:label "animal painting"@en , "نقاشی با موضوع حيوانات"@fa ;
+    mdhn:wikiDataEntity wd:Q2302151 ;
+    skos:exactMatch mdhn:aat300263554, mdhn:sh85005283_Animals_in_art, biblissima:Q318944;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q2302151" .
+
+mdhn:Antiquities a mdhn:SubjectiveConcepts ;
+    rdfs:label "Antiquities"@en , "آثار باستانی و عتيقه جات"@fa ;
+    mdhn:wikiDataEntity wd:Q2906114 ;
+    skos:exactMatch mdhn:aat300311592, mdhn:sh85005757_Antiquities;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q2906114" .  
+
+mdhn:Architectural_Drawing a mdhn:SubjectiveConcepts ;
+    rdfs:label "Architectural drawing"@en , "طراحی معماری"@fa ;
+    mdhn:wikiDataEntity wd:Q184784 ;
+    skos:exactMatch mdhn:aat300034787, mdhn:sh85006587_architectural_drawing;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q184784" .      
+
+mdhn:Archaeology a mdhn:SubjectiveConcepts ;
+    rdfs:label "Archaeology"@en , "باستانشناسی"@fa ;
+    mdhn:wikiDataEntity wd:Q23498 ;
+    skos:exactMatch mdhn:aat300054328, mdhn:sh85006507_Archaeology;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q23498" . 
+
+mdhn:Excavations_Archaeology a mdhn:SubjectiveConcepts ;
+    rdfs:label "Excavations Archaeology"@en , "حفاريهای باستانشانسی"@fa ;
+    mdhn:wikiDataEntity wd:Q959782 ;
+    skos:exactMatch mdhn:aat300053702, mdhn:sh85046105_Excavations_Archaeology;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q959782" .         
+
+mdhn:Royal_family a mdhn:SubjectiveConcepts ;
+    rdfs:label "Royal family"@en , "خانواده اعيانی يا سلطنتی"@fa ;
+    mdhn:wikiDataEntity wd:Q2006518 ;
+    skos:exactMatch mdhn:aat300188750, mdhn:tgm007094_Nobility;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q2006518" . 
+
+mdhn:Oriental_art a mdhn:SubjectiveConcepts ;
+    rdfs:label "Oriental art"@en , "هنر اورينتال"@fa ;
+    mdhn:wikiDataEntity wd:Q130752250 ;
+
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q130752250" .            
+
+
 mdhn:Wudu a mdhn:SubjectiveConcepts ;
     rdfs:label "Wudu"@en , "وضو"@fa ;
     mdhn:wikiDataEntity wd:Q219466 ;
@@ -1489,8 +1642,20 @@ mdhn:Mourning a mdhn:Emotion ;
     
 mdhn:Braid_Hair a mdhn:SubjectiveConcepts ;
     rdfs:label "Braid Hair"@en , "موی بافته"@fa ;
+    mdhn:wikiDataEntity wd:Q245117 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q245117" .
+
+mdhn:Achaemenid_dynasty a mdhn:SubjectiveConcepts ;
+    rdfs:label "Achaemenid dynasty"@en , "سلسله هخامنشيان"@fa ;
+    mdhn:wikiDataEntity wd:Q13527812 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q13527812" .    
+
+mdhn:Relief_sculpture a mdhn:SubjectiveConcepts ;
+    rdfs:label "Relief sculpture"@en , "نقش برجسته"@fa ;
     mdhn:wikiDataEntity wd:Q31930755 ;
-    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q31930755" .
+    skos:exactMatch mdhn:aat300047230, mdhn:sh85112527_Relief;
+    skos:closeMatch mdhn:tgm009291_Sculpture;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q31930755" .    
 
 mdhn:Paper_Marbling a mdhn:SubjectiveConcepts ;
     rdfs:label "paper marbling"@en , "کاغذ ابری"@fa ;
@@ -1565,12 +1730,36 @@ mdhn:Quran a mdhn:SubjectiveConcepts ;
     mdhn:wikiDataEntity wd:Q428 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q428" .
 
-mdhn:Muezzin  a mdhn:SubjectiveConcepts ;
+mdhn:Sasanian_Empire a mdhn:SubjectiveConcepts ;
+    rdfs:label "Sasanian Empire"@en , "سلسله ساسانيان"@fa ;
+    mdhn:wikiDataEntity wd:Q83891 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q83891" .    
+
+mdhn:Textile_design a mdhn:SubjectiveConcepts ;
+    rdfs:label "textile design"@en , "طراحی در نساجی"@fa ;
+    mdhn:wikiDataEntity wd:Q763631 ;
+    skos:exactMatch mdhn:sh85134310_Textile_design;
+    skos:closeMatch mdhn:aat300239669;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q763631" .   
+
+mdhn:Embroidery a mdhn:SubjectiveConcepts ;
+    rdfs:label "Embroidery"@en , "گلدوزی"@fa ;
+    mdhn:wikiDataEntity wd:Q18281 ;
+    skos:exactMatch mdhn:aat300053653, mdhn:sh85042701_Embroidery, mdhn:tgm003563_Embroidery, biblissima:Q297359;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q18281" .      
+
+mdhn:Muezzin a mdhn:SubjectiveConcepts ;
     rdfs:label "muezzin "@en , "موذن"@fa ;
-    mdhn:wikiDataEntity wd:Q239718 ;
+    mdhn:wikiDataEntity wd:Q239718, biblissima:Q297468, mdhn:sh2004014522_Muezzins ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q239718" .
 
-mdhn:Cosmography  a mdhn:SubjectiveConcepts  ;
+mdhn:Scroll a mdhn:SubjectiveConcepts ;
+    rdfs:label "Scroll "@en , "طومار"@fa ;
+    mdhn:wikiDataEntity wd:Q720106 ;
+    skos:exactMatch mdhn:aat300010094 , mdhn:iconclass49L71, mdhn:tgm009284_Scrolls_Visual_works;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q720106".
+
+mdhn:Cosmography a mdhn:SubjectiveConcepts  ;
     rdfs:label "Cosmography "@en , "کيهان شناسی ديرين"@fa ;
     mdhn:wikiDataEntity wd:Q631942 ;
     skos:exactMatch mdhn:aat300054287, 
@@ -1589,3 +1778,55 @@ mdhn:Atarod a mdhn:MedievalCosmography  ;
 
              
 
+
+
+mdhn:beggar a mdhn:SubjectiveConcepts ;
+    rdfs:label "beggar"@en , "سوءمدار"@fa ;
+    mdhn:wikiDataEntity wd:Q239718 ;
+    skos:exactMatch mdhn:aat300188618 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q239718" .
+mdhn:headscarf a mdhn:SubjectiveConcepts ;
+    rdfs:label "headscarf"@en , "حجاب"@fa ;
+    mdhn:wikiDataEntity wd:Q1066266 ;
+    skos:exactMatch mdhn:aat300256716 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1066266" .
+mdhn:kamancheh a mdhn:SubjectiveConcepts ;
+    rdfs:label "kamancheh"@en , "کانونچه"@fa ;
+    mdhn:wikiDataEntity wd:Q151884 ;
+    skos:exactMatch mdhn:aat300025945, mdhn:tgm007845_Kamancheh ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q151884" .
+mdhn:literature a mdhn:SubjectiveConcepts ;
+    rdfs:label "literature"@en , "ادبیات"@fa ;
+    mdhn:wikiDataEntity wd:Q186633 ;
+    skos:exactMatch mdhn:aat300180362, mdhn:sh2003003668_Literatures ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q186633" .
+
+
+mdhn:tgn0000500 a mdhn:TGNTerm ;
+    rdfs:label "Art and Architecture Thesaurus"@en ;
+    mdhn:wikiDataEntity wd:Q3100918 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q3100918" .
+mdhn:tgn0000510 a mdhn:TGNTerm ;
+    rdfs:label "Getty Thesaurus of Geographic Names"@en ;
+    mdhn:wikiDataEntity wd:Q56357070 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q56357070" .
+mdhn:tgn0000511 a mdhn:TGNTerm ;
+    rdfs:label "Library of Congress Name Authorities"@en ;
+    mdhn:wikiDataEntity wd:Q1157739 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1157739" .
+mdhn:tgn0000512 a mdhn:TGNTerm ;
+    rdfs:label "Library of Congress Subject Headings"@en ;
+    mdhn:wikiDataEntity wd:Q5939601 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q5939601" .
+mdhn:tgn0000513 a mdhn:TGNTerm ;
+    rdfs:label "Getty AAT (Art & Architecture Thesaurus)"@en ;
+    mdhn:wikiDataEntity wd:Q5928572 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q5928572" .
+mdhn:tgn0000514 a mdhn:TGNTerm ;
+    rdfs:label "Library of Congress Children's Headings"@en ;
+    mdhn:wikiDataEntity wd:Q3445267 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q3445267" .
+mdhn:tgn0000515 a mdhn:TGNTerm ;
+    rdfs:label "Library of Congress Classification"@en ;
+    mdhn:wikiDataEntity wd:Q326263 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q326263" .
