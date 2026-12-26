@@ -144,7 +144,14 @@ mdhn:Architecture a mdhn:ArchitecturalConceptOrElement ;
    mdhn:wikiDataEntity wd:Q12271 ;
    skos:exactMatch mdhn:aat300054156, mdhn:tgm000469_Architecture;
    skos:closeMatch mdhn:aat300263552;
-   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12271" .   
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12271" . 
+
+mdhn:Arch_Curved a mdhn:ArchitecturalConceptOrElement ;
+   rdfs:label "Arch"@en, "طاق قوسی"@fa;
+   mdhn:wikiDataEntity wd:Q12271 ;
+   skos:exactMatch mdhn:aat30000099, mdhn:tgm000448_Arches, mdhn:sh85006530_Arches;
+   skos:closeMatch mdhn:aat300263552;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12271" .      
 
 mdhn:Bricks a mdhn:BuildingMaterials ;
    rdfs:label "Bricks"@en, "آجر"@fa;
@@ -165,12 +172,18 @@ mdhn:Caravanserai a mdhn:ArchitecturalConceptOrElement ;
    skos:exactMatch mdhn:aat300007148 , mdhn:sh85020066_Caravansaries , osm:Q17438, mdhn:tgm001669_Caravansaries;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q186347" .   
 
+mdhn:Shrine  a mdhn:ArchitecturalConceptOrElement ;
+   rdfs:label "shrine "@en, "زيارتگاه"@fa;
+   mdhn:wikiDataEntity wd:Q697295 ;
+   skos:exactMatch mdhn:aat300007558, mdhn:sh85122135_Shrines, mdhn:tgm009579_Shrines, osm:Q5286;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q697295" .
+
 
 mdhn:Calligraphy_Inscription a mdhn:ArchitecturalConceptOrElement ;
    rdfs:label "Calligraphy Inscription"@en, "کتيبه خوشنویسی"@fa;
    rdfs:comment "a calligraphic inscription in a work of art" ;
    mdhn:wikiDataEntity wd:Q1640824 ;
-   skos:exactMatch mdhn:sh85066566_Inscriptions;
+   skos:exactMatch mdhn:aat300028702, mdhn:sh85066566_Inscriptions, mdhn:tgm005411_Inscriptions, biblissima:Q257483, mdhn:iconclass49L8;
    skos:relatedMatch mdhn:aat300208615;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1640824" .
 
@@ -178,13 +191,38 @@ mdhn:Pahlavi_Inscription a mdhn:ArchitecturalConceptOrElement ;
    rdfs:label "Pahlavi Inscription"@en, "کتيبه زبان پهلوی"@fa;
    mdhn:wikiDataEntity wd:Q25953 ;
    skos:broader mdhn:Calligraphy_Inscription;
-   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q25953" .   
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q25953" .  
+
+mdhn:Aramic_Inscription a mdhn:ArchitecturalConceptOrElement ;
+   rdfs:label "Aramic Inscription"@en, "کتيبه زبان آرامی"@fa;
+   mdhn:wikiDataEntity wd:Q28602 ;
+   skos:exactMatch mdhn:aat300387857, mdhn:sh85006404_Aramaic_language;
+   skos:broader mdhn:Calligraphy_Inscription;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q28602" .     
+
+mdhn:Cuneiform_Inscription a mdhn:ArchitecturalConceptOrElement ;
+   rdfs:label "Cuneiform Inscription"@en, "کتيبه زبان ميخی"@fa;
+   mdhn:wikiDataEntity wd:Q401 ;
+   skos:exactMatch mdhn:aat300028711, mdhn:sh85034811_Cuneiform_writing;
+   skos:broader mdhn:Calligraphy_Inscription;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q401" .     
 
 mdhn:literature a mdhn:Arts_Form ;
    rdfs:label "literature"@en, "ادبيات"@fa;
    rdfs:comment "polysemous term referring to a written art form, and the set of all literary works" ;
    mdhn:wikiDataEntity wd:Q8242 ;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q8242" .
+
+mdhn:Cartography  a mdhn:Arts_Form ;
+   rdfs:label "Cartography"@en, "نقشه نگاری"@fa;
+   rdfs:comment "branch of science regarding maps and cartographic work study of map making" ;
+   mdhn:wikiDataEntity wd:Q42515 ;
+   skos:closeMatch mdhn:tgm006258_Map_making;
+   skos:exactMatch mdhn:aat300053163, mdhn:sh85020515_Cartography, biblissima:Q296532;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q42515" .
+
+
+
  
 
 mdhn:Inscription a mdhn:Arts_Form ;
@@ -267,6 +305,7 @@ mdhn:Linguistic_Flag_or_Sign a mdhn:Arts_Form  ;
 mdhn:Dome a mdhn:ArchitecturalConceptOrElement ;
    rdfs:label "Dome"@en, "گنبد"@fa;
    mdhn:wikiDataEntity wd:Q12493 ;
+   skos:exactMatch mdhn:aat300001280 ,mdhn:tgm003212_Domes, mdhn:sh85038905_Domes, biblissima:Q319264, mdhn:iconclass48C1623, osm:Q5778, osm:Q16940;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q12493" .
 
 mdhn:Mihrab a mdhn:ArchitecturalConceptOrElement ;
@@ -292,13 +331,11 @@ mdhn:Oar a mdhn:ArchitecturalConceptOrElement ;
 mdhn:Minaret a mdhn:ArchitecturalConceptOrElement ;
    rdfs:label "Minaret"@en, "مناره"@fa;
    mdhn:wikiDataEntity wd:Q48356 ;
+   skos:exactMatch mdhn:aat300007535, mdhn:sh85085477_Minarets, mdhn:tgm006608_Minarets, biblissima:Q297054, osm:Q5390;
    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q48356" .
     
 
-mdhn:Mosques a mdhn:ArchitecturalConceptOrElement ;
-   rdfs:label "Mosques"@en, "مسجد"@fa;
-   mdhn:wikiDataEntity wd:Q32815 ;
-   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q32815" .
+
 
 mdhn:Fortress a mdhn:ArchitecturalConceptOrElement ;
    rdfs:label "Fortress"@en, "قلعه"@fa;
@@ -537,6 +574,12 @@ mdhn:Balcony a mdhn:ArchitecturalConceptOrElement  ;
     mdhn:wikiDataEntity wd:Q170552 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q170552" .
 
+mdhn:Windcatcher a mdhn:ArchitecturalConceptOrElement  ;
+    rdfs:label "Windcatcher"@en , "بادگير"@fa ;
+    mdhn:wikiDataEntity wd:Q1021913 ;
+    skos:exactMatch mdhn:aat300248218;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1021913" .    
+
 mdhn:Iwan a mdhn:ArchitecturalConceptOrElement  ;
     rdfs:label "Iwan"@en , "ايوان"@fa ;
     mdhn:wikiDataEntity wd:Q636232 ;
@@ -566,6 +609,17 @@ mdhn:Glazed_Tile a mdhn:ArchitecturalConceptOrElement ;
     rdfs:label "Glazed Tile"@en , "کاشی لعابدار"@fa ;
     mdhn:wikiDataEntity wd:Q76827920 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q76827920" .
+
+mdhn:Religious_facilities a mdhn:ArchitecturalConceptOrElement ;
+    rdfs:label "Religious facilities"@en , "اماکن مذهبی"@fa ;
+    mdhn:wikiDataEntity wd:Q1370598 ;
+    skos:closeMatch mdhn:aat300120364, mdhn:sh97004247_Religious_facilities, mdhn:tgm008779_Religious_facilities, osm:Q6914;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1370598" .
+
+
+
+
+
 
 mdhn:Cypress a mdhn:NaturalElement ;
     rdfs:label "Cupressus"@en , "سرو"@fa ;
@@ -1524,16 +1578,31 @@ mdhn:Niche a mdhn:ArchitecturalConceptOrElement ;
     mdhn:wikiDataEntity wd:Q695992 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q695992" .
 
-mdhn:Mosque a mdhn:ArchitecturalConceptOrElement ;
-    rdfs:label "Mosque  "@en , "مسجد"@fa ;
-    mdhn:wikiDataEntity wd:Q32815 ;
-    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q32815" .
+
+mdhn:Mosques a mdhn:ArchitecturalConceptOrElement ;
+   rdfs:label "Mosques"@en, "مسجد"@fa;
+   mdhn:wikiDataEntity wd:Q32815 ;
+   skos:exactMatch mdhn:aat300007544 , mdhn:tgm006778_Mosques, mdhn:sh85087470_Mosques, biblissima:Q297036, osm:Q6104;
+   skos:relatedMatch mdhn:iconclass12I61;
+   mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q32815" .    
 
 mdhn:Periodical a mdhn:ArchitecturalConceptOrElement ;
     rdfs:label "periodical (type of mass media)"@en , "نشريات دوره‌ای"@fa ;
     mdhn:wikiDataEntity wd:Q1002697 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q1002697" .
 
+mdhn:Landscape  a mdhn:SubjectiveConcepts ;
+    rdfs:label "landscape "@en , "چشم‌انداز"@fa ;
+    skos:exactMatch mdhn:aat30000862, biblissima:Q294993, mdhn:sh85074392_Landscapes, mdhn:tgm005797_Landscapes_Representations;
+    mdhn:wikiDataEntity wd:Q107425 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q107425" .
+
+
+mdhn:Dervish a mdhn:SubjectiveConcepts ;
+    rdfs:label "Dervish"@en , "درويش"@fa ;
+    skos:exactMatch mdhn:aat300025778, mdhn:sh85037114_Dervishes, biblissima:Q297037, mdhn:tgm003010_Dervishes;
+    mdhn:wikiDataEntity wd:Q487865 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q487865" .
 
 mdhn:Rosette a mdhn:SubjectiveConcepts ;
     rdfs:label "rosette"@en , "شمسه"@fa ;
@@ -1684,6 +1753,21 @@ mdhn:Photography a mdhn:SubjectiveConcepts ;
     rdfs:label "Photography"@en , "عکاسی"@fa ;
     mdhn:wikiDataEntity wd:Q11633 ;
     mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q11633" .
+
+mdhn:Sketch a mdhn:SubjectiveConcepts ;
+    rdfs:label "Sketch "@en , "طراحی سريع با قلم"@fa ;
+    mdhn:wikiDataEntity wd:Q5078274 ;
+    skos:exactMatch mdhn:aat300015617,  biblissima:Q295300, mdhn:tgm009678_Sketches;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q5078274" .
+
+
+
+
+
+mdhn:Early_Photography_of_Iran a mdhn:SubjectiveConcepts ;
+    rdfs:label "early photography of iran"@en , "عکاسی متقدم ايرانی"@fa ;
+    skos:broader mdhn:Photography;
+    mdhn:icWikiDataURL "" .    
           
 mdhn:Aerial_photography a mdhn:SubjectiveConcepts ;
     rdfs:label "Aerial photography"@en , "عکاسی هوايی"@fa ;
@@ -1778,7 +1862,11 @@ mdhn:Atarod a mdhn:MedievalCosmography  ;
 
              
 
-
+mdhn:Squeeze  a mdhn:SubjectiveConcepts ;
+    rdfs:label "Squeeze"@en , "قالبگيری فشاری"@fa ;
+    mdhn:wikiDataEntity wd:Q321821 ;
+    skos:exactMatch mdhn:aat300451052 ;
+    mdhn:icWikiDataURL "https://www.wikidata.org/wiki/Q321821" .
 
 mdhn:beggar a mdhn:SubjectiveConcepts ;
     rdfs:label "beggar"@en , "سوءمدار"@fa ;

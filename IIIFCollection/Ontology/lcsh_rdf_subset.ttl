@@ -7,8 +7,9 @@
 @prefix wd: <http://www.wikidata.org/entity/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-mdhn:sh85006507 a mdhn:LCSHSubject ;
+mdhn:sh85006507_Archaeology a mdhn:LCSHSubject ;
     rdfs:label "Archaeology" ;
+    skos:exactMatch mdhn:aat300054328 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85006507" .
 
 mdhn:sh85006611_Architecture a mdhn:LCSHSubject ;
@@ -18,10 +19,6 @@ mdhn:sh85006611_Architecture a mdhn:LCSHSubject ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85006611" ;
     skos:closeMatch wd:Q12271 ;
     skos:closeMatch mdhn:aat300056445 .
-
-mdhn:sh85006587 a mdhn:LCSHSubject ;
-    rdfs:label "Architectural drawing" ;
-    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85006587" .
 
 mdhn:sh85007341_Weapons a mdhn:LCSHSubject ;
     rdfs:label "Weapons" ;
@@ -52,9 +49,15 @@ mdhn:sh85059483_Headgear a mdhn:LCSHSubject ;
     skos:exactMatch mdhn:aat300209285 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85059483" .
 
-mdhn:sh85122135 a mdhn:LCSHSubject ;
+mdhn:sh85122135_Shrines a mdhn:LCSHSubject ;
     rdfs:label "Shrines" ;
+    skos:exactMatch mdhn:aat300007558;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85122135" .
+
+mdhn:sh85020515_Cartography a mdhn:LCSHSubject ;
+    rdfs:label "Cartography" ;
+    skos:exactMatch wd:Q42515, mdhn:aat300053163285 ;
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85020515" .
 
 mdhn:sh85033266_Islamic_clothing_and_dress a mdhn:LCSHSubject ;
     rdfs:label "Islamic clothing and dress" ;
@@ -102,11 +105,6 @@ mdhn:sh85005757_Antiquities a mdhn:LCSHSubject ;
     rdfs:label "Antiquities" ;
     skos:exactMatch mdhn:aat300311592 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85005757" .
-
-mdhn:sh85006507_Archaeology a mdhn:LCSHSubject ;
-    rdfs:label "Archaeology" ;
-    skos:exactMatch mdhn:aat300054328 ;
-    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85006507" .
 
 mdhn:sh85035397_Daggers a mdhn:LCSHSubject ;
     rdfs:label "Daggers" ;
@@ -189,12 +187,6 @@ mdhn:sh85133951_Tents a mdhn:LCSHSubject ;
     skos:altLabel "خيمه"@fa ;
     skos:exactMatch mdhn:aat300005694 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85133951" .
-
-mdhn:sh85066566_Inscriptions a mdhn:LCSHSubject ;
-    rdfs:label "Inscriptions" ;
-    skos:exactMatch mdhn:aat300028702 ;
-    skos:closeMatch wd:Q181260 ;
-    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85066566" .
 
 mdhn:sh85120542_Sewing a mdhn:LCSHSubject ;
     rdfs:label "Sewing" ;
@@ -326,6 +318,16 @@ mdhn:sh85091972_Nimbus a mdhn:LCSHSubject ;
     rdfs:label "Nimbus (Art)" ;
     skos:exactMatch mdhn:aat300375684 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85091972" .
+
+mdhn:sh85037114_Dervishes a mdhn:LCSHSubject ;
+    rdfs:label "Dervishes" ;
+    skos:exactMatch mdhn:aat300025778 ;
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85037114" .
+
+mdhn:sh85006530_Arches a mdhn:LCSHSubject ;
+    rdfs:label "Arches" ;
+    skos:exactMatch mdhn:aat30000099, wd:Q12277 ;
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85006530" .        
 
 mdhn:sh85087470_Mosques a mdhn:LCSHSubject ;
     rdfs:label "Mosques" ;
@@ -1056,14 +1058,14 @@ mdhn:sh2008104277_Imams_Shiites___Biography a mdhn:LCSHSubject ;
 
 mdhn:sh85101240_Portrait_photography a mdhn:LCSHSubject ;
     rdfs:label "Portrait photography" ;
-    skos:broadMatch mdhn:sh85101206_Photography ;
+    skos:broader mdhn:sh85101206_Photography ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85101240" ;
     skos:exactMatch wd:Q182956 ;
     skos:exactMatch mdhn:aat300451604 .
 
 mdhn:sh85101264_Aerial_photography a mdhn:LCSHSubject ;
     rdfs:label "Aerial photography" ;
-    skos:broadMatch mdhn:sh85101206_Photography ;
+    skos:broader mdhn:sh85101206_Photography ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85101264" .
 
 # See https://id.loc.gov/authorities/subjects/sh85101206.html
@@ -1099,7 +1101,7 @@ mdhn:sh85099890_Periodicals a mdhn:LCSHSubject ;
 
 mdhn:sh85127267_Stairs a mdhn:LCSHSubject ;
     rdfs:label "Stairs" ;
-    skos:broadMatch mdhn:sh85006626_Architecture_Details ;
+    skos:broader mdhn:sh85006626_Architecture_Details ;
     skos:exactMatch mdhn:aat300003228 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85127267" .
 
@@ -1113,7 +1115,7 @@ mdhn:sh85006626_Architecture_Details a mdhn:LCSHSubject ;
 mdhn:sh85082807_Medals a mdhn:LCSHSubject ;
     rdfs:label "Medals" ;
     skos:exactMatch mdhn:aat300046025 ;
-    skos:broadMatch mdhn:sh85113526_Awards, mdhn:sh85036303_Decorations_of_honor ;
+    skos:broader mdhn:sh85113526_Awards, mdhn:sh85036303_Decorations_of_honor ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85082807" .
 
 mdhn:sh85113526_Awards a mdhn:LCSHSubject ;
@@ -1128,7 +1130,7 @@ mdhn:sh85036303_Decorations_of_honor a mdhn:LCSHSubject ;
 
 mdhn:sh85067925_Iranian_periodicals a mdhn:LCSHSubject ;
     rdfs:label "Iranian periodicals" ;
-    skos:broadMatch mdhn:sh85099890_Periodicals ;
+    skos:broader mdhn:sh85099890_Periodicals ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85067925" .
 
 mdhn:sh2008104302_Iran__Biography a mdhn:LCSHSubject ;
@@ -3944,7 +3946,7 @@ mdhn:sh85033169_Cosmology a mdhn:LCSHSubject ;
 
 mdhn:sh85033167_Cosmography a mdhn:LCSHSubject ;
     rdfs:label "Cosmography" ;
-    skos:broadMatch mdhn:sh85033169_Cosmology ;
+    skos:broader mdhn:sh85033169_Cosmology ;
     skos:exactMatch mdhn:aat300054287 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85033167" .
 
@@ -4379,6 +4381,13 @@ mdhn:sh85066453_Ink a mdhn:LCSHSubject ;
 mdhn:sh85066467_Ink_stones a mdhn:LCSHSubject ;
     rdfs:label "Ink-stones" ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85066467" .
+
+mdhn:sh85066566_Inscriptions a mdhn:LCSHSubject ;
+    rdfs:label "Inscriptions" ;
+    skos:exactMatch mdhn:aat300028702 ;
+    skos:exactMatch fihrist:subject_sh85066566 ;
+    skos:closeMatch wd:Q181260 ;
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85066566" .
 
 mdhn:sh85066598_Islamic_inscriptions a mdhn:LCSHSubject ;
     rdfs:label "Islamic inscriptions" ;
@@ -5630,6 +5639,7 @@ mdhn:sh85100080_Persian_literature__Foreign_countries a mdhn:LCSHSubject ;
 
 mdhn:sh85100085_Persian_poetry__747_1500 a mdhn:LCSHSubject ;
     rdfs:label "Persian poetry--747-1500" ;
+    skos:broderMatch mdhn:aat300026451 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85100085" .
 
 mdhn:sh85100086_Persian_poetry__20th_century a mdhn:LCSHSubject ;
@@ -9412,8 +9422,6 @@ mdhn:sh85066453_Ink skos:exactMatch fihrist:subject_sh85066453 .
 
 mdhn:sh85066467_Ink_stones skos:exactMatch fihrist:subject_sh85066467 .
 
-mdhn:sh85066566 skos:exactMatch fihrist:subject_sh85066566 .
-
 mdhn:sh85066598_Islamic_inscriptions skos:exactMatch fihrist:subject_sh85066598 .
 
 mdhn:sh85067761_Invoices skos:exactMatch fihrist:subject_sh85067761 .
@@ -10930,6 +10938,16 @@ mdhn:sh85013727_Bible_Versions a mdhn:LCSHSubject ;
     skos:exactMatch fihrist:subject_sh85013727 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85013727" .
 
+mdhn:sh97004247_Religious_facilities a mdhn:LCSHSubject ;
+    rdfs:label "Religious facilities" ;
+    skos:closeMatch mdhn:aat300120364;
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh97004247" .    
+
+mdhn:sh85074392_Landscapes a mdhn:LCSHSubject ;
+    rdfs:label "Landscapes" ;
+    skos:closeMatch mdhn:aat30000862;
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85074392" .      
+
 mdhn:sh85018977_Islamic_calligraphy a mdhn:LCSHSubject ;
     rdfs:label "Islamic calligraphy" ;
     skos:exactMatch fihrist:subject_sh85018977 ;
@@ -11451,32 +11469,43 @@ mdhn:sh85112702_religious_poems a mdhn:LCSHSubject ;
 mdhn:sh85027797_coins a mdhn:LCSHSubject ;
     rdfs:label "Coins" ;
     skos:closeMatch wd:Q41207 ;
-    skos:closeMatch mdhn:aat300037222;
+    skos:closeMatch mdhn:aat300037222 ;
     rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85027797" .
 
 mdhn:sh85007710_Islamic_art a mdhn:LCSHSubject ;
     rdfs:label "Islamic art" ;
     skos:closeMatch wd:Q189594 ;
-    skos:closeMatch mdhn:aat300380013;
-    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85007710" .    
+    skos:closeMatch mdhn:aat300380013 ;
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85007710" .
 
+mdhn:sh85034811_Cuneiform_writing a mdhn:LCSHSubject ;
+    rdfs:label "Cuneiform writing" ;
+    skos:closeMatch wd:Q401 ;
+    skos:closeMatch mdhn:aat300028711 ;
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85034811" .
+
+mdhn:sh85006404_Aramaic_language a mdhn:LCSHSubject ;
+    rdfs:label "Aramaic language" ;
+    skos:closeMatch wd:Q28602 ;
+    skos:closeMatch mdhn:aat300387857 ;
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85006404" .
 
 mdhn:sh85006587_architectural_drawing a mdhn:LCSHSubject ;
     rdfs:label "architectural drawing" ;
     skos:closeMatch wd:Q184784 ;
     skos:closeMatch mdhn:aat300034787 ;
-    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85006587" .    
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85006587" .
 
-mdhn:sh85046105_Excavations_Archaeology  a mdhn:LCSHSubject ;
+mdhn:sh85046105_Excavations_Archaeology a mdhn:LCSHSubject ;
     rdfs:label "Excavations (Archaeology) " ;
     skos:closeMatch wd:Q959782 ;
     skos:closeMatch mdhn:aat300053702 ;
-    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85046105" .    
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh85046105" .
 
 mdhn:sh2004014522_Muezzins a mdhn:LCSHSubject ;
     rdfs:label "Muezzins" ;
     skos:closeMatch wd:Q239718 ;
-    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh2004014522" .    
+    rdfs:seeAlso "https://id.loc.gov/authorities/subjects/sh2004014522" .
 
 mdhn:sh85112690_religious_literature a mdhn:LCSHSubject ;
     rdfs:label "religious literature" ;

@@ -1,11 +1,11 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix iconclass: <https://iconclass.org/> .
 @prefix mdhn: <http://example.com/mdhn/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
-@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix iconclass: <https://iconclass.org/> .
 @prefix wd: <http://www.wikidata.org/entity/> .
-@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 #################################################################
 # Joseph / Yusuf cycle – Iconclass 71D hierarchy
@@ -30,7 +30,7 @@ mdhn:iconclass11 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 11: Christian religion."@en ;
     mdhn:iconclassNotation "11" ;
     skos:exactMatch iconclass:11 ;
-    mdhn:hasIconclassBroader mdhn:iconclass1 ;
+    skos:broader mdhn:iconclass1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 11 – Christian religion
@@ -43,7 +43,7 @@ mdhn:iconclass11 a mdhn:IconclassTerm ;
     still take 11G as the visual class."""@en ;
     mdhn:iconclassNotation "11" ;
     skos:exactMatch iconclass:11 ;
-    mdhn:hasIconclassBroader mdhn:iconclass1 ;
+    skos:broader mdhn:iconclass1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 11G – Angels (requested term)
@@ -56,7 +56,7 @@ mdhn:iconclass11G a mdhn:IconclassTerm ;
     (birth of the Prophet, Revelation scenes, etc.)."""@en ;
     mdhn:iconclassNotation "11G" ;
     skos:exactMatch iconclass:11G ;
-    mdhn:hasIconclassBroader mdhn:iconclass11 ;
+    skos:broader mdhn:iconclass11 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Direct children of 11G
@@ -66,7 +66,7 @@ mdhn:iconclass11G1 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 11G1: the nine choirs of angels, hierarchy of angels."@en ;
     mdhn:iconclassNotation "11G1" ;
     skos:exactMatch iconclass:11G1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass11G ;
+    skos:broader mdhn:iconclass11G ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass11G2 a mdhn:IconclassTerm ;
@@ -74,7 +74,7 @@ mdhn:iconclass11G2 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 11G2: activities of angels (in heaven)."@en ;
     mdhn:iconclassNotation "11G2" ;
     skos:exactMatch iconclass:11G2 ;
-    mdhn:hasIconclassBroader mdhn:iconclass11G ;
+    skos:broader mdhn:iconclass11G ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass11G3 a mdhn:IconclassTerm ;
@@ -82,7 +82,7 @@ mdhn:iconclass11G3 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 11G3: angels fighting."@en ;
     mdhn:iconclassNotation "11G3" ;
     skos:exactMatch iconclass:11G3 ;
-    mdhn:hasIconclassBroader mdhn:iconclass11G ;
+    skos:broader mdhn:iconclass11G ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass11G4 a mdhn:IconclassTerm ;
@@ -93,7 +93,7 @@ mdhn:iconclass11G4 a mdhn:IconclassTerm ;
     angels handing the infant, or angels addressing a prophet."""@en ;
     mdhn:iconclassNotation "11G4" ;
     skos:exactMatch iconclass:11G4 ;
-    mdhn:hasIconclassBroader mdhn:iconclass11G ;
+    skos:broader mdhn:iconclass11G ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 12 – Non-Christian religions
@@ -103,7 +103,7 @@ mdhn:iconclass12 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 12: non-Christian religions (including institutions, customs and antiquities)."@en ;
     mdhn:iconclassNotation "12" ;
     skos:exactMatch iconclass:12 ;
-    mdhn:hasIconclassBroader mdhn:iconclass1 ;
+    skos:broader mdhn:iconclass1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 12I – Islam
@@ -115,7 +115,7 @@ mdhn:iconclass12I a mdhn:IconclassTerm ;
     The historical correlate 'Mohammedanism' is retained only as the Iconclass label."""@en ;
     mdhn:iconclassNotation "12I" ;
     skos:exactMatch iconclass:12I ;
-    mdhn:hasIconclassBroader mdhn:iconclass12 ;
+    skos:broader mdhn:iconclass12 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 12I6 – Places and objects of worship ~ Islam
@@ -125,7 +125,7 @@ mdhn:iconclass12I6 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 12I6: places and objects of worship ~ Islam, Mohammedanism."@en ;
     mdhn:iconclassNotation "12I6" ;
     skos:exactMatch iconclass:12I6 ;
-    mdhn:hasIconclassBroader mdhn:iconclass12I ;
+    skos:broader mdhn:iconclass12I ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 12I61 – Temple, shrine ~ Islam (requested term)
@@ -139,7 +139,7 @@ mdhn:iconclass12I61 a mdhn:IconclassTerm ;
     Pair with 48C1623 when a dome is the visual focus."""@en ;
     mdhn:iconclassNotation "12I61" ;
     skos:exactMatch iconclass:12I61 ;
-    mdhn:hasIconclassBroader mdhn:iconclass12I6 ;
+    skos:broader mdhn:iconclass12I6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 12I6
@@ -148,14 +148,14 @@ mdhn:iconclass12I63 a mdhn:IconclassTerm ;
     rdfs:label "statues, paintings, etc. as objects of worship (Islam, Mohammedanism)"@en, "تندیس، نقاشی و مانند آن به‌مثابه اشیاء عبادت (اسلام)"@fa ;
     mdhn:iconclassNotation "12I63" ;
     skos:exactMatch iconclass:12I63 ;
-    mdhn:hasIconclassBroader mdhn:iconclass12I6 ;
+    skos:broader mdhn:iconclass12I6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass12I64 a mdhn:IconclassTerm ;
     rdfs:label "other holy places ~ Islam, Mohammedanism"@en, "دیگر مکان‌های مقدس ~ اسلام"@fa ;
     mdhn:iconclassNotation "12I64" ;
     skos:exactMatch iconclass:12I64 ;
-    mdhn:hasIconclassBroader mdhn:iconclass12I6 ;
+    skos:broader mdhn:iconclass12I6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 2 – Nature    
@@ -174,7 +174,7 @@ mdhn:iconclass25 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 25: earth, world as celestial body."@en ;
     mdhn:iconclassNotation "25" ;
     skos:exactMatch iconclass:25 ;
-    mdhn:hasIconclassBroader mdhn:iconclass2 ;
+    skos:broader mdhn:iconclass2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 25F – Animals
@@ -184,7 +184,7 @@ mdhn:iconclass25F a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 25F: animals."@en ;
     mdhn:iconclassNotation "25F" ;
     skos:exactMatch iconclass:25F ;
-    mdhn:hasIconclassBroader mdhn:iconclass25 ;
+    skos:broader mdhn:iconclass25 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 25FF – Fabulous animals
@@ -196,28 +196,28 @@ mdhn:iconclass25FF a mdhn:IconclassTerm ;
     Doubled F marks the fabulous counterpart of 25F."""@en ;
     mdhn:iconclassNotation "25FF" ;
     skos:exactMatch iconclass:25FF ;
-    mdhn:hasIconclassBroader mdhn:iconclass25F ;
+    skos:broader mdhn:iconclass25F ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF1 a mdhn:IconclassTerm ;
     rdfs:label "groups of fabulous animals"@en, "گروه‌های جانوران افسانه‌ای"@fa ;
     mdhn:iconclassNotation "25FF1" ;
     skos:exactMatch iconclass:25FF1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF2 a mdhn:IconclassTerm ;
     rdfs:label "fabulous animals ~ mammals"@en, "جانوران افسانه‌ای ~ پستانداران"@fa ;
     mdhn:iconclassNotation "25FF2" ;
     skos:exactMatch iconclass:25FF2 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF3 a mdhn:IconclassTerm ;
     rdfs:label "fabulous animals ~ birds"@en, "جانوران افسانه‌ای ~ پرندگان"@fa ;
     mdhn:iconclassNotation "25FF3" ;
     skos:exactMatch iconclass:25FF3 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF4 a mdhn:IconclassTerm ;
@@ -225,42 +225,42 @@ mdhn:iconclass25FF4 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 25FF4. Parent of 25FF411 and 25FF422."@en ;
     mdhn:iconclassNotation "25FF4" ;
     skos:exactMatch iconclass:25FF4 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF5 a mdhn:IconclassTerm ;
     rdfs:label "fabulous animals ~ amphibians"@en, "جانوران افسانه‌ای ~ دوزیستان"@fa ;
     mdhn:iconclassNotation "25FF5" ;
     skos:exactMatch iconclass:25FF5 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF6 a mdhn:IconclassTerm ;
     rdfs:label "fabulous animals ~ fishes"@en, "جانوران افسانه‌ای ~ ماهیان"@fa ;
     mdhn:iconclassNotation "25FF6" ;
     skos:exactMatch iconclass:25FF6 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF7 a mdhn:IconclassTerm ;
     rdfs:label "fabulous animals ~ lower animals"@en, "جانوران افسانه‌ای ~ جانوران پست‌تر"@fa ;
     mdhn:iconclassNotation "25FF7" ;
     skos:exactMatch iconclass:25FF7 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF8 a mdhn:IconclassTerm ;
     rdfs:label "extinct animals - FF - fabulous animals"@en, "جانوران منقرض‌شده ~ افسانه‌ای"@fa ;
     mdhn:iconclassNotation "25FF8" ;
     skos:exactMatch iconclass:25FF8 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF9 a mdhn:IconclassTerm ;
     rdfs:label "still other fabulous animals which cannot be classified under 25 FF 2 - 25 FF 7"@en, "سایر جانوران افسانه‌ای که در 25FF2–25FF7 نمی‌گنجند"@fa ;
     mdhn:iconclassNotation "25FF9" ;
     skos:exactMatch iconclass:25FF9 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 25FF4 – Fabulous animals ~ reptiles
@@ -270,7 +270,7 @@ mdhn:iconclass25FF4 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 25FF4: fabulous animals ~ reptiles."@en ;
     mdhn:iconclassNotation "25FF4" ;
     skos:exactMatch iconclass:25FF4 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF ;
+    skos:broader mdhn:iconclass25FF ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 25FF41 – Fabulous animals ~ lizards
@@ -280,7 +280,7 @@ mdhn:iconclass25FF41 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 25FF41: fabulous animals ~ lizards."@en ;
     mdhn:iconclassNotation "25FF41" ;
     skos:exactMatch iconclass:25FF41 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF4 ;
+    skos:broader mdhn:iconclass25FF4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 25FF411 – Dragon (requested term)
@@ -292,7 +292,7 @@ mdhn:iconclass25FF411 a mdhn:IconclassTerm ;
     For the large fabulous serpent (sometimes winged), also use 25FF422."""@en ;
     mdhn:iconclassNotation "25FF411" ;
     skos:exactMatch iconclass:25FF411 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF41 ;
+    skos:broader mdhn:iconclass25FF41 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Sibling under 25FF41
@@ -302,7 +302,7 @@ mdhn:iconclass25FF412 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 25FF412: salamander (fabulous animal); salamander as spirit of fire."@en ;
     mdhn:iconclassNotation "25FF412" ;
     skos:exactMatch iconclass:25FF412 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF41 ;
+    skos:broader mdhn:iconclass25FF41 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 25FF42 – Fabulous animals ~ snakes
@@ -314,7 +314,7 @@ mdhn:iconclass25FF42 a mdhn:IconclassTerm ;
     amphisbaena, horned snake, cerastes)."""@en ;
     mdhn:iconclassNotation "25FF42" ;
     skos:exactMatch iconclass:25FF42 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF4 ;
+    skos:broader mdhn:iconclass25FF4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 25FF422 – Dragon as large fabulous serpent (requested term)
@@ -328,7 +328,7 @@ mdhn:iconclass25FF422 a mdhn:IconclassTerm ;
     Contrast with 25FF411 (lizard-like dragon)."""@en ;
     mdhn:iconclassNotation "25FF422" ;
     skos:exactMatch iconclass:25FF422 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF42 ;
+    skos:broader mdhn:iconclass25FF42 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 25FF42
@@ -337,28 +337,28 @@ mdhn:iconclass25FF421 a mdhn:IconclassTerm ;
     rdfs:label "aspic"@en, "افعی / اسپیک"@fa ;
     mdhn:iconclassNotation "25FF421" ;
     skos:exactMatch iconclass:25FF421 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF42 ;
+    skos:broader mdhn:iconclass25FF42 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF423 a mdhn:IconclassTerm ;
     rdfs:label "hydrus (watersnake)"@en, "هیدروس (مار آبی)"@fa ;
     mdhn:iconclassNotation "25FF423" ;
     skos:exactMatch iconclass:25FF423 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF42 ;
+    skos:broader mdhn:iconclass25FF42 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF424 a mdhn:IconclassTerm ;
     rdfs:label "amphisbaena (snake with head at both ends)"@en, "آمفیسبنا (مار دو‌سر)"@fa ;
     mdhn:iconclassNotation "25FF424" ;
     skos:exactMatch iconclass:25FF424 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF42 ;
+    skos:broader mdhn:iconclass25FF42 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass25FF425 a mdhn:IconclassTerm ;
     rdfs:label "horned snake"@en, "مار شاخدار"@fa ;
     mdhn:iconclassNotation "25FF425" ;
     skos:exactMatch iconclass:25FF425 ;
-    mdhn:hasIconclassBroader mdhn:iconclass25FF42 ;
+    skos:broader mdhn:iconclass25FF42 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 3 – Human Being, Man in General
@@ -377,7 +377,7 @@ mdhn:iconclass31 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 31: man in a general biological sense."@en ;
     mdhn:iconclassNotation "31" ;
     skos:exactMatch iconclass:31 ;
-    mdhn:hasIconclassBroader mdhn:iconclass3 ;
+    skos:broader mdhn:iconclass3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 31D – Human life and its ages
@@ -387,7 +387,7 @@ mdhn:iconclass31D a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 31D: human life and its ages (young, adult, old, etc.)."@en ;
     mdhn:iconclassNotation "31D" ;
     skos:exactMatch iconclass:31D ;
-    mdhn:hasIconclassBroader mdhn:iconclass31 ;
+    skos:broader mdhn:iconclass31 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 31D6 – Rejuvenation
@@ -397,7 +397,7 @@ mdhn:iconclass31D6 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 31D6: rejuvenation."@en ;
     mdhn:iconclassNotation "31D6" ;
     skos:exactMatch iconclass:31D6 ;
-    mdhn:hasIconclassBroader mdhn:iconclass31D ;
+    skos:broader mdhn:iconclass31D ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 31D61 – Fountain of youth (requested term)
@@ -410,7 +410,7 @@ mdhn:iconclass31D61 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "31D61" ;
     skos:exactMatch iconclass:31D61 ;
     skos:closeMatch wd:Q157158 ; # Fountain of Youth
-    mdhn:hasIconclassBroader mdhn:iconclass31D6 ;
+    skos:broader mdhn:iconclass31D6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Sibling under 31D6
@@ -419,7 +419,7 @@ mdhn:iconclass31D62 a mdhn:IconclassTerm ;
     rdfs:label "rejuvenation by means of fire, or by boiling"@en, "جوان‌سازی با آتش یا جوشاندن"@fa ;
     mdhn:iconclassNotation "31D62" ;
     skos:exactMatch iconclass:31D62 ;
-    mdhn:hasIconclassBroader mdhn:iconclass31D6 ;
+    skos:broader mdhn:iconclass31D6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 4 – Society, Civilization, Culture (top of the 48C161 chain)
@@ -437,8 +437,99 @@ mdhn:iconclass41 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41: material aspects of daily life."@en ;
     mdhn:iconclassNotation "41" ;
     skos:exactMatch iconclass:41 ;
-    mdhn:hasIconclassBroader mdhn:iconclass4 ;
+    skos:broader mdhn:iconclass4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
+
+### 41A3 – Parts (of house or building)
+
+mdhn:iconclass41A3 a mdhn:IconclassTerm ;
+    rdfs:label "parts (of house or building)"@en ,
+               "اجزای (خانه یا بنا)"@fa ;
+    
+    rdfs:comment "Official Iconclass notation 41A3: parts (of house or building)."@en ;
+    
+    mdhn:iconclassNotation "41A3" ;
+    skos:exactMatch <https://iconclass.org/41A3> ;
+    
+    mdhn:hasIconclassBroader mdhn:iconclass41A ;
+    mdhn:isInExtendedScope "false"^^xsd:boolean .
+
+
+### 41A32 – Door
+
+mdhn:iconclass41A32 a mdhn:IconclassTerm ;
+    rdfs:label "door"@en ,
+               "در"@fa ;
+    
+    rdfs:comment "Official Iconclass notation 41A32: door."@en ;
+    
+    mdhn:iconclassNotation "41A32" ;
+    skos:exactMatch <https://iconclass.org/41A32> ;
+    
+    mdhn:hasIconclassBroader mdhn:iconclass41A3 ;
+    mdhn:isInExtendedScope "false"^^xsd:boolean .
+
+
+### 41A324 – Metalwork of a door
+
+mdhn:iconclass41A324 a mdhn:IconclassTerm ;
+    rdfs:label "metalwork of a door"@en ,
+               "فلزکاری در"@fa ;
+    
+    rdfs:comment "Official Iconclass notation 41A324: metalwork of a door."@en ;
+    
+    mdhn:iconclassNotation "41A324" ;
+    skos:exactMatch <https://iconclass.org/41A324> ;
+    
+    mdhn:hasIconclassBroader mdhn:iconclass41A32 ;
+    mdhn:isInExtendedScope "false"^^xsd:boolean .
+
+
+### 41A3241 – Door-knocker, doorbell (requested term)
+
+mdhn:iconclass41A3241 a mdhn:IconclassTerm ;
+    rdfs:label "door-knocker, doorbell"@en ,
+               "کوبه‌در، زنگ در"@fa ;
+    
+    rdfs:comment """Official Iconclass notation 41A3241: door-knocker, doorbell.
+    Use for a knocker or bell attached to a door.
+    Prefer the sibling 41A3242 for a door-handle or doorknob."""@en ;
+    
+    mdhn:iconclassNotation "41A3241" ;
+    skos:exactMatch <https://iconclass.org/41A3241> ;
+    skos:closeMatch <http://www.wikidata.org/entity/Q1243511> ;  # door knocker
+    
+    mdhn:hasIconclassBroader mdhn:iconclass41A324 ;
+    mdhn:isInExtendedScope "false"^^xsd:boolean .
+
+
+### Related variants
+
+mdhn:iconclass41AA3241 a mdhn:IconclassTerm ;
+    rdfs:label "door-knocker, doorbell - AA - feigned door, sham-door"@en ,
+               "کوبه‌در / زنگ در — در ساختگی / نمای کاذب"@fa ;
+    
+    rdfs:comment "Official Iconclass notation 41AA3241: doubled-letter variant for a knocker or doorbell on a feigned/sham door."@en ;
+    
+    mdhn:iconclassNotation "41AA3241" ;
+    skos:exactMatch wd:Q12180, mdhn:aat300080114 ;
+    
+    mdhn:hasIconclassBroader mdhn:iconclass41A32 ;
+    mdhn:isInExtendedScope "false"^^xsd:boolean .
+
+mdhn:iconclass41A3242 a mdhn:IconclassTerm ;
+    rdfs:label "door-handle, doorknob"@en ,
+               "دستگیره در، دستگیره"@fa ;
+    
+    rdfs:comment "Official Iconclass notation 41A3242: door-handle, doorknob. Sibling of 41A3241."@en ;
+    
+    mdhn:iconclassNotation "41A3242" ;
+    skos:exactMatch <https://iconclass.org/41A3242> ;
+    
+    mdhn:hasIconclassBroader mdhn:iconclass41A324 ;
+    mdhn:isInExtendedScope "false"^^xsd:boolean .
+
+
 
 ### 41B – Heating and lighting
 
@@ -447,7 +538,7 @@ mdhn:iconclass41B a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41B: heating and lighting."@en ;
     mdhn:iconclassNotation "41B" ;
     skos:exactMatch iconclass:41B ;
-    mdhn:hasIconclassBroader mdhn:iconclass41 ;
+    skos:broader mdhn:iconclass41 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41B3 – Lighting; lamps
@@ -457,7 +548,7 @@ mdhn:iconclass41B3 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41B3: lighting; lamps."@en ;
     mdhn:iconclassNotation "41B3" ;
     skos:exactMatch iconclass:41B3 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41B ;
+    skos:broader mdhn:iconclass41B ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41B32 – Torch (requested term)
@@ -470,7 +561,7 @@ mdhn:iconclass41B32 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "41B32" ;
     skos:exactMatch iconclass:41B32 ;
     skos:closeMatch wd:Q202634 ; # torch
-    mdhn:hasIconclassBroader mdhn:iconclass41B3 ;
+    skos:broader mdhn:iconclass41B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Child of 41B32
@@ -481,7 +572,7 @@ mdhn:iconclass41BB32 a mdhn:IconclassTerm ;
     doubled-letter variant of 41B32 (torch held upside down)."""@en ;
     mdhn:iconclassNotation "41BB32" ;
     skos:exactMatch <https://iconclass.org/41BB32> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41B3 ;
+    skos:broader mdhn:iconclass41B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 41B3
@@ -490,42 +581,42 @@ mdhn:iconclass41B31 a mdhn:IconclassTerm ;
     rdfs:label "candle"@en, "شمع"@fa ;
     mdhn:iconclassNotation "41B31" ;
     skos:exactMatch <https://iconclass.org/41B31> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41B3 ;
+    skos:broader mdhn:iconclass41B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41B33 a mdhn:IconclassTerm ;
     rdfs:label "lantern"@en, "فانوس"@fa ;
     mdhn:iconclassNotation "41B33" ;
     skos:exactMatch <https://iconclass.org/41B33> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41B3 ;
+    skos:broader mdhn:iconclass41B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41B34 a mdhn:IconclassTerm ;
     rdfs:label "oil-lamp"@en, "چراغ روغنی"@fa ;
     mdhn:iconclassNotation "41B34" ;
     skos:exactMatch <https://iconclass.org/41B34> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41B3 ;
+    skos:broader mdhn:iconclass41B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41B35 a mdhn:IconclassTerm ;
     rdfs:label "paraffin lamp"@en, "چراغ نفتی"@fa ;
     mdhn:iconclassNotation "41B35" ;
     skos:exactMatch <https://iconclass.org/41B35> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41B3 ;
+    skos:broader mdhn:iconclass41B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41B36 a mdhn:IconclassTerm ;
     rdfs:label "gas-lamp"@en, "چراغ گاز"@fa ;
     mdhn:iconclassNotation "41B36" ;
     skos:exactMatch <https://iconclass.org/41B36> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41B3 ;
+    skos:broader mdhn:iconclass41B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41B37 a mdhn:IconclassTerm ;
     rdfs:label "electric lamp"@en, "چراغ برقی"@fa ;
     mdhn:iconclassNotation "41B37" ;
     skos:exactMatch <https://iconclass.org/41B37> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41B3 ;
+    skos:broader mdhn:iconclass41B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 45K – Siege, position war
@@ -535,7 +626,7 @@ mdhn:iconclass45K a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 45K: siege, position war."@en ;
     mdhn:iconclassNotation "45K" ;
     skos:exactMatch iconclass:45K ;
-    mdhn:hasIconclassBroader mdhn:iconclass45 ;
+    skos:broader mdhn:iconclass45 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 45K1 – Fortifications, military engineering
@@ -545,7 +636,7 @@ mdhn:iconclass45K1 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 45K1: fortifications, military engineering."@en ;
     mdhn:iconclassNotation "45K1" ;
     skos:exactMatch iconclass:45K1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass45K ;
+    skos:broader mdhn:iconclass45K ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 45K13 – Fortress (requested term)
@@ -558,7 +649,7 @@ mdhn:iconclass45K13 a mdhn:IconclassTerm ;
     a dome on a citadel are the pictorial focus."""@en ;
     mdhn:iconclassNotation "45K13" ;
     skos:exactMatch iconclass:45K13 ;
-    mdhn:hasIconclassBroader mdhn:iconclass45K1 ;
+    skos:broader mdhn:iconclass45K1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41 – Material aspects of daily life
@@ -567,7 +658,7 @@ mdhn:iconclass41 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41: material aspects of daily life."@en ;
     mdhn:iconclassNotation "41" ;
     skos:exactMatch iconclass:41 ;
-    mdhn:hasIconclassBroader mdhn:iconclass4 ;
+    skos:broader mdhn:iconclass4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 47 – Crafts and industries
@@ -577,7 +668,7 @@ mdhn:iconclass47 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 47: crafts and industries."@en ;
     mdhn:iconclassNotation "47" ;
     skos:exactMatch iconclass:47 ;
-    mdhn:hasIconclassBroader mdhn:iconclass4 ;
+    skos:broader mdhn:iconclass4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 47G – Building activities
@@ -587,7 +678,7 @@ mdhn:iconclass47G a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 47G: building activities."@en ;
     mdhn:iconclassNotation "47G" ;
     skos:exactMatch iconclass:47G ;
-    mdhn:hasIconclassBroader mdhn:iconclass47 ;
+    skos:broader mdhn:iconclass47 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 47G5 – Building materials
@@ -597,7 +688,7 @@ mdhn:iconclass47G5 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 47G5: building materials."@en ;
     mdhn:iconclassNotation "47G5" ;
     skos:exactMatch iconclass:47G5 ;
-    mdhn:hasIconclassBroader mdhn:iconclass47G ;
+    skos:broader mdhn:iconclass47G ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 47G53 – Clay and sand, etc. ~ building material
@@ -607,7 +698,7 @@ mdhn:iconclass47G53 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 47G53: clay and sand, etc. ~ building material."@en ;
     mdhn:iconclassNotation "47G53" ;
     skos:exactMatch iconclass:47G53 ;
-    mdhn:hasIconclassBroader mdhn:iconclass47G5 ;
+    skos:broader mdhn:iconclass47G5 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 47G532 – Tiles, bricks (requested term)
@@ -620,7 +711,7 @@ mdhn:iconclass47G532 a mdhn:IconclassTerm ;
     (walls, paved courts, kiln scenes, architectural fabric)."""@en ;
     mdhn:iconclassNotation "47G532" ;
     skos:exactMatch iconclass:47G532 ;
-    mdhn:hasIconclassBroader mdhn:iconclass47G53 ;
+    skos:broader mdhn:iconclass47G53 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 47G53
@@ -629,21 +720,21 @@ mdhn:iconclass47G531 a mdhn:IconclassTerm ;
     rdfs:label "mud ~ building material"@en, "گل / خشت خام ~ مصالح ساختمانی"@fa ;
     mdhn:iconclassNotation "47G531" ;
     skos:exactMatch iconclass:47G531 ;
-    mdhn:hasIconclassBroader mdhn:iconclass47G53 ;
+    skos:broader mdhn:iconclass47G53 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass47G533 a mdhn:IconclassTerm ;
     rdfs:label "concrete ~ building material"@en, "بتن ~ مصالح ساختمانی"@fa ;
     mdhn:iconclassNotation "47G533" ;
     skos:exactMatch iconclass:47G533 ;
-    mdhn:hasIconclassBroader mdhn:iconclass47G53 ;
+    skos:broader mdhn:iconclass47G53 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass47G534 a mdhn:IconclassTerm ;
     rdfs:label "glass ~ building material"@en, "شیشه ~ مصالح ساختمانی"@fa ;
     mdhn:iconclassNotation "47G534" ;
     skos:exactMatch iconclass:47G534 ;
-    mdhn:hasIconclassBroader mdhn:iconclass47G53 ;
+    skos:broader mdhn:iconclass47G53 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48C162 – Arch, archivolt ~ architecture
@@ -653,7 +744,7 @@ mdhn:iconclass48C162 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48C162: arch, archivolt ~ architecture."@en ;
     mdhn:iconclassNotation "48C162" ;
     skos:exactMatch iconclass:48C162 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C16 ;
+    skos:broader mdhn:iconclass48C16 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48C1623 – Dome (requested term)
@@ -665,7 +756,7 @@ mdhn:iconclass48C1623 a mdhn:IconclassTerm ;
     in manuscript painting and architectural views."""@en ;
     mdhn:iconclassNotation "48C1623" ;
     skos:exactMatch iconclass:48C1623 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C162 ;
+    skos:broader mdhn:iconclass48C162 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 48C162
@@ -674,21 +765,21 @@ mdhn:iconclass48C1621 a mdhn:IconclassTerm ;
     rdfs:label "arcade ~ architecture"@en, "رواق طاقی / آرکید ~ معماری"@fa ;
     mdhn:iconclassNotation "48C1621" ;
     skos:exactMatch iconclass:48C1621 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C162 ;
+    skos:broader mdhn:iconclass48C162 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48C1622 a mdhn:IconclassTerm ;
     rdfs:label "vault ~ architecture"@en, "طاق‌بندی / سقف ضربی ~ معماری"@fa ;
     mdhn:iconclassNotation "48C1622" ;
     skos:exactMatch iconclass:48C1622 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C162 ;
+    skos:broader mdhn:iconclass48C162 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48C1624 a mdhn:IconclassTerm ;
     rdfs:label "concha ~ architecture"@en, "صدف‌طاق / کنکا ~ معماری"@fa ;
     mdhn:iconclassNotation "48C1624" ;
     skos:exactMatch iconclass:48C1624 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C162 ;
+    skos:broader mdhn:iconclass48C162 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48A – Art and the public; styles and ornaments
@@ -698,7 +789,7 @@ mdhn:iconclass48A a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48A: art and the public; styles and ornaments."@en ;
     mdhn:iconclassNotation "48A" ;
     skos:exactMatch iconclass:48A ;
-    mdhn:hasIconclassBroader mdhn:iconclass48 ;
+    skos:broader mdhn:iconclass48 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48A9 – Stylistic and formal differentiation of art
@@ -708,7 +799,7 @@ mdhn:iconclass48A9 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48A9: stylistic and formal differentiation of art."@en ;
     mdhn:iconclassNotation "48A9" ;
     skos:exactMatch iconclass:48A9 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48A ;
+    skos:broader mdhn:iconclass48A ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48A98 – Ornaments ~ art (requested term)
@@ -721,7 +812,7 @@ mdhn:iconclass48A98 a mdhn:IconclassTerm ;
     is on a building, and with 47G532 when the medium is tile/brick."""@en ;
     mdhn:iconclassNotation "48A98" ;
     skos:exactMatch iconclass:48A98 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48A9 ;
+    skos:broader mdhn:iconclass48A9 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Direct children of 48A98
@@ -731,14 +822,14 @@ mdhn:iconclass48A981 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48A981. Use for girih and geometric tilework."@en ;
     mdhn:iconclassNotation "48A981" ;
     skos:exactMatch iconclass:48A981 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48A98 ;
+    skos:broader mdhn:iconclass48A98 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48A982 a mdhn:IconclassTerm ;
     rdfs:label "anthropomorphic ornament"@en, "آرایه انسان‌ریخت"@fa ;
     mdhn:iconclassNotation "48A982" ;
     skos:exactMatch iconclass:48A982 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48A98 ;
+    skos:broader mdhn:iconclass48A98 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48A983 a mdhn:IconclassTerm ;
@@ -746,35 +837,35 @@ mdhn:iconclass48A983 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48A983. Use for islīmī / arabesque."@en ;
     mdhn:iconclassNotation "48A983" ;
     skos:exactMatch iconclass:48A983 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48A98 ;
+    skos:broader mdhn:iconclass48A98 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48A984 a mdhn:IconclassTerm ;
     rdfs:label "ornament derived from animal forms"@en, "آرایه برگرفته از اشکال جانوری"@fa ;
     mdhn:iconclassNotation "48A984" ;
     skos:exactMatch iconclass:48A984 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48A98 ;
+    skos:broader mdhn:iconclass48A98 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48A985 a mdhn:IconclassTerm ;
     rdfs:label "ornament derived from objects"@en, "آرایه برگرفته از اشیاء"@fa ;
     mdhn:iconclassNotation "48A985" ;
     skos:exactMatch iconclass:48A985 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48A98 ;
+    skos:broader mdhn:iconclass48A98 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48A986 a mdhn:IconclassTerm ;
     rdfs:label "fantasy ornament"@en, "آرایه خیالی"@fa ;
     mdhn:iconclassNotation "48A986" ;
     skos:exactMatch iconclass:48A986 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48A98 ;
+    skos:broader mdhn:iconclass48A98 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48A987 a mdhn:IconclassTerm ;
     rdfs:label "frequently used ornamental compositions"@en, "ترکیب‌های آرایه‌ای پرکاربرد"@fa ;
     mdhn:iconclassNotation "48A987" ;
     skos:exactMatch iconclass:48A987 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48A98 ;
+    skos:broader mdhn:iconclass48A98 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 49 – Education, science and learning
@@ -784,7 +875,7 @@ mdhn:iconclass49 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 49: education, science and learning."@en ;
     mdhn:iconclassNotation "49" ;
     skos:exactMatch <https://iconclass.org/49> ;
-    mdhn:hasIconclassBroader mdhn:iconclass4 ;
+    skos:broader mdhn:iconclass4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 49E – Science and technology
@@ -794,7 +885,7 @@ mdhn:iconclass49E a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 49E: science and technology."@en ;
     mdhn:iconclassNotation "49E" ;
     skos:exactMatch <https://iconclass.org/49E> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49 ;
+    skos:broader mdhn:iconclass49 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 49E1 – Astronomy (and cosmography) (requested term)
@@ -807,7 +898,7 @@ mdhn:iconclass49E1 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "49E1" ;
     skos:exactMatch <https://iconclass.org/49E1> ;
     skos:closeMatch <http://www.wikidata.org/entity/Q333> ; # astronomy
-    mdhn:hasIconclassBroader mdhn:iconclass49E ;
+    skos:broader mdhn:iconclass49E ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Direct children of 49E1
@@ -816,7 +907,7 @@ mdhn:iconclass49E10 a mdhn:IconclassTerm ;
     rdfs:label "'Astronomia', 'Cosmografia'; 'Cosmografia' (Ripa)"@en, "تمثیل نجوم و کیهان‌نگاری (ریپا)"@fa ;
     mdhn:iconclassNotation "49E10" ;
     skos:exactMatch <https://iconclass.org/49E10> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E1 ;
+    skos:broader mdhn:iconclass49E1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49E11 a mdhn:IconclassTerm ;
@@ -825,21 +916,21 @@ mdhn:iconclass49E11 a mdhn:IconclassTerm ;
     Use for astrolabe, armillary sphere, quadrant, etc."""@en ;
     mdhn:iconclassNotation "49E11" ;
     skos:exactMatch <https://iconclass.org/49E11> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E1 ;
+    skos:broader mdhn:iconclass49E1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49E12 a mdhn:IconclassTerm ;
     rdfs:label "star-chart, star map"@en, "نقشه ستارگان، جدول نجومی"@fa ;
     mdhn:iconclassNotation "49E12" ;
     skos:exactMatch <https://iconclass.org/49E12> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E1 ;
+    skos:broader mdhn:iconclass49E1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49E13 a mdhn:IconclassTerm ;
     rdfs:label "cosmological theories"@en, "نظریه‌های کیهان‌شناختی"@fa ;
     mdhn:iconclassNotation "49E13" ;
     skos:exactMatch <https://iconclass.org/49E13> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E1 ;
+    skos:broader mdhn:iconclass49E1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 49E
@@ -848,42 +939,42 @@ mdhn:iconclass49E2 a mdhn:IconclassTerm ;
     rdfs:label "physics and mechanics"@en, "فیزیک و مکانیک"@fa ;
     mdhn:iconclassNotation "49E2" ;
     skos:exactMatch <https://iconclass.org/49E2> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E ;
+    skos:broader mdhn:iconclass49E ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49E3 a mdhn:IconclassTerm ;
     rdfs:label "chemistry"@en, "شیمی"@fa ;
     mdhn:iconclassNotation "49E3" ;
     skos:exactMatch <https://iconclass.org/49E3> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E ;
+    skos:broader mdhn:iconclass49E ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49E5 a mdhn:IconclassTerm ;
     rdfs:label "geology"@en, "زمین‌شناسی"@fa ;
     mdhn:iconclassNotation "49E5" ;
     skos:exactMatch <https://iconclass.org/49E5> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E ;
+    skos:broader mdhn:iconclass49E ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49E6 a mdhn:IconclassTerm ;
     rdfs:label "meteorology"@en, "هواشناسی"@fa ;
     mdhn:iconclassNotation "49E6" ;
     skos:exactMatch <https://iconclass.org/49E6> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E ;
+    skos:broader mdhn:iconclass49E ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49E7 a mdhn:IconclassTerm ;
     rdfs:label "technology"@en, "فناوری"@fa ;
     mdhn:iconclassNotation "49E7" ;
     skos:exactMatch <https://iconclass.org/49E7> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E ;
+    skos:broader mdhn:iconclass49E ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49E8 a mdhn:IconclassTerm ;
     rdfs:label "laboratory"@en, "آزمایشگاه"@fa ;
     mdhn:iconclassNotation "49E8" ;
     skos:exactMatch <https://iconclass.org/49E8> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49E ;
+    skos:broader mdhn:iconclass49E ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 22 – Natural phenomena
@@ -893,7 +984,7 @@ mdhn:iconclass22 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 22: natural phenomena."@en ;
     mdhn:iconclassNotation "22" ;
     skos:exactMatch iconclass:22 ;
-    mdhn:hasIconclassBroader mdhn:iconclass2 ;
+    skos:broader mdhn:iconclass2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 22C – Light
@@ -903,7 +994,7 @@ mdhn:iconclass22C a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 22C: light."@en ;
     mdhn:iconclassNotation "22C" ;
     skos:exactMatch iconclass:22C ;
-    mdhn:hasIconclassBroader mdhn:iconclass22 ;
+    skos:broader mdhn:iconclass22 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 22C3 – Supernatural light
@@ -913,7 +1004,7 @@ mdhn:iconclass22C3 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 22C3: supernatural light."@en ;
     mdhn:iconclassNotation "22C3" ;
     skos:exactMatch iconclass:22C3 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C ;
+    skos:broader mdhn:iconclass22C ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 22C31 – Radiance emanating from persons or things
@@ -923,7 +1014,7 @@ mdhn:iconclass22C31 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 22C31: radiance emanating from persons or things."@en ;
     mdhn:iconclassNotation "22C31" ;
     skos:exactMatch iconclass:22C31 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C3 ;
+    skos:broader mdhn:iconclass22C3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 22C311 – Nimbus, halo (requested term)
@@ -936,7 +1027,7 @@ mdhn:iconclass22C311 a mdhn:IconclassTerm ;
     for the flaming nimbus of prophets in Islamic/Persian painting."""@en ;
     mdhn:iconclassNotation "22C311" ;
     skos:exactMatch iconclass:22C311 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C31 ;
+    skos:broader mdhn:iconclass22C31 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Narrower terms of 22C311
@@ -945,42 +1036,42 @@ mdhn:iconclass22C3111 a mdhn:IconclassTerm ;
     rdfs:label "cross-nimbus"@en, "هاله صلیبی"@fa ;
     mdhn:iconclassNotation "22C3111" ;
     skos:exactMatch iconclass:22C3111 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C311 ;
+    skos:broader mdhn:iconclass22C311 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass22C3112 a mdhn:IconclassTerm ;
     rdfs:label "square or rhombic nimbus"@en, "هاله مربع یا لوزی"@fa ;
     mdhn:iconclassNotation "22C3112" ;
     skos:exactMatch iconclass:22C3112 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C311 ;
+    skos:broader mdhn:iconclass22C311 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass22C3113 a mdhn:IconclassTerm ;
     rdfs:label "star-shaped nimbus"@en, "هاله ستاره‌ای"@fa ;
     mdhn:iconclassNotation "22C3113" ;
     skos:exactMatch iconclass:22C3113 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C311 ;
+    skos:broader mdhn:iconclass22C311 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass22C3114 a mdhn:IconclassTerm ;
     rdfs:label "rays as nimbus"@en, "پرتوها به‌مثابه هاله"@fa ;
     mdhn:iconclassNotation "22C3114" ;
     skos:exactMatch iconclass:22C3114 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C311 ;
+    skos:broader mdhn:iconclass22C311 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass22C3115 a mdhn:IconclassTerm ;
     rdfs:label "(golden) thread as nimbus"@en, "رشته (زرین) به‌مثابه هاله"@fa ;
     mdhn:iconclassNotation "22C3115" ;
     skos:exactMatch iconclass:22C3115 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C311 ;
+    skos:broader mdhn:iconclass22C311 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass22C3116 a mdhn:IconclassTerm ;
     rdfs:label "other types of nimbus, halo"@en, "انواع دیگر هاله"@fa ;
     mdhn:iconclassNotation "22C3116" ;
     skos:exactMatch iconclass:22C3116 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C311 ;
+    skos:broader mdhn:iconclass22C311 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Sibling under 22C31 (often needed with 22C311)
@@ -991,7 +1082,7 @@ mdhn:iconclass22C312 a mdhn:IconclassTerm ;
     Whole-body almond-shaped radiance; contrast with head-nimbus 22C311."""@en ;
     mdhn:iconclassNotation "22C312" ;
     skos:exactMatch iconclass:22C312 ;
-    mdhn:hasIconclassBroader mdhn:iconclass22C31 ;
+    skos:broader mdhn:iconclass22C31 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41A – Housing
@@ -1001,7 +1092,7 @@ mdhn:iconclass41A a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41A: housing."@en ;
     mdhn:iconclassNotation "41A" ;
     skos:exactMatch <https://iconclass.org/41A> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41 ;
+    skos:broader mdhn:iconclass41 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41A1 – Civic architecture; edifices; dwellings
@@ -1011,7 +1102,7 @@ mdhn:iconclass41A1 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41A1: civic architecture; edifices; dwellings."@en ;
     mdhn:iconclassNotation "41A1" ;
     skos:exactMatch <https://iconclass.org/41A1> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41A ;
+    skos:broader mdhn:iconclass41A ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41A19 – Other dwelling types
@@ -1021,7 +1112,7 @@ mdhn:iconclass41A19 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41A19: other dwelling types."@en ;
     mdhn:iconclassNotation "41A19" ;
     skos:exactMatch <https://iconclass.org/41A19> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41A1 ;
+    skos:broader mdhn:iconclass41A1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41A191 – Tent (requested term)
@@ -1035,7 +1126,7 @@ mdhn:iconclass41A191 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "41A191" ;
     skos:exactMatch <https://iconclass.org/41A191>, mdhn:aat300005694 ;
     skos:closeMatch <http://www.wikidata.org/entity/Q170569> ; # tent
-    mdhn:hasIconclassBroader mdhn:iconclass41A19 ;
+    skos:broader mdhn:iconclass41A19 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 41A19
@@ -1044,14 +1135,14 @@ mdhn:iconclass41A192 a mdhn:IconclassTerm ;
     rdfs:label "caravan (trailer)"@en, "کاروان (تریلر)"@fa ;
     mdhn:iconclassNotation "41A192" ;
     skos:exactMatch <https://iconclass.org/41A192> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41A19 ;
+    skos:broader mdhn:iconclass41A19 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41A193 a mdhn:IconclassTerm ;
     rdfs:label "houseboat"@en, "قایق مسکونی"@fa ;
     mdhn:iconclassNotation "41A193" ;
     skos:exactMatch <https://iconclass.org/41A193> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41A19 .
+    skos:broader mdhn:iconclass41A19 .
 
 ### 41D – Fashion, clothing
 
@@ -1060,7 +1151,7 @@ mdhn:iconclass41D a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D: fashion, clothing."@en ;
     mdhn:iconclassNotation "41D" ;
     skos:exactMatch iconclass:41D ;
-    mdhn:hasIconclassBroader mdhn:iconclass41 ;
+    skos:broader mdhn:iconclass41 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41D2 – Clothes, costume
@@ -1070,7 +1161,7 @@ mdhn:iconclass41D2 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D2: clothes, costume."@en ;
     mdhn:iconclassNotation "41D2" ;
     skos:exactMatch iconclass:41D2 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D ;
+    skos:broader mdhn:iconclass41D ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41D22 – Head-gear and clothing for the upper part of the body
@@ -1080,7 +1171,7 @@ mdhn:iconclass41D22 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D22: head-gear and clothing for the upper part of the body."@en ;
     mdhn:iconclassNotation "41D22" ;
     skos:exactMatch <https://iconclass.org/41D22> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41D221 – Head-gear (requested term)
@@ -1093,7 +1184,7 @@ mdhn:iconclass41D221 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "41D221" ;
     skos:exactMatch <https://iconclass.org/41D221>, mdhn:aat300046127 ;
     skos:closeMatch <http://www.wikidata.org/entity/Q80151> ; # headgear
-    mdhn:hasIconclassBroader mdhn:iconclass41D22 ;
+    skos:broader mdhn:iconclass41D22 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Children of 41D221
@@ -1102,14 +1193,14 @@ mdhn:iconclass41D2211 a mdhn:IconclassTerm ;
     rdfs:label "veil"@en, "حجاب، نقاب"@fa ;
     mdhn:iconclassNotation "41D2211" ;
     skos:exactMatch <https://iconclass.org/41D2211> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D221 ;
+    skos:broader mdhn:iconclass41D221 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D2212 a mdhn:IconclassTerm ;
     rdfs:label "Phrygian bonnet"@en, "کلاه فریگیایی"@fa ;
     mdhn:iconclassNotation "41D2212" ;
     skos:exactMatch <https://iconclass.org/41D2212> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D221 ;
+    skos:broader mdhn:iconclass41D221 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 41D22
@@ -1118,28 +1209,28 @@ mdhn:iconclass41D222 a mdhn:IconclassTerm ;
     rdfs:label "neck-gear ~ clothing"@en, "پوشش گردن"@fa ;
     mdhn:iconclassNotation "41D222" ;
     skos:exactMatch <https://iconclass.org/41D222> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D22 ;
+    skos:broader mdhn:iconclass41D22 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D223 a mdhn:IconclassTerm ;
     rdfs:label "clothing for the upper part of the body"@en, "لباس نیم‌تنه بالا"@fa ;
     mdhn:iconclassNotation "41D223" ;
     skos:exactMatch <https://iconclass.org/41D223> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D22 ;
+    skos:broader mdhn:iconclass41D22 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D224 a mdhn:IconclassTerm ;
     rdfs:label "sleeves"@en, "آستین"@fa ;
     mdhn:iconclassNotation "41D224" ;
     skos:exactMatch <https://iconclass.org/41D224> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D22 ;
+    skos:broader mdhn:iconclass41D22 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D225 a mdhn:IconclassTerm ;
     rdfs:label "gloves, mittens, etc."@en, "دستکش و مانند آن"@fa ;
     mdhn:iconclassNotation "41D225" ;
     skos:exactMatch <https://iconclass.org/41D225> ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D22 ;
+    skos:broader mdhn:iconclass41D22 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D21 a mdhn:IconclassTerm ;
@@ -1147,7 +1238,7 @@ mdhn:iconclass41D21 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D21: clothes covering the entire body."@en ;
     mdhn:iconclassNotation "41D21" ;
     skos:exactMatch iconclass:41D21 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D22 a mdhn:IconclassTerm ;
@@ -1155,7 +1246,7 @@ mdhn:iconclass41D22 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D22: head-gear and clothing for the upper part of the body."@en ;
     mdhn:iconclassNotation "41D22" ;
     skos:exactMatch iconclass:41D22 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D23 a mdhn:IconclassTerm ;
@@ -1163,7 +1254,7 @@ mdhn:iconclass41D23 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D23: clothing for the lower part of the body."@en ;
     mdhn:iconclassNotation "41D23" ;
     skos:exactMatch iconclass:41D23 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D24 a mdhn:IconclassTerm ;
@@ -1171,7 +1262,7 @@ mdhn:iconclass41D24 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D24: clothes for special purposes."@en ;
     mdhn:iconclassNotation "41D24" ;
     skos:exactMatch iconclass:41D24 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D25 a mdhn:IconclassTerm ;
@@ -1179,7 +1270,7 @@ mdhn:iconclass41D25 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D25: underclothes and nightwear."@en ;
     mdhn:iconclassNotation "41D25" ;
     skos:exactMatch iconclass:41D25 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D26 a mdhn:IconclassTerm ;
@@ -1187,7 +1278,7 @@ mdhn:iconclass41D26 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D26: accessories (~ clothing)."@en ;
     mdhn:iconclassNotation "41D26" ;
     skos:exactMatch iconclass:41D26 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D27 a mdhn:IconclassTerm ;
@@ -1196,7 +1287,7 @@ mdhn:iconclass41D27 a mdhn:IconclassTerm ;
     drapery, draped garment, 'Gewandgebung'."""@en ;
     mdhn:iconclassNotation "41D27" ;
     skos:exactMatch iconclass:41D27 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D28 a mdhn:IconclassTerm ;
@@ -1204,7 +1295,7 @@ mdhn:iconclass41D28 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D28: disguise."@en ;
     mdhn:iconclassNotation "41D28" ;
     skos:exactMatch iconclass:41D28 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D29 a mdhn:IconclassTerm ;
@@ -1212,7 +1303,7 @@ mdhn:iconclass41D29 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D29: clothed in rags."@en ;
     mdhn:iconclassNotation "41D29" ;
     skos:exactMatch iconclass:41D29 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D2 ;
+    skos:broader mdhn:iconclass41D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41D266 – Ornaments, jewels
@@ -1222,7 +1313,7 @@ mdhn:iconclass41D266 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D266: ornaments, jewels."@en ;
     mdhn:iconclassNotation "41D266" ;
     skos:exactMatch iconclass:41D266 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D26 ;
+    skos:broader mdhn:iconclass41D26 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41D2663 – Ear-rings (requested term)
@@ -1232,7 +1323,7 @@ mdhn:iconclass41D2663 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D2663: ear-rings."@en ;
     mdhn:iconclassNotation "41D2663" ;
     skos:exactMatch iconclass:41D2663 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D266 ;
+    skos:broader mdhn:iconclass41D266 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 41D266 (optional, for a complete jewels block)
@@ -1241,42 +1332,42 @@ mdhn:iconclass41D2661 a mdhn:IconclassTerm ;
     rdfs:label "necklace"@en, "گردنبند"@fa ;
     mdhn:iconclassNotation "41D2661" ;
     skos:exactMatch iconclass:41D2661 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D266 ;
+    skos:broader mdhn:iconclass41D266 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D2662 a mdhn:IconclassTerm ;
     rdfs:label "bracelet, wristlet"@en, "دستبند"@fa ;
     mdhn:iconclassNotation "41D2662" ;
     skos:exactMatch iconclass:41D2662 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D266 ;
+    skos:broader mdhn:iconclass41D266 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D2664 a mdhn:IconclassTerm ;
     rdfs:label "ring"@en, "انگشتر"@fa ;
     mdhn:iconclassNotation "41D2664" ;
     skos:exactMatch iconclass:41D2664 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D266 ;
+    skos:broader mdhn:iconclass41D266 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D2665 a mdhn:IconclassTerm ;
     rdfs:label "brooch, agraffe, clasp"@en, "سنجاق سینه، قلاب، گیره"@fa ;
     mdhn:iconclassNotation "41D2665" ;
     skos:exactMatch iconclass:41D2665 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D266 ;
+    skos:broader mdhn:iconclass41D266 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D2666 a mdhn:IconclassTerm ;
     rdfs:label "diadem, tiara"@en, "دیادم، تاج‌پایه"@fa ;
     mdhn:iconclassNotation "41D2666" ;
     skos:exactMatch iconclass:41D2666 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D266 ;
+    skos:broader mdhn:iconclass41D266 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D2668 a mdhn:IconclassTerm ;
     rdfs:label "jewel-box"@en, "جعبه جواهر"@fa ;
     mdhn:iconclassNotation "41D2668" ;
     skos:exactMatch iconclass:41D2668 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D266 ;
+    skos:broader mdhn:iconclass41D266 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41D4 – Care and laundering of clothes; home sewing
@@ -1286,7 +1377,7 @@ mdhn:iconclass41D4 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D4: care and laundering of clothes; home sewing."@en ;
     mdhn:iconclassNotation "41D4" ;
     skos:exactMatch mdhn:iconclass41D4 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D ;
+    skos:broader mdhn:iconclass41D ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41D44 – Home sewing; repair of clothes
@@ -1296,7 +1387,7 @@ mdhn:iconclass41D44 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D44: home sewing; repair of clothes."@en ;
     mdhn:iconclassNotation "41D44" ;
     skos:exactMatch mdhn:iconclass41D44 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D4 ;
+    skos:broader mdhn:iconclass41D4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 41D441 – Sewing (requested term)
@@ -1309,7 +1400,7 @@ mdhn:iconclass41D441 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "41D441" ;
     skos:exactMatch mdhn:iconclass41D441, mdhn:aat300053658 ;
     skos:closeMatch wd:Q198405 ; # sewing
-    mdhn:hasIconclassBroader mdhn:iconclass41D44 ;
+    skos:broader mdhn:iconclass41D44 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 41D44
@@ -1318,7 +1409,7 @@ mdhn:iconclass41D442 a mdhn:IconclassTerm ;
     rdfs:label "mending, repairing ~ clothes"@en, "وصله‌زدن و تعمیر لباس"@fa ;
     mdhn:iconclassNotation "41D442" ;
     skos:exactMatch mdhn:iconclass41D442 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D44 ;
+    skos:broader mdhn:iconclass41D44 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass41D443 a mdhn:IconclassTerm ;
@@ -1326,7 +1417,7 @@ mdhn:iconclass41D443 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 41D443. Use for embroidery, knitting, crocheting, etc."@en ;
     mdhn:iconclassNotation "41D443" ;
     skos:exactMatch mdhn:iconclass41D443 ;
-    mdhn:hasIconclassBroader mdhn:iconclass41D44 ;
+    skos:broader mdhn:iconclass41D44 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 45 – Warfare; military affairs
@@ -1336,7 +1427,7 @@ mdhn:iconclass45 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 45: warfare; military affairs."@en ;
     mdhn:iconclassNotation "45" ;
     skos:exactMatch iconclass:45 ;
-    mdhn:hasIconclassBroader mdhn:iconclass4 ;
+    skos:broader mdhn:iconclass4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 45C – (Military) equipment and supply
@@ -1346,7 +1437,7 @@ mdhn:iconclass45C a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 45C: (military) equipment and supply."@en ;
     mdhn:iconclassNotation "45C" ;
     skos:exactMatch iconclass:45C ;
-    mdhn:hasIconclassBroader mdhn:iconclass45 ;
+    skos:broader mdhn:iconclass45 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 45C1 – Weapons
@@ -1356,7 +1447,7 @@ mdhn:iconclass45C1 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 45C1: weapons."@en ;
     mdhn:iconclassNotation "45C1" ;
     skos:exactMatch iconclass:45C1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass45C ;
+    skos:broader mdhn:iconclass45C ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 45C16 – Bows, arrows, crossbows
@@ -1368,7 +1459,7 @@ mdhn:iconclass45C16 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "45C16" ;
     skos:exactMatch iconclass:45C16 ;
     skos:closeMatch wd:Q12796 ; # firearm
-    mdhn:hasIconclassBroader mdhn:iconclass45C1 ;
+    skos:broader mdhn:iconclass45C1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46 – Social and economic life, transport and communication
@@ -1378,7 +1469,7 @@ mdhn:iconclass46 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46: social and economic life, transport and communication."@en ;
     mdhn:iconclassNotation "46" ;
     skos:exactMatch iconclass:46 ;
-    mdhn:hasIconclassBroader mdhn:iconclass4 ;
+    skos:broader mdhn:iconclass4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46B – Trade, commerce and finance
@@ -1388,7 +1479,7 @@ mdhn:iconclass46B a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46B: trade, commerce and finance."@en ;
     mdhn:iconclassNotation "46B" ;
     skos:exactMatch <https://iconclass.org/46B> ;
-    mdhn:hasIconclassBroader mdhn:iconclass46 ;
+    skos:broader mdhn:iconclass46 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46B3 – Auxiliary means and methods in trade and finance
@@ -1398,7 +1489,7 @@ mdhn:iconclass46B3 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46B3: auxiliary means and methods in trade and finance."@en ;
     mdhn:iconclassNotation "46B3" ;
     skos:exactMatch <https://iconclass.org/46B3> ;
-    mdhn:hasIconclassBroader mdhn:iconclass46B ;
+    skos:broader mdhn:iconclass46B ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46B33 – Weighing
@@ -1408,7 +1499,7 @@ mdhn:iconclass46B33 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46B33: weighing."@en ;
     mdhn:iconclassNotation "46B33" ;
     skos:exactMatch <https://iconclass.org/46B33> ;
-    mdhn:hasIconclassBroader mdhn:iconclass46B3 ;
+    skos:broader mdhn:iconclass46B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46B331 – Weighing-instruments
@@ -1418,7 +1509,7 @@ mdhn:iconclass46B331 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46B331: weighing-instruments."@en ;
     mdhn:iconclassNotation "46B331" ;
     skos:exactMatch <https://iconclass.org/46B331> ;
-    mdhn:hasIconclassBroader mdhn:iconclass46B33 ;
+    skos:broader mdhn:iconclass46B33 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46B3311 – Scales (requested term)
@@ -1431,7 +1522,7 @@ mdhn:iconclass46B3311 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "46B3311" ;
     skos:exactMatch <https://iconclass.org/46B3311> ;
     skos:closeMatch <http://www.wikidata.org/entity/Q81672> ; # balance scale
-    mdhn:hasIconclassBroader mdhn:iconclass46B331 ;
+    skos:broader mdhn:iconclass46B331 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46C – Traffic and transport
@@ -1441,7 +1532,7 @@ mdhn:iconclass46C a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46C: traffic and transport."@en ;
     mdhn:iconclassNotation "46C" ;
     skos:exactMatch iconclass:46C ;
-    mdhn:hasIconclassBroader mdhn:iconclass46 ;
+    skos:broader mdhn:iconclass46 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46C1 – Traffic on land
@@ -1451,7 +1542,7 @@ mdhn:iconclass46C1 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46C1: traffic on land."@en ;
     mdhn:iconclassNotation "46C1" ;
     skos:exactMatch iconclass:46C1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C ;
+    skos:broader mdhn:iconclass46C ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46C13 – Animal mounts; pack-animals
@@ -1461,7 +1552,7 @@ mdhn:iconclass46C13 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46C13: animal mounts; pack-animals."@en ;
     mdhn:iconclassNotation "46C13" ;
     skos:exactMatch iconclass:46C13 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C1 ;
+    skos:broader mdhn:iconclass46C1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46C131 – Riding a horse, ass, or mule; rider, horseman
@@ -1471,7 +1562,7 @@ mdhn:iconclass46C131 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46C131: riding a horse, ass, or mule; rider, horseman."@en ;
     mdhn:iconclassNotation "46C131" ;
     skos:exactMatch iconclass:46C131 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C13 ;
+    skos:broader mdhn:iconclass46C13 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46C1316 – Saddling and bridling (requested term)
@@ -1483,7 +1574,7 @@ mdhn:iconclass46C1316 a mdhn:IconclassTerm ;
     in travel plates and camp scenes."""@en ;
     mdhn:iconclassNotation "46C1316" ;
     skos:exactMatch iconclass:46C1316 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C131 ;
+    skos:broader mdhn:iconclass46C131 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Child of 46C1316
@@ -1493,7 +1584,7 @@ mdhn:iconclass46C13161 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46C13161. Use when the objects, not the act, are depicted."@en ;
     mdhn:iconclassNotation "46C13161" ;
     skos:exactMatch iconclass:46C13161 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C1316 ;
+    skos:broader mdhn:iconclass46C1316 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 46C131
@@ -1502,56 +1593,56 @@ mdhn:iconclass46C1311 a mdhn:IconclassTerm ;
     rdfs:label "riding-school, manège"@en, "مدرسه سوارکاری، مانژ"@fa ;
     mdhn:iconclassNotation "46C1311" ;
     skos:exactMatch iconclass:46C1311 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C131 ;
+    skos:broader mdhn:iconclass46C131 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C1312 a mdhn:IconclassTerm ;
     rdfs:label "equestrian state-portrait"@en, "چهره‌نگاری رسمی سواره"@fa ;
     mdhn:iconclassNotation "46C1312" ;
     skos:exactMatch iconclass:46C1312 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C131 ;
+    skos:broader mdhn:iconclass46C131 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C1313 a mdhn:IconclassTerm ;
     rdfs:label "equestrian statue"@en, "مجسمه سواره"@fa ;
     mdhn:iconclassNotation "46C1313" ;
     skos:exactMatch iconclass:46C1313 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C131 ;
+    skos:broader mdhn:iconclass46C131 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C1314 a mdhn:IconclassTerm ;
     rdfs:label "horses and kindred animals"@en, "اسب و جانوران هم‌خانواده"@fa ;
     mdhn:iconclassNotation "46C1314" ;
     skos:exactMatch iconclass:46C1314 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C131 ;
+    skos:broader mdhn:iconclass46C131 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C1315 a mdhn:IconclassTerm ;
     rdfs:label "stud farm"@en, "اصطبل پرورش اسب"@fa ;
     mdhn:iconclassNotation "46C1315" ;
     skos:exactMatch iconclass:46C1315 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C131 ;
+    skos:broader mdhn:iconclass46C131 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C1317 a mdhn:IconclassTerm ;
     rdfs:label "grooming"@en, "آراستن و تیمار اسب"@fa ;
     mdhn:iconclassNotation "46C1317" ;
     skos:exactMatch iconclass:46C1317 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C131 ;
+    skos:broader mdhn:iconclass46C131 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C1318 a mdhn:IconclassTerm ;
     rdfs:label "horse in motion"@en, "اسب در حرکت"@fa ;
     mdhn:iconclassNotation "46C1318" ;
     skos:exactMatch iconclass:46C1318 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C131 ;
+    skos:broader mdhn:iconclass46C131 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C1319 a mdhn:IconclassTerm ;
     rdfs:label "accident with horse (or kindred animal)"@en, "سانحه با اسب (یا جانور هم‌خانواده)"@fa ;
     mdhn:iconclassNotation "46C1319" ;
     skos:exactMatch iconclass:46C1319 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C131 ;
+    skos:broader mdhn:iconclass46C131 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 ### 46C2 – Traffic on the water
 
@@ -1560,7 +1651,7 @@ mdhn:iconclass46C2 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46C2: traffic on the water."@en ;
     mdhn:iconclassNotation "46C2" ;
     skos:exactMatch iconclass:46C2 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C ;
+    skos:broader mdhn:iconclass46C ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 ### 46C21 – Ships (in general) (requested term)
 
@@ -1571,7 +1662,7 @@ mdhn:iconclass46C21 a mdhn:IconclassTerm ;
     Prefer 46C24 when it is clearly a sailing-ship."""@en ;
     mdhn:iconclassNotation "46C21" ;
     skos:exactMatch iconclass:46C21 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C2 ;
+    skos:broader mdhn:iconclass46C2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Direct children of 46C21
@@ -1580,49 +1671,49 @@ mdhn:iconclass46C211 a mdhn:IconclassTerm ;
     rdfs:label "shipyard, shipdock"@en, "کشتی‌سازی، حوضچه تعمیر کشتی"@fa ;
     mdhn:iconclassNotation "46C211" ;
     skos:exactMatch iconclass:46C211 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C21 ;
+    skos:broader mdhn:iconclass46C21 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C212 a mdhn:IconclassTerm ;
     rdfs:label "repairing, caulking, careening (~ ship)"@en, "تعمیر، درزبندی، کج‌خوابانی کشتی"@fa ;
     mdhn:iconclassNotation "46C212" ;
     skos:exactMatch iconclass:46C212 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C21 ;
+    skos:broader mdhn:iconclass46C21 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C213 a mdhn:IconclassTerm ;
     rdfs:label "ship-model"@en, "ماکت کشتی"@fa ;
     mdhn:iconclassNotation "46C213" ;
     skos:exactMatch iconclass:46C213 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C21 ;
+    skos:broader mdhn:iconclass46C21 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C214 a mdhn:IconclassTerm ;
     rdfs:label "ship's portrait"@en, "چهره‌نگاری کشتی"@fa ;
     mdhn:iconclassNotation "46C214" ;
     skos:exactMatch iconclass:46C214 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C21 ;
+    skos:broader mdhn:iconclass46C21 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C215 a mdhn:IconclassTerm ;
     rdfs:label "parts of ship's exterior"@en, "اجزای بیرونی کشتی"@fa ;
     mdhn:iconclassNotation "46C215" ;
     skos:exactMatch iconclass:46C215 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C21 ;
+    skos:broader mdhn:iconclass46C21 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C216 a mdhn:IconclassTerm ;
     rdfs:label "parts of ship's interior"@en, "اجزای درونی کشتی"@fa ;
     mdhn:iconclassNotation "46C216" ;
     skos:exactMatch iconclass:46C216 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C21 ;
+    skos:broader mdhn:iconclass46C21 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46C219 a mdhn:IconclassTerm ;
     rdfs:label "improvised and unusual traffic on the water"@en, "آمدوشد بداهه و نامعمول روی آب"@fa ;
     mdhn:iconclassNotation "46C219" ;
     skos:exactMatch iconclass:46C219 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C21 ;
+    skos:broader mdhn:iconclass46C21 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass46CC21 a mdhn:IconclassTerm ;
@@ -1631,7 +1722,7 @@ mdhn:iconclass46CC21 a mdhn:IconclassTerm ;
     doubled-letter variant of 46C21 (plural / more than one ship)."""@en ;
     mdhn:iconclassNotation "46CC21" ;
     skos:exactMatch iconclass:46CC21 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C2 ;
+    skos:broader mdhn:iconclass46C2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46C24 – Sailing-ship, sailing-boat
@@ -1641,7 +1732,7 @@ mdhn:iconclass46C24 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46C24: sailing-ship, sailing-boat."@en ;
     mdhn:iconclassNotation "46C24" ;
     skos:exactMatch iconclass:46C24 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C2 ;
+    skos:broader mdhn:iconclass46C2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46C241 – Sailing-ship's rigging
@@ -1651,7 +1742,7 @@ mdhn:iconclass46C241 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46C241: sailing-ship's rigging."@en ;
     mdhn:iconclassNotation "46C241" ;
     skos:exactMatch iconclass:46C241 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C24 ;
+    skos:broader mdhn:iconclass46C24 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46C2411 – Parts of sailing-ship's rigging
@@ -1661,7 +1752,7 @@ mdhn:iconclass46C2411 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 46C2411: parts of sailing-ship's rigging."@en ;
     mdhn:iconclassNotation "46C2411" ;
     skos:exactMatch iconclass:46C2411 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C241 ;
+    skos:broader mdhn:iconclass46C241 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 46C24111 – Sail (requested term)
@@ -1673,7 +1764,7 @@ mdhn:iconclass46C24111 a mdhn:IconclassTerm ;
     (travel plates, marine views in Safavid/Qajar books)."""@en ;
     mdhn:iconclassNotation "46C24111" ;
     skos:exactMatch iconclass:46C24111 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C2411 ;
+    skos:broader mdhn:iconclass46C2411 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Sibling under 46C2411
@@ -1682,7 +1773,7 @@ mdhn:iconclass46C24112 a mdhn:IconclassTerm ;
     rdfs:label "rope-ladder"@en, "نردبان طنابی"@fa ;
     mdhn:iconclassNotation "46C24112" ;
     skos:exactMatch iconclass:46C24112 ;
-    mdhn:hasIconclassBroader mdhn:iconclass46C2411 ;
+    skos:broader mdhn:iconclass46C2411 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48 – Art (high parent)
@@ -1692,7 +1783,7 @@ mdhn:iconclass48 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48: art."@en ;
     mdhn:iconclassNotation "48" ;
     skos:exactMatch iconclass:48 ;
-    mdhn:hasIconclassBroader mdhn:iconclass4 ;
+    skos:broader mdhn:iconclass4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48C6 – Photography, cinematography
@@ -1702,7 +1793,7 @@ mdhn:iconclass48C6 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48C6: photography, cinematography."@en ;
     mdhn:iconclassNotation "48C6" ;
     skos:exactMatch iconclass:48C6 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C ;
+    skos:broader mdhn:iconclass48C ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48C61 – Photography (requested term)
@@ -1715,7 +1806,7 @@ mdhn:iconclass48C61 a mdhn:IconclassTerm ;
     that stays AAT photographs (aat:300046300)."""@en ;
     mdhn:iconclassNotation "48C61" ;
     skos:exactMatch iconclass:48C61 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C6 ;
+    skos:broader mdhn:iconclass48C6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 48C6
@@ -1724,14 +1815,14 @@ mdhn:iconclass48C62 a mdhn:IconclassTerm ;
     rdfs:label "cinematography"@en, "سینما"@fa ;
     mdhn:iconclassNotation "48C62" ;
     skos:exactMatch iconclass:48C62 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C6 ;
+    skos:broader mdhn:iconclass48C6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48C63 a mdhn:IconclassTerm ;
     rdfs:label "first beginnings of photography and cinematography"@en, "آغازهای عکاسی و سینما"@fa ;
     mdhn:iconclassNotation "48C63" ;
     skos:exactMatch iconclass:48C63 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C6 ;
+    skos:broader mdhn:iconclass48C6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Direct children of 48C61
@@ -1740,28 +1831,28 @@ mdhn:iconclass48C610 a mdhn:IconclassTerm ;
     rdfs:label "symbolic representations, allegories and emblems ~ photography"@en, "نمادها و تمثیل‌های عکاسی"@fa ;
     mdhn:iconclassNotation "48C610" ;
     skos:exactMatch iconclass:48C610 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C61 ;
+    skos:broader mdhn:iconclass48C61 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48C611 a mdhn:IconclassTerm ;
     rdfs:label "photographer at work"@en, "عکاس در حال کار"@fa ;
     mdhn:iconclassNotation "48C611" ;
     skos:exactMatch iconclass:48C611 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C61 ;
+    skos:broader mdhn:iconclass48C61 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48C612 a mdhn:IconclassTerm ;
     rdfs:label "photographer in non-work situation"@en, "عکاس خارج از کار"@fa ;
     mdhn:iconclassNotation "48C612" ;
     skos:exactMatch iconclass:48C612 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C61 ;
+    skos:broader mdhn:iconclass48C61 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48C613 a mdhn:IconclassTerm ;
     rdfs:label "portrait, self-portrait of photographer"@en, "چهره‌نگاری عکاس"@fa ;
     mdhn:iconclassNotation "48C613" ;
     skos:exactMatch iconclass:48C613 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C61 ;
+    skos:broader mdhn:iconclass48C61 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48C614 a mdhn:IconclassTerm ;
@@ -1771,14 +1862,14 @@ mdhn:iconclass48C614 a mdhn:IconclassTerm ;
     Pair with AAT aat:300046300 when the canvas itself is a photograph."""@en ;
     mdhn:iconclassNotation "48C614" ;
     skos:exactMatch iconclass:48C614 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C61 ;
+    skos:broader mdhn:iconclass48C61 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass48C615 a mdhn:IconclassTerm ;
     rdfs:label "photographic apparatus"@en, "دستگاه عکاسی"@fa ;
     mdhn:iconclassNotation "48C615" ;
     skos:exactMatch iconclass:48C615 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C61 ;
+    skos:broader mdhn:iconclass48C61 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48C – The arts; artists
@@ -1788,7 +1879,7 @@ mdhn:iconclass48C a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48C: the arts; artists."@en ;
     mdhn:iconclassNotation "48C" ;
     skos:exactMatch iconclass:48C ;
-    mdhn:hasIconclassBroader mdhn:iconclass48 ;
+    skos:broader mdhn:iconclass48 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48C1 – Architecture
@@ -1798,7 +1889,7 @@ mdhn:iconclass48C1 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48C1: architecture."@en ;
     mdhn:iconclassNotation "48C1" ;
     skos:exactMatch iconclass:48C1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C ;
+    skos:broader mdhn:iconclass48C ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48C16 – Civic architecture
@@ -1808,7 +1899,7 @@ mdhn:iconclass48C16 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 48C16: civic architecture."@en ;
     mdhn:iconclassNotation "48C16" ;
     skos:exactMatch iconclass:48C16 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C1 ;
+    skos:broader mdhn:iconclass48C1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 48C161 – Town hall, guildhall (requested term)
@@ -1819,7 +1910,7 @@ mdhn:iconclass48C161 a mdhn:IconclassTerm ;
     town hall, guildhall (civic / municipal architecture)."""@en ;
     mdhn:iconclassNotation "48C161" ;
     skos:exactMatch iconclass:48C161 ;
-    mdhn:hasIconclassBroader mdhn:iconclass48C16 ;
+    skos:broader mdhn:iconclass48C16 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 49L – Writing and letters
@@ -1829,7 +1920,7 @@ mdhn:iconclass49L a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 49L: writing and letters."@en ;
     mdhn:iconclassNotation "49L" ;
     skos:exactMatch mdhn:iconclass49L ;
-    mdhn:hasIconclassBroader mdhn:iconclass49 ;
+    skos:broader mdhn:iconclass49 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 49L8 – Inscription (requested term)
@@ -1840,9 +1931,9 @@ mdhn:iconclass49L8 a mdhn:IconclassTerm ;
     Use for carved, painted or inlaid text on a building, object, or monument.
     Prefer 49L4 for calligraphy as an art, and 49L7 for ordinary handwriting or written text."""@en ;
     mdhn:iconclassNotation "49L8" ;
-    skos:exactMatch mdhn:iconclass49L8 ;
+    skos:exactMatch mdhn:aat300028702 ;
     skos:closeMatch wd:Q1640824 ; # inscription
-    mdhn:hasIconclassBroader mdhn:iconclass49L ;
+    skos:broader mdhn:iconclass49L ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### Siblings under 49L
@@ -1851,21 +1942,21 @@ mdhn:iconclass49L1 a mdhn:IconclassTerm ;
     rdfs:label "letters, alphabet, script"@en, "حروف، الفبا، خط"@fa ;
     mdhn:iconclassNotation "49L1" ;
     skos:exactMatch mdhn:iconclass49L1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass49L ;
+    skos:broader mdhn:iconclass49L ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49L2 a mdhn:IconclassTerm ;
     rdfs:label "pictorial and ideographic script"@en, "خط تصویری و اندیشه‌نگار"@fa ;
     mdhn:iconclassNotation "49L2" ;
     skos:exactMatch mdhn:iconclass49L2 ;
-    mdhn:hasIconclassBroader mdhn:iconclass49L ;
+    skos:broader mdhn:iconclass49L ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49L3 a mdhn:IconclassTerm ;
     rdfs:label "scripts for special purposes"@en, "خطوط برای مقاصد خاص"@fa ;
     mdhn:iconclassNotation "49L3" ;
     skos:exactMatch mdhn:iconclass49L3 ;
-    mdhn:hasIconclassBroader mdhn:iconclass49L ;
+    skos:broader mdhn:iconclass49L ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49L4 a mdhn:IconclassTerm ;
@@ -1873,21 +1964,21 @@ mdhn:iconclass49L4 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 49L4: calligraphy. Use for the art of beautiful writing."@en ;
     mdhn:iconclassNotation "49L4" ;
     skos:exactMatch mdhn:iconclass49L4 ;
-    mdhn:hasIconclassBroader mdhn:iconclass49L ;
+    skos:broader mdhn:iconclass49L ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49L5 a mdhn:IconclassTerm ;
     rdfs:label "writing tools"@en, "ابزار نوشتن"@fa ;
     mdhn:iconclassNotation "49L5" ;
     skos:exactMatch mdhn:iconclass49L5 ;
-    mdhn:hasIconclassBroader mdhn:iconclass49L ;
+    skos:broader mdhn:iconclass49L ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49L6 a mdhn:IconclassTerm ;
     rdfs:label "writing accessories"@en, "ملزومات نوشتن"@fa ;
     mdhn:iconclassNotation "49L6" ;
     skos:exactMatch mdhn:iconclass49L6 ;
-    mdhn:hasIconclassBroader mdhn:iconclass49L ;
+    skos:broader mdhn:iconclass49L ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49L7 a mdhn:IconclassTerm ;
@@ -1895,7 +1986,7 @@ mdhn:iconclass49L7 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 49L7: handwriting, written text. Use for ordinary written text, not monumental inscriptions."@en ;
     mdhn:iconclassNotation "49L7" ;
     skos:exactMatch mdhn:iconclass49L7 ;
-    mdhn:hasIconclassBroader mdhn:iconclass49L ;
+    skos:broader mdhn:iconclass49L ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49L711 a mdhn:IconclassTerm ;
@@ -1903,7 +1994,7 @@ mdhn:iconclass49L711 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 49L711: 'capsa', casket for scrolls."@en ;
     mdhn:iconclassNotation "49L711" ;
     skos:exactMatch <https://iconclass.org/49L711> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49L71 ;
+    skos:broader mdhn:iconclass49L71 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass49L72 a mdhn:IconclassTerm ;
@@ -1911,7 +2002,7 @@ mdhn:iconclass49L72 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 49L72: codex. Use for a bound book form as opposed to a scroll."@en ;
     mdhn:iconclassNotation "49L72" ;
     skos:exactMatch <https://iconclass.org/49L72> ;
-    mdhn:hasIconclassBroader mdhn:iconclass49L7 ;
+    skos:broader mdhn:iconclass49L7 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71B a mdhn:IconclassTerm ;
@@ -1919,7 +2010,7 @@ mdhn:iconclass71B a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71B: Genesis from the descendants of Cain and Seth to Abraham."@en ;
     mdhn:iconclassNotation "71B" ;
     skos:exactMatch iconclass:71B ;
-    mdhn:hasIconclassBroader mdhn:iconclass71 ;
+    skos:broader mdhn:iconclass71 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71C a mdhn:IconclassTerm ;
@@ -1927,7 +2018,7 @@ mdhn:iconclass71C a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71C: Genesis: the patriarchs."@en ;
     mdhn:iconclassNotation "71C" ;
     skos:exactMatch iconclass:71C ;
-    mdhn:hasIconclassBroader mdhn:iconclass71 ;
+    skos:broader mdhn:iconclass71 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71E a mdhn:IconclassTerm ;
@@ -1937,7 +2028,7 @@ mdhn:iconclass71E a mdhn:IconclassTerm ;
     from the bondage of the Israelites in Egypt to their settlement in Canaan."""@en ;
     mdhn:iconclassNotation "71E" ;
     skos:exactMatch iconclass:71E ;
-    mdhn:hasIconclassBroader mdhn:iconclass71 ;
+    skos:broader mdhn:iconclass71 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71V a mdhn:IconclassTerm ;
@@ -1945,7 +2036,7 @@ mdhn:iconclass71V a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71V: the book of Jonah."@en ;
     mdhn:iconclassNotation "71V" ;
     skos:exactMatch iconclass:71V ;
-    mdhn:hasIconclassBroader mdhn:iconclass71 ;
+    skos:broader mdhn:iconclass71 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass98 a mdhn:IconclassTerm ;
@@ -1953,7 +2044,7 @@ mdhn:iconclass98 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 98: Classical Mythology and Ancient History (male classical heroes)."@en ;
     mdhn:iconclassNotation "98" ;
     skos:exactMatch iconclass:98 ;
-    mdhn:hasIconclassBroader mdhn:iconclass9 ;
+    skos:broader mdhn:iconclass9 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass1 a mdhn:IconclassTerm ;
@@ -1972,7 +2063,7 @@ mdhn:iconclass71 a mdhn:IconclassTerm ;
     rdfs:label "Old Testament"@en, "عهد عتیق"@fa ;
     mdhn:iconclassNotation "71" ;
     skos:exactMatch iconclass:71 ;
-    mdhn:hasIconclassBroader mdhn:iconclass7 ;
+    skos:broader mdhn:iconclass7 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71D a mdhn:IconclassTerm ;
@@ -1981,7 +2072,7 @@ mdhn:iconclass71D a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "71D" ;
     skos:exactMatch iconclass:71D ;
     skos:related mdhn:Yusuf_and_Zulaikha ;
-    mdhn:hasIconclassBroader mdhn:iconclass71 ;
+    skos:broader mdhn:iconclass71 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass11H a mdhn:IconclassTerm ;
@@ -1989,7 +2080,7 @@ mdhn:iconclass11H a mdhn:IconclassTerm ;
     rdfs:comment "Iconclass division 11H: male saints (including named individual saints such as Saint George, the Seven Sleepers, etc.)."@en ;
     mdhn:iconclassNotation "11H" ;
     skos:exactMatch iconclass:11H ;
-    mdhn:hasIconclassBroader mdhn:iconclass11 ;
+    skos:broader mdhn:iconclass11 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass_PropheticBirths a mdhn:IconclassTerm ;
@@ -2020,7 +2111,7 @@ mdhn:iconclass71D1 a mdhn:IconclassTerm ;
     rdfs:label "story of Joseph (part I)"@en, "داستان یوسف (بخش اول)"@fa ;
     mdhn:iconclassNotation "71D1" ;
     skos:exactMatch iconclass:71D1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D ;
+    skos:broader mdhn:iconclass71D ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 # Key scenes in Part I that appear frequently in Persian manuscripts
@@ -2028,14 +2119,14 @@ mdhn:iconclass71D11 a mdhn:IconclassTerm ;
     rdfs:label "Joseph incurs the hatred of his brothers (Genesis 37:1-11)"@en, "حسادت برادران یوسف"@fa ;
     mdhn:iconclassNotation "71D11" ;
     skos:exactMatch iconclass:71D11 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D1 ;
+    skos:broader mdhn:iconclass71D1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71D12 a mdhn:IconclassTerm ;
     rdfs:label "Joseph sold into slavery and taken to Egypt (Genesis 37:12-35)"@en, "فروخته شدن یوسف و بردن او به مصر"@fa ;
     mdhn:iconclassNotation "71D12" ;
     skos:exactMatch iconclass:71D12 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D1 ;
+    skos:broader mdhn:iconclass71D1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71D13 a mdhn:IconclassTerm ;
@@ -2044,28 +2135,28 @@ mdhn:iconclass71D13 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "71D13" ;
     skos:exactMatch iconclass:71D13 ;
     skos:related mdhn:Yusuf_and_Zulaikha ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D1 ;
+    skos:broader mdhn:iconclass71D1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71D14 a mdhn:IconclassTerm ;
     rdfs:label "Joseph in prison (Genesis 39:21-40)"@en, "یوسف در زندان"@fa ;
     mdhn:iconclassNotation "71D14" ;
     skos:exactMatch iconclass:71D14 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D1 ;
+    skos:broader mdhn:iconclass71D1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71D15 a mdhn:IconclassTerm ;
     rdfs:label "Pharaoh's dreams interpreted (Genesis 41:1-36)"@en, "تعبیر خواب فرعون توسط یوسف"@fa ;
     mdhn:iconclassNotation "71D15" ;
     skos:exactMatch iconclass:71D15 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D1 ;
+    skos:broader mdhn:iconclass71D1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71D16 a mdhn:IconclassTerm ;
     rdfs:label "elevation and marriage of Joseph (Genesis 41:37-57)"@en, "ارتقای یوسف و ازدواج او"@fa ;
     mdhn:iconclassNotation "71D16" ;
     skos:exactMatch iconclass:71D16 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D1 ;
+    skos:broader mdhn:iconclass71D1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 # ------------------------------------------------------------
@@ -2075,28 +2166,28 @@ mdhn:iconclass71D2 a mdhn:IconclassTerm ;
     rdfs:label "story of Joseph (part II)"@en, "داستان یوسف (بخش دوم)"@fa ;
     mdhn:iconclassNotation "71D2" ;
     skos:exactMatch iconclass:71D2 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D ;
+    skos:broader mdhn:iconclass71D ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71D21 a mdhn:IconclassTerm ;
     rdfs:label "Jacob and his family go to Egypt (Genesis 46)"@en, "رفتن یعقوب و خانواده‌اش به مصر"@fa ;
     mdhn:iconclassNotation "71D21" ;
     skos:exactMatch iconclass:71D21 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D2 ;
+    skos:broader mdhn:iconclass71D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71D24 a mdhn:IconclassTerm ;
     rdfs:label "Jacob's last days / blessing of the sons (Genesis 47–49)"@en, "روزهای پایانی یعقوب و برکت دادن پسران"@fa ;
     mdhn:iconclassNotation "71D24" ;
     skos:exactMatch iconclass:71D24 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D2 ;
+    skos:broader mdhn:iconclass71D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71D25 a mdhn:IconclassTerm ;
     rdfs:label "Jacob's death (Genesis 49–50)"@en, "درگذشت یعقوب"@fa ;
     mdhn:iconclassNotation "71D25" ;
     skos:exactMatch iconclass:71D25 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D2 ;
+    skos:broader mdhn:iconclass71D2 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 # ------------------------------------------------------------
@@ -2110,7 +2201,7 @@ mdhn:iconclass71D13_ZulaykhaWomen a mdhn:IconclassTerm ;
     rdfs:label "Zulaykha invites the Egyptian women; they cut their hands at the sight of Yusuf"@en, "دعوت زلیخا از زنان مصری و بریدن دست‌ها از دیدن یوسف"@fa ;
     rdfs:comment "Project-specific refinement of 71D13. Central visual motif in Persian Yusuf va Zulaykha manuscripts."@en ;
     mdhn:iconclassNotation "71D13" ; # still inherits the official notation
-    mdhn:hasIconclassBroader mdhn:iconclass71D13 ;
+    skos:broader mdhn:iconclass71D13 ;
     skos:related mdhn:Zulaikha_invites_the_egyptian_women ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2118,7 +2209,7 @@ mdhn:iconclass71D13_ZulaykhaWomen a mdhn:IconclassTerm ;
 mdhn:iconclass71D_PersianCycle a mdhn:IconclassTerm ;
     rdfs:label "Yusuf cycle in Persian manuscript tradition"@en, "چرخه یوسف در سنت نسخه‌های خطی ایرانی"@fa ;
     rdfs:comment "Convenience node that groups the most relevant 71D children for Persian cultural heritage resources."@en ;
-    mdhn:hasIconclassBroader mdhn:iconclass71D ;
+    skos:broader mdhn:iconclass71D ;
     skos:related mdhn:Yusuf_and_Zulaikha ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2140,7 +2231,7 @@ mdhn:iconclass71A8 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "71A8" ;
     skos:exactMatch iconclass:71A8 ;
     skos:related mdhn:Story_of_Cain_and_Abel ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A ;
+    skos:broader mdhn:iconclass71A ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 # Immediate children of 71A8 (so the hierarchy can be extended)
@@ -2148,7 +2239,7 @@ mdhn:iconclass71A81 a mdhn:IconclassTerm ;
     rdfs:label "the sacrifice of Cain and Abel: Abel offers a lamb, Cain usually a sheaf of corn"@en ;
     mdhn:iconclassNotation "71A81" ;
     skos:exactMatch iconclass:71A81 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A8 ;
+    skos:broader mdhn:iconclass71A8 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A82 a mdhn:IconclassTerm ;
@@ -2159,7 +2250,7 @@ mdhn:iconclass71A82 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "71A82" ;
     skos:exactMatch iconclass:71A82 ;
     skos:exactMatch iconclass:71A82 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A8 ;
+    skos:broader mdhn:iconclass71A8 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A821 a mdhn:IconclassTerm ;
@@ -2167,7 +2258,7 @@ mdhn:iconclass71A821 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A821: Abel's death."@en ;
     mdhn:iconclassNotation "71A821" ;
     skos:exactMatch iconclass:71A821 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A82 ;
+    skos:broader mdhn:iconclass71A82 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A822 a mdhn:IconclassTerm ;
@@ -2175,7 +2266,7 @@ mdhn:iconclass71A822 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A822: Cain buries Abel."@en ;
     mdhn:iconclassNotation "71A822" ;
     skos:exactMatch iconclass:71A822 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A82 ;
+    skos:broader mdhn:iconclass71A82 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A823 a mdhn:IconclassTerm ;
@@ -2183,7 +2274,7 @@ mdhn:iconclass71A823 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A823: Adam and Eve discover the dead body of Abel and grieve over it."@en ;
     mdhn:iconclassNotation "71A823" ;
     skos:exactMatch iconclass:71A823 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A82 ;
+    skos:broader mdhn:iconclass71A82 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A824 a mdhn:IconclassTerm ;
@@ -2191,21 +2282,21 @@ mdhn:iconclass71A824 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A824: Adam and Eve bury Abel."@en ;
     mdhn:iconclassNotation "71A824" ;
     skos:exactMatch iconclass:71A824 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A82 ;
+    skos:broader mdhn:iconclass71A82 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A83 a mdhn:IconclassTerm ;
     rdfs:label "the curse and flight of Cain"@en ;
     mdhn:iconclassNotation "71A83" ;
     skos:exactMatch iconclass:71A83 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A8 ;
+    skos:broader mdhn:iconclass71A8 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A84 a mdhn:IconclassTerm ;
     rdfs:label "later life of Cain"@en ;
     mdhn:iconclassNotation "71A84" ;
     skos:exactMatch iconclass:71A84 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A8 ;
+    skos:broader mdhn:iconclass71A8 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 #################################################################
@@ -2216,14 +2307,14 @@ mdhn:iconclass71A a mdhn:IconclassTerm ;
     rdfs:label "Genesis from the creation to the expulsion from paradise, and later years of Adam and Eve"@en ;
     mdhn:iconclassNotation "71A" ;
     skos:exactMatch iconclass:71A ;
-    mdhn:hasIconclassBroader mdhn:iconclass71 . # optional higher parent
+    skos:broader mdhn:iconclass71 . # optional higher parent
 
 mdhn:iconclass71A a mdhn:IconclassTerm ;
     rdfs:label "Genesis from the creation to the expulsion from paradise, and later years of Adam and Eve"@en, "آفرینش تا اخراج از بهشت و سال‌های پایانی آدم و حوا"@fa ;
     mdhn:iconclassNotation "71A" ;
     skos:exactMatch iconclass:71A ;
     skos:related mdhn:Story_of_Adam_and_Eve ;
-    mdhn:hasIconclassBroader mdhn:iconclass71 ;
+    skos:broader mdhn:iconclass71 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 71A3 – Creation of man; Garden of Eden and selected children
@@ -2234,7 +2325,7 @@ mdhn:iconclass71A3 a mdhn:IconclassTerm ;
     creation of man; the Garden of Eden (Genesis 1:26 – 2)."""@en ;
     mdhn:iconclassNotation "71A3" ;
     skos:exactMatch iconclass:71A3 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A ;
+    skos:broader mdhn:iconclass71A ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A31 a mdhn:IconclassTerm ;
@@ -2243,7 +2334,7 @@ mdhn:iconclass71A31 a mdhn:IconclassTerm ;
     God forms / fashions man from clay (or dust)."""@en ;
     mdhn:iconclassNotation "71A31" ;
     skos:exactMatch iconclass:71A31 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A3 ;
+    skos:broader mdhn:iconclass71A3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A311 a mdhn:IconclassTerm ;
@@ -2253,7 +2344,7 @@ mdhn:iconclass71A311 a mdhn:IconclassTerm ;
     or breathes life into his nostrils."""@en ;
     mdhn:iconclassNotation "71A311" ;
     skos:exactMatch iconclass:71A311 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A31 ;
+    skos:broader mdhn:iconclass71A31 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A32 a mdhn:IconclassTerm ;
@@ -2262,7 +2353,7 @@ mdhn:iconclass71A32 a mdhn:IconclassTerm ;
     God planting the Garden of Eden."""@en ;
     mdhn:iconclassNotation "71A32" ;
     skos:exactMatch iconclass:71A32 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A3 ;
+    skos:broader mdhn:iconclass71A3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A321 a mdhn:IconclassTerm ;
@@ -2271,7 +2362,7 @@ mdhn:iconclass71A321 a mdhn:IconclassTerm ;
     creation of Eve (from Adam’s rib)."""@en ;
     mdhn:iconclassNotation "71A321" ;
     skos:exactMatch iconclass:71A321 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A32 ;
+    skos:broader mdhn:iconclass71A32 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A3212 a mdhn:IconclassTerm ;
@@ -2280,7 +2371,7 @@ mdhn:iconclass71A3212 a mdhn:IconclassTerm ;
     God takes a rib from Adam’s side while he is sleeping."""@en ;
     mdhn:iconclassNotation "71A3212" ;
     skos:exactMatch iconclass:71A3212 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A321 ;
+    skos:broader mdhn:iconclass71A321 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A32121 a mdhn:IconclassTerm ;
@@ -2289,7 +2380,7 @@ mdhn:iconclass71A32121 a mdhn:IconclassTerm ;
     God forms Eve from the rib taken from Adam."""@en ;
     mdhn:iconclassNotation "71A32121" ;
     skos:exactMatch iconclass:71A32121 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A3212 ;
+    skos:broader mdhn:iconclass71A3212 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A32122 a mdhn:IconclassTerm ;
@@ -2298,7 +2389,7 @@ mdhn:iconclass71A32122 a mdhn:IconclassTerm ;
     Eve is presented to Adam (after her creation)."""@en ;
     mdhn:iconclassNotation "71A32122" ;
     skos:exactMatch iconclass:71A32122 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A3212 ;
+    skos:broader mdhn:iconclass71A3212 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 71A33 – Adam in the Garden of Eden
@@ -2310,7 +2401,7 @@ mdhn:iconclass71A33 a mdhn:IconclassTerm ;
     skos:related mdhn:Adam_and_Eve_Iden_Paradise ;
     mdhn:iconclassNotation "71A33" ;
     skos:exactMatch iconclass:71A33 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A3 ;
+    skos:broader mdhn:iconclass71A3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A331 a mdhn:IconclassTerm ;
@@ -2318,7 +2409,7 @@ mdhn:iconclass71A331 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A331: Adam alone in the Garden of Eden."@en ;
     mdhn:iconclassNotation "71A331" ;
     skos:exactMatch iconclass:71A331 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A33 ;
+    skos:broader mdhn:iconclass71A33 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A332 a mdhn:IconclassTerm ;
@@ -2326,7 +2417,7 @@ mdhn:iconclass71A332 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A332: Adam naming the animals."@en ;
     mdhn:iconclassNotation "71A332" ;
     skos:exactMatch iconclass:71A332 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A33 ;
+    skos:broader mdhn:iconclass71A33 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A333 a mdhn:IconclassTerm ;
@@ -2335,7 +2426,7 @@ mdhn:iconclass71A333 a mdhn:IconclassTerm ;
     Adam receiving the commandment not to eat from the tree of knowledge."""@en ;
     mdhn:iconclassNotation "71A333" ;
     skos:exactMatch iconclass:71A333 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A33 ;
+    skos:broader mdhn:iconclass71A33 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 71A4 – Temptation and Fall (Genesis 3:1-7)
@@ -2346,7 +2437,7 @@ mdhn:iconclass71A4 a mdhn:IconclassTerm ;
     Temptation and Fall (Genesis 3:1-7)."""@en ;
     mdhn:iconclassNotation "71A4" ;
     skos:exactMatch iconclass:71A4 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A ;
+    skos:broader mdhn:iconclass71A ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A41 a mdhn:IconclassTerm ;
@@ -2354,7 +2445,7 @@ mdhn:iconclass71A41 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A41: Temptation and Fall (scenes with Eve alone)."@en ;
     mdhn:iconclassNotation "71A41" ;
     skos:exactMatch iconclass:71A41 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A4 ;
+    skos:broader mdhn:iconclass71A4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A411 a mdhn:IconclassTerm ;
@@ -2362,7 +2453,7 @@ mdhn:iconclass71A411 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A411: the serpent tries to persuade Eve to take some of the fruit (usually an apple)."@en ;
     mdhn:iconclassNotation "71A411" ;
     skos:exactMatch iconclass:71A411 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A41 ;
+    skos:broader mdhn:iconclass71A41 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A412 a mdhn:IconclassTerm ;
@@ -2371,7 +2462,7 @@ mdhn:iconclass71A412 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "71A412" ;
     skos:exactMatch iconclass:71A412 ;
     skos:related mdhn:Adam_and_Eve_Eat_Forbidden_Fruit ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A41 ;
+    skos:broader mdhn:iconclass71A41 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A42 a mdhn:IconclassTerm ;
@@ -2379,7 +2470,7 @@ mdhn:iconclass71A42 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A42: Temptation and Fall (scenes with both Adam and Eve)."@en ;
     mdhn:iconclassNotation "71A42" ;
     skos:exactMatch iconclass:71A42 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A4 ;
+    skos:broader mdhn:iconclass71A4 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A421 a mdhn:IconclassTerm ;
@@ -2388,7 +2479,7 @@ mdhn:iconclass71A421 a mdhn:IconclassTerm ;
     skos:related mdhn:Adam_and_Eve_Eat_Forbidden_Fruit ;
     mdhn:iconclassNotation "71A421" ;
     skos:exactMatch iconclass:71A421 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A42 ;
+    skos:broader mdhn:iconclass71A42 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A422 a mdhn:IconclassTerm ;
@@ -2397,7 +2488,7 @@ mdhn:iconclass71A422 a mdhn:IconclassTerm ;
     skos:related mdhn:Adam_and_Eve_Eat_Forbidden_Fruit ;
     mdhn:iconclassNotation "71A422" ;
     skos:exactMatch iconclass:71A422 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A42 ;
+    skos:broader mdhn:iconclass71A42 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A423 a mdhn:IconclassTerm ;
@@ -2406,7 +2497,7 @@ mdhn:iconclass71A423 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "71A423" ;
     skos:related mdhn:Adam_and_Eve_Eat_Forbidden_Fruit ;
     skos:exactMatch iconclass:71A423 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A42 ;
+    skos:broader mdhn:iconclass71A42 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A424 a mdhn:IconclassTerm ;
@@ -2414,7 +2505,7 @@ mdhn:iconclass71A424 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A424: Adam and Eve discover their nakedness; they cover themselves with their hands or with leaves."@en ;
     mdhn:iconclassNotation "71A424" ;
     skos:exactMatch iconclass:71A424 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A42 ;
+    skos:broader mdhn:iconclass71A42 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 71A5 – Temptation and Fall: Adam and Eve in paradise (after the Fall)
@@ -2425,7 +2516,7 @@ mdhn:iconclass71A5 a mdhn:IconclassTerm ;
     Temptation and Fall: Adam and Eve in paradise (after the Fall) (Genesis 3:8-21)."""@en ;
     mdhn:iconclassNotation "71A5" ;
     skos:exactMatch iconclass:71A5 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A ;
+    skos:broader mdhn:iconclass71A ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A51 a mdhn:IconclassTerm ;
@@ -2433,7 +2524,7 @@ mdhn:iconclass71A51 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A51: God walks in the garden."@en ;
     mdhn:iconclassNotation "71A51" ;
     skos:exactMatch iconclass:71A51 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A5 ;
+    skos:broader mdhn:iconclass71A5 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A52 a mdhn:IconclassTerm ;
@@ -2441,7 +2532,7 @@ mdhn:iconclass71A52 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A52: Adam and Eve hide themselves."@en ;
     mdhn:iconclassNotation "71A52" ;
     skos:exactMatch iconclass:71A52 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A5 ;
+    skos:broader mdhn:iconclass71A5 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A53 a mdhn:IconclassTerm ;
@@ -2449,7 +2540,7 @@ mdhn:iconclass71A53 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A53: God calls Adam."@en ;
     mdhn:iconclassNotation "71A53" ;
     skos:exactMatch iconclass:71A53 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A5 ;
+    skos:broader mdhn:iconclass71A5 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A54 a mdhn:IconclassTerm ;
@@ -2457,7 +2548,7 @@ mdhn:iconclass71A54 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A54: God confronts / reproves Adam and Eve."@en ;
     mdhn:iconclassNotation "71A54" ;
     skos:exactMatch iconclass:71A54 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A5 ;
+    skos:broader mdhn:iconclass71A5 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A55 a mdhn:IconclassTerm ;
@@ -2465,7 +2556,7 @@ mdhn:iconclass71A55 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A55: the punishments / curses pronounced on the serpent, Eve and Adam."@en ;
     mdhn:iconclassNotation "71A55" ;
     skos:exactMatch iconclass:71A55 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A5 ;
+    skos:broader mdhn:iconclass71A5 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A56 a mdhn:IconclassTerm ;
@@ -2473,7 +2564,7 @@ mdhn:iconclass71A56 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A56: God makes garments of skins for Adam and Eve."@en ;
     mdhn:iconclassNotation "71A56" ;
     skos:exactMatch iconclass:71A56 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A5 ;
+    skos:broader mdhn:iconclass71A5 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 ### 71A6 – Expulsion of Adam and Eve from paradise
@@ -2484,7 +2575,7 @@ mdhn:iconclass71A6 a mdhn:IconclassTerm ;
     expulsion of Adam and Eve from paradise (Genesis 3:22-24)."""@en ;
     mdhn:iconclassNotation "71A6" ;
     skos:exactMatch iconclass:71A6 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A ;
+    skos:broader mdhn:iconclass71A ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A61 a mdhn:IconclassTerm ;
@@ -2494,7 +2585,7 @@ mdhn:iconclass71A61 a mdhn:IconclassTerm ;
     guarded by an angel with a flaming sword."""@en ;
     mdhn:iconclassNotation "71A61" ;
     skos:exactMatch iconclass:71A61 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A6 ;
+    skos:broader mdhn:iconclass71A6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A62 a mdhn:IconclassTerm ;
@@ -2503,7 +2594,7 @@ mdhn:iconclass71A62 a mdhn:IconclassTerm ;
     Adam and Eve outside Eden, whose entrance is guarded by shining cherubim."""@en ;
     mdhn:iconclassNotation "71A62" ;
     skos:exactMatch iconclass:71A62 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A6 ;
+    skos:broader mdhn:iconclass71A6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71A63 a mdhn:IconclassTerm ;
@@ -2511,13 +2602,13 @@ mdhn:iconclass71A63 a mdhn:IconclassTerm ;
     rdfs:comment "Official Iconclass notation 71A63: Adam and Eve doing penance."@en ;
     mdhn:iconclassNotation "71A63" ;
     skos:exactMatch iconclass:71A63 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A6 ;
+    skos:broader mdhn:iconclass71A6 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 # Limited-scope Persian emphasis
 mdhn:iconclass71A_PersianParadise a mdhn:IconclassTerm ;
     rdfs:label "Adam and Eve in the Persian pictorial tradition of Paradise"@en, "آدم و حوا در سنت تصویری ایرانی بهشت"@fa ;
-    mdhn:hasIconclassBroader mdhn:iconclass71A ;
+    skos:broader mdhn:iconclass71A ;
     skos:related mdhn:Adam_and_Eve_Iden_Paradise ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2528,21 +2619,21 @@ mdhn:iconclass71B3 a mdhn:IconclassTerm ;
     rdfs:label "story of Noah"@en, "داستان نوح"@fa ;
     mdhn:iconclassNotation "71B3" ;
     skos:exactMatch iconclass:71B3 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71B ;
+    skos:broader mdhn:iconclass71B ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71B32 a mdhn:IconclassTerm ;
     rdfs:label "the building of the ark, and the embarkation"@en, "ساخت کشتی و سوار شدن"@fa ;
     mdhn:iconclassNotation "71B32" ;
     skos:exactMatch iconclass:71B32 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71B3 ;
+    skos:broader mdhn:iconclass71B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71B33 a mdhn:IconclassTerm ;
     rdfs:label "the Flood and destruction of mankind"@en, "طوفان و نابودی بشریت"@fa ;
     mdhn:iconclassNotation "71B33" ;
     skos:exactMatch iconclass:71B33 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71B3 ;
+    skos:broader mdhn:iconclass71B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71B331 a mdhn:IconclassTerm ;
@@ -2554,13 +2645,13 @@ mdhn:iconclass71B331 a mdhn:IconclassTerm ;
     mdhn:isInExtendedScope "false"^^xsd:boolean ;
     mdhn:iconclassNotation "71B331" ;
     skos:related mdhn:Noah_and_Family_on_the_Ark ;
-    mdhn:hasIconclassBroader mdhn:iconclass71B33 .
+    skos:broader mdhn:iconclass71B33 .
 
 mdhn:iconclass71B34 a mdhn:IconclassTerm ;
     rdfs:label "the disembarkation ~ story of Noah"@en, "پیاده شدن از کشتی نوح"@fa ;
     mdhn:iconclassNotation "71B34" ;
     skos:exactMatch iconclass:71B34 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71B3 ;
+    skos:broader mdhn:iconclass71B3 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 #################################################################
 # Abraham / ابراهیم (71C1)
@@ -2569,7 +2660,7 @@ mdhn:iconclass71C1 a mdhn:IconclassTerm ;
     rdfs:label "story of Abraham"@en, "داستان ابراهیم"@fa ;
     mdhn:iconclassNotation "71C1" ;
     skos:exactMatch iconclass:71C1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71C ;
+    skos:broader mdhn:iconclass71C ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 # Sacrifice of Isaac / Ismail – critical shared / diverging point
@@ -2577,13 +2668,13 @@ mdhn:iconclass71C131 a mdhn:IconclassTerm ;
     rdfs:label "the sacrifice of Isaac"@en, "قربانی اسحاق / اسماعیل"@fa ;
     mdhn:iconclassNotation "71C131" ;
     skos:exactMatch iconclass:71C131 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71C1 ;
+    skos:broader mdhn:iconclass71C1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 # Limited-scope Islamic emphasis
 mdhn:iconclass71C131_Ismail a mdhn:IconclassTerm ;
     rdfs:label "the sacrifice of Ismail (Islamic tradition)"@en, "قربانی اسماعیل (سنت اسلامی)"@fa ;
-    mdhn:hasIconclassBroader mdhn:iconclass71C131 ;
+    skos:broader mdhn:iconclass71C131 ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 #################################################################
 # Moses / موسی (71E1)
@@ -2592,21 +2683,21 @@ mdhn:iconclass71E1 a mdhn:IconclassTerm ;
     rdfs:label "the book Exodus: story of Moses and Aaron"@en, "داستان موسی و هارون"@fa ;
     mdhn:iconclassNotation "71E1" ;
     skos:exactMatch iconclass:71E1 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71E ;
+    skos:broader mdhn:iconclass71E ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71E11 a mdhn:IconclassTerm ;
     rdfs:label "the finding of Moses / Moses in the bulrushes"@en, "یافتن موسی در نیزارها"@fa ;
     mdhn:iconclassNotation "71E11" ;
     skos:exactMatch iconclass:71E11 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71E1 ;
+    skos:broader mdhn:iconclass71E1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71E114 a mdhn:IconclassTerm ;
     rdfs:label "the burning bush"@en, "بوته‌ی سوزان"@fa ;
     mdhn:iconclassNotation "71E114" ;
     skos:exactMatch iconclass:71E114 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71E1 ;
+    skos:broader mdhn:iconclass71E1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 #################################################################
 # Solomon / سليمان + Queen of Sheba (71I)
@@ -2616,7 +2707,7 @@ mdhn:iconclass71I a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "71I" ;
     skos:exactMatch iconclass:71I ;
     skos:related mdhn:Solomon_and_Queen_of_Sheba ;
-    mdhn:hasIconclassBroader mdhn:iconclass71 ;
+    skos:broader mdhn:iconclass71 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 # Queen of Sheba visit – the most important shared visual motif
@@ -2625,13 +2716,13 @@ mdhn:iconclass71I6 a mdhn:IconclassTerm ;
     mdhn:iconclassNotation "71I6" ;
     skos:exactMatch iconclass:71I6 ;
     skos:related mdhn:Solomon_and_Queen_of_Sheba ;
-    mdhn:hasIconclassBroader mdhn:iconclass71I ;
+    skos:broader mdhn:iconclass71I ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 # Limited-scope Persian court / throne emphasis
 mdhn:iconclass71I_PersianCourt a mdhn:IconclassTerm ;
     rdfs:label "Solomon’s court and throne in Persian manuscript painting"@en, "بارگاه و تخت سلیمان در نگارگری ایرانی"@fa ;
-    mdhn:hasIconclassBroader mdhn:iconclass71I ;
+    skos:broader mdhn:iconclass71I ;
     skos:related mdhn:Solomon_and_Queen_of_Sheba ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2647,7 +2738,7 @@ mdhn:iconclass71E_Midian a mdhn:IconclassTerm ;
     Captures the distinctive themes of preaching to Midian, 
     fair weights and measures, and the destruction of the people of Midian/Aykah."""@en ;
     mdhn:iconclassNotation "71E1" ; # inherits the nearest official notation
-    mdhn:hasIconclassBroader mdhn:iconclass71E1 ;
+    skos:broader mdhn:iconclass71E1 ;
     skos:related mdhn:Story_of_Shuaib ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2658,14 +2749,14 @@ mdhn:iconclass71E_Midian a mdhn:IconclassTerm ;
 mdhn:iconclass98B a mdhn:IconclassTerm ;
     rdfs:label "male persons from classical history"@en, "اشخاص مرد از تاریخ کلاسیک"@fa ;
     mdhn:iconclassNotation "98B" ;
-    mdhn:hasIconclassBroader mdhn:iconclass98 ;
+    skos:broader mdhn:iconclass98 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass98B_Alexander a mdhn:IconclassTerm ;
     rdfs:label "Alexander the Great"@en, "اسکندر مقدونی / اسکندر کبیر"@fa ;
     rdfs:comment "Official Iconclass notation for the historical and classical legendary figure of Alexander the Great."@en ;
     mdhn:iconclassNotation "98B(ALEXANDER THE GREAT)" ;
-    mdhn:hasIconclassBroader mdhn:iconclass98B ; # if you later add the parent
+    skos:broader mdhn:iconclass98B ; # if you later add the parent
     mdhn:isInExtendedScope "false"^^xsd:boolean ;
     skos:related mdhn:Iskandar_Dhul_Qarnayn .
 
@@ -2677,7 +2768,7 @@ mdhn:iconclass_DhulQarnayn a mdhn:IconclassTerm ;
     seeking the Water of Life, etc.) that are not fully captured by the classical Iconclass notation."""@en ;
     # We deliberately do not invent a fake Iconclass notation
     mdhn:iconclassNotation "98B(ALEXANDER THE GREAT)" ; # nearest official notation    
-    mdhn:hasIconclassBroader mdhn:iconclass98B_Alexander ;
+    skos:broader mdhn:iconclass98B_Alexander ;
     skos:related mdhn:Iskandar_Dhul_Qarnayn ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2689,7 +2780,7 @@ mdhn:iconclass_GogMagogWall a mdhn:IconclassTerm ;
     Dhul-Qarnayn tradition and appears in Persian manuscript painting of the Iskandarnama cycle."""@en ;
     # Nearest official Iconclass notation (classical Alexander)
     mdhn:iconclassNotation "98B(ALEXANDER THE GREAT)" ;
-    mdhn:hasIconclassBroader mdhn:iconclass_DhulQarnayn ;
+    skos:broader mdhn:iconclass_DhulQarnayn ;
     skos:related mdhn:Iskandar_Dhul_Qarnayn ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2704,7 +2795,7 @@ mdhn:iconclass71E1_MosesSeventyElders a mdhn:IconclassTerm ;
     (notably the Edinburgh Jāmiʿ al-Tawārīkh) and reflects both Biblical 
     (Exodus 24; Numbers 11) and Islamic narrative traditions."""@en ;
     mdhn:iconclassNotation "71E1" ; # story of Moses and Aaron
-    mdhn:hasIconclassBroader mdhn:iconclass71E1 ;
+    skos:broader mdhn:iconclass71E1 ;
     skos:related mdhn:Moses_and_the_Seventy_Elders ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2716,7 +2807,7 @@ mdhn:iconclass71E1124 a mdhn:IconclassTerm ;
     (with long dark hair) and an Israelite nurse of lighter complexion."""@en ;
     mdhn:iconclassNotation "71E1124" ;
     skos:exactMatch iconclass:71E1124 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71E1 ;
+    skos:broader mdhn:iconclass71E1 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean ;
     skos:related mdhn:Finding_of_Moses .
 
@@ -2729,7 +2820,7 @@ mdhn:iconclass71V42 a mdhn:IconclassTerm ;
     In Persian and Islamic manuscripts the sea creature is frequently shown as a large fish."""@en ;
     mdhn:iconclassNotation "71V42" ; # conventional placement under the Jonah cycle
     skos:exactMatch iconclass:71V42 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71V ;
+    skos:broader mdhn:iconclass71V ;
     mdhn:isInExtendedScope "false"^^xsd:boolean ;
     skos:related mdhn:Jonah_under_the_Gourd .
 
@@ -2740,7 +2831,7 @@ mdhn:iconclass11H_SevenSleepers a mdhn:IconclassTerm ;
     (11H(SEVEN SLEEPERS)). Christian tradition of the youths walled up in a cave under Decius 
     and miraculously awakened under Theodosius II."""@en ;
     mdhn:iconclassNotation "11H(SEVEN SLEEPERS)" ;
-    mdhn:hasIconclassBroader mdhn:iconclass11H ;
+    skos:broader mdhn:iconclass11H ;
     mdhn:isInExtendedScope "false"^^xsd:boolean ;
     skos:related mdhn:Story_of_Seven_sleepers_of_Ephesus .
 
@@ -2752,7 +2843,7 @@ mdhn:iconclass_Ashab_al_Kahf a mdhn:IconclassTerm ;
     the dog (Qiṭmīr), and the alternative location of the cave in Toyug (Central Asia) 
     rather than Ephesus. Used when the painting or text clearly follows the Islamic tradition."""@en ;
     mdhn:iconclassNotation "11H(SEVEN SLEEPERS)" ; # nearest official notation
-    mdhn:hasIconclassBroader mdhn:iconclass11H_SevenSleepers ;
+    skos:broader mdhn:iconclass11H_SevenSleepers ;
     skos:related mdhn:Story_of_Seven_sleepers_of_Ephesus ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2761,7 +2852,7 @@ mdhn:iconclass11H_George a mdhn:IconclassTerm ;
     rdfs:label "Saint George"@en, "قدیس جرجیس / مار جرجس"@fa ;
     rdfs:comment "Official Iconclass notation for Saint George (11H(GEORGE))."@en ;
     mdhn:iconclassNotation "11H(GEORGE)" ;
-    mdhn:hasIconclassBroader mdhn:iconclass11H ;
+    skos:broader mdhn:iconclass11H ;
     mdhn:isInExtendedScope "false"^^xsd:boolean ;
     skos:related mdhn:Jurjis_led_to_the_King_of_Mosul .
 
@@ -2773,7 +2864,7 @@ mdhn:iconclass_Jurjis_led_to_King a mdhn:IconclassTerm ;
     In Islamic tradition he is miraculously protected from the subsequent tortures. 
     This visual formula appears in Ilkhanid painting (notably the Edinburgh Jāmiʿ al-Tawārīkh)."""@en ;
     mdhn:iconclassNotation "11H(GEORGE)" ; # nearest official notation
-    mdhn:hasIconclassBroader mdhn:iconclass11H_George ;
+    skos:broader mdhn:iconclass11H_George ;
     skos:related mdhn:Jurjis_led_to_the_King_of_Mosul ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2786,7 +2877,7 @@ mdhn:iconclass_Birth_of_Muhammad a mdhn:IconclassTerm ;
     No exact official Iconclass notation exists for this Islamic prophetic subject; 
     the term is therefore marked as limited-scope."""@en ;
     mdhn:iconclassNotation "" ;
-    mdhn:hasIconclassBroader mdhn:iconclass_PropheticBirths, mdhn:iconclass_ArabianProphets ;
+    skos:broader mdhn:iconclass_PropheticBirths, mdhn:iconclass_ArabianProphets ;
     skos:related mdhn:Birth_of_the_Prophet_Muhammad ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
 
@@ -2799,7 +2890,7 @@ mdhn:iconclass71E116 a mdhn:IconclassTerm ;
     Parent term for the miracle of the rod changing into a snake and related scenes."""@en ;
     mdhn:iconclassNotation "71E116" ;
     skos:exactMatch iconclass:71E116 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71E11, mdhn:iconclass_ArabianProphets ;
+    skos:broader mdhn:iconclass71E11, mdhn:iconclass_ArabianProphets ;
     mdhn:isInExtendedScope "false"^^xsd:boolean .
 
 mdhn:iconclass71E1164 a mdhn:IconclassTerm ;
@@ -2808,7 +2899,7 @@ mdhn:iconclass71E1164 a mdhn:IconclassTerm ;
     Moses and Aaron before Pharaoh; Aaron performs the miracle of the rod changing into a snake."""@en ;
     mdhn:iconclassNotation "71E1164" ;
     skos:exactMatch iconclass:71E1164 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71E116, mdhn:iconclass_ArabianProphets ;
+    skos:broader mdhn:iconclass71E116, mdhn:iconclass_ArabianProphets ;
     mdhn:isInExtendedScope "false"^^xsd:boolean ;
     skos:related mdhn:Staff_becomes_Serpent .
 
@@ -2820,7 +2911,7 @@ mdhn:iconclass71E11641 a mdhn:IconclassTerm ;
     but Aaron’s rod swallows them."""@en ;
     mdhn:iconclassNotation "71E11641" ;
     skos:exactMatch iconclass:71E11641 ;
-    mdhn:hasIconclassBroader mdhn:iconclass71E1164 ;
+    skos:broader mdhn:iconclass71E1164 ;
     mdhn:isInExtendedScope "false"^^xsd:boolean ;
     skos:related mdhn:Staff_becomes_Serpent .
 
@@ -2833,6 +2924,6 @@ mdhn:iconclass_Salih_SheCamel a mdhn:IconclassTerm ;
     notation. The visual formula is well-attested in Jāmiʿ al-Tawārīkh and Qiṣaṣ al-Anbiyāʾ 
     manuscripts."""@en ;
     mdhn:iconclassNotation "" ;
-    mdhn:hasIconclassBroader mdhn:iconclass_ArabianProphets ;
+    skos:broader mdhn:iconclass_ArabianProphets ;
     skos:related mdhn:Story_of_Salih_and_the_She_Camel ;
     mdhn:isInExtendedScope "true"^^xsd:boolean .
